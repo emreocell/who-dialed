@@ -6,6 +6,7 @@ import unicodedata
 from itertools import pairwise
 
 NAME = re.compile(r"[A-Za-z0-9_][A-Za-z0-9._+-]*")
+DIGEST = re.compile(r"(?<![a-z0-9])(?=\d*[a-f])[0-9a-f]{12}(?![a-z0-9])")  # its start names an image without a version
 ENV_KEY = re.compile(r"[A-Za-z_][A-Za-z0-9_.]*")
 STAGES = {"dev": 0, "alpha": 1, "beta": 2, "pre": 3, "rc": 3}
 
@@ -29,6 +30,7 @@ def day(text):
 
 def version_key(version):
     """Numbers first, then release candidates before the release, then build numbers. Hashes do not count."""
+    version = DIGEST.sub("", version)
     found = re.search(r"\d{1,18}(?:\.\d{1,18})*", version, re.ASCII)
     if not found:
         return (1,), 0, ()

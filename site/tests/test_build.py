@@ -88,6 +88,14 @@ class Order(unittest.TestCase):
     def test_numbers_when_a_date_is_missing(self):
         self.assertEqual(self.order(("3.0.0", ""), ("2.9.9", "2026-05-01")), ["2.9.9", "3.0.0"])
 
+    def test_builds_of_one_day_in_the_order_of_their_recordings(self):
+        """An image without a version is named by its digest, which says nothing about its age."""
+        for old, new in (("8d5cfdc37a88", "7cf4407d13de"), ("2-e4708eed80c0", "2-abc123456789")):
+            found = records.in_order([{"version": v, "released": "2026-12-26", "recorded": f"2026-12-26T{hour}:00:00Z"}
+                                      for v, hour in ((new, 14), (old, 10))])
+            self.assertEqual([r["version"] for r in found], [old, new])
+        self.assertEqual(self.order(("202612261234", ""), ("202612251234", "")), ["202612251234", "202612261234"])
+
     def test_absurd_number_does_not_stop_the_build(self):
         self.assertEqual(len(self.order(("9" * 9000, ""), ("1", ""))), 2)
 

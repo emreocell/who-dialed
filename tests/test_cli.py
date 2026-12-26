@@ -124,6 +124,16 @@ def test_update_continues_and_compares_by_date(catalog, tmp_path, calls, monkeyp
     assert (folder / "2.1.0.json").is_file()
 
 
+def test_update_compares_with_the_last_of_two_builds_of_one_day(catalog, tmp_path, calls, capsys):
+    folder = tmp_path / "data/b"
+    folder.mkdir(parents=True)
+    for name, hour, sites in [("8d5cfdc37a88", 10, {"bee": {}}), ("7cf4407d13de", 14, {})]:
+        (folder / f"{name}.json").write_text(json.dumps(
+            {"released": "2026-05-01", "recorded": f"2026-05-01T{hour}:00:00Z", "sites": sites}))
+    assert cli.main([*catalog, "--only", "b"]) == 0
+    assert "new sites: bee" in capsys.readouterr().out
+
+
 def test_update_asks_for_metadata_only_when_the_digest_is_new(catalog, tmp_path, calls, monkeypatch):
     folder = tmp_path / "data/a"
     folder.mkdir(parents=True)

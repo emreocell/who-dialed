@@ -36,11 +36,12 @@ def _recordings(folder):
 
 
 def _previous(recordings, released):
-    previous, latest = None, ""
+    previous, latest = None, ("", "")
     for item in recordings:
         when = item.get("released") or item.get("recorded", "")
-        if isinstance(when, str) and (not released or when[:10] <= released) and when >= latest:
-            latest, previous = when, item
+        order = when, str(item.get("recorded", ""))  # there can be several builds of one day
+        if isinstance(when, str) and (not released or when[:10] <= released) and order >= latest:
+            latest, previous = order, item
     return previous
 
 
