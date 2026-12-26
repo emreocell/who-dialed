@@ -165,7 +165,7 @@ Yeni derleme, yayımdaki sürümün bağlanmadığı bir siteye bağlanırsa ad�
 
 Açıklamaların taslağı yapay zekâ modelleriyle, belgelerden ve kaynak koddan yazıldı. Her biri kaynağına bağlantı verir, yani kontrol edebilirsin. Yanlış olanı [düzeltebilirsin](CONTRIBUTING.md).
 
-Zamanlanmış bir iş akışı yeni sürümleri arar ve kayıtları bir pull request olarak açar. Başkalarının imajlarını çalıştıran işin hiçbir gizli anahtarı yoktur ve bu depoya yazamaz.
+Zamanlanmış bir iş akışı altı saatte bir yeni sürümleri arar. Kendinden önceki sürümün bağlandığı yerlere bağlanan bir sürüm siteye kendiliğinden girer. Yeni ya da kaybolan bir bağlantı, bir insan bakana kadar pull request'te bekler. Başkalarının imajlarını çalıştıran işin hiçbir gizli anahtarı yoktur ve bu depoya yazamaz.
 
 ## Bilmen gerekenler
 

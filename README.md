@@ -165,7 +165,7 @@ The step fails when the new build contacts a site that the released one does not
 
 The explanations were drafted with AI models from documentation and source code. Each one links its sources, so you can check it, and wrong ones can be [corrected](CONTRIBUTING.md).
 
-A scheduled workflow looks for new releases and opens a pull request with the recordings. The job that runs other people's images has no secrets and cannot write to this repository.
+A scheduled workflow looks for new releases every six hours. A release that contacts whom the one before it contacted goes to the site by itself. A new or missing contact waits in a pull request until a person has looked at it. The job that runs other people's images has no secrets and cannot write to this repository.
 
 ## Good to know
 

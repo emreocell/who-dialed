@@ -541,6 +541,7 @@ env = { DATABASE_URL = "postgresql://miniflux:measure-only@127.0.0.1:5432/minifl
 [[image]]
 name = "rsshub"
 ref = "diygod/rsshub:latest"
+every_days = 7
 
 [[image]]
 name = "shaarli"

@@ -1,10 +1,11 @@
-# Looks for new releases every day, records each one on a machine of its own and proposes the result.
+# Looks for new releases every six hours and records each one on a machine of its own. A recording that says what the one
+# before said is published at once, a change waits in a pull request.
 # Needs Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests", which is off by default.
 name: record
 
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 3,9,15,21 * * *"
   workflow_dispatch:
 
 concurrency: record
@@ -80,12 +81,15 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      actions: write  # to start pages.yml
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main  # not the commit from before the recording
       - uses: actions/download-artifact@v8
         with:
           path: new
-      - name: Add them to the pull request
+      - name: Publish them or add them to the pull request
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

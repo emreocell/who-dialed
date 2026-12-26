@@ -1,4 +1,4 @@
-"""The script that opens the daily pull request, with a local repository as GitHub and a stand-in for gh."""
+"""The script that publishes recordings or opens a pull request with them, with a local repository as GitHub and a stand-in for gh."""
 import json
 import os
 import shutil
@@ -13,6 +13,7 @@ case "$2" in
   list) while [ "$1" != --jq ]; do shift; done; jq -r "$2" "$STATE/open" ;;
   create) [ ! -f "$STATE/forbidden" ] || exit 1; echo "$OURS" > "$STATE/open"; echo create >> "$STATE/calls" ;;
   edit) echo "edit $3" >> "$STATE/calls" ;;
+  run) echo "run $3" >> "$STATE/calls" ;;
 esac
 """
 FORK = '{"number": 7, "isCrossRepository": true}'
@@ -68,11 +69,12 @@ def hub(tmp_path, monkeypatch):
             git(tmp_path, "clone", "--depth", "1", f"file://{bare}", str(work))
             recording(work / "new" / artifact, version, sites)
             done = subprocess.run(["bash", "tools/propose.sh"], cwd=work, check=check, capture_output=True, text=True)
+            self.status = done.returncode
             body = work / "body.md"
             return done.stdout + done.stderr + (body.read_text() if body.exists() else "")
 
-        def files(self):
-            return git(bare, "ls-tree", "-r", "--name-only", "recordings", "data").split()
+        def files(self, branch="recordings"):
+            return git(bare, "ls-tree", "-r", "--name-only", branch, "data").split()
 
         def calls(self):
             return (state / "calls").read_text().splitlines() if (state / "calls").exists() else []
@@ -82,17 +84,44 @@ def hub(tmp_path, monkeypatch):
 
 
 @posix
-def test_one_pull_request_collects_the_recordings(hub):
-    assert "`app` `2.0`" in hub.day("2.0")
+def test_a_release_that_changes_nothing_goes_to_the_site(hub):
+    hub.day("2.0")
+    assert hub.files("main") == ["data/app/1.0.json", "data/app/2.0.json"]
+    assert hub.calls() == ["run pages.yml"]  # a push of the job itself starts no workflow
+    assert not git(hub.folder, "branch", "--list", "recordings")
+
+
+@posix
+def test_a_failed_commit_or_push_is_an_error(hub, monkeypatch):
+    (hub.folder / "hooks/pre-receive").write_text("#!/bin/sh\nexit 1\n")
+    (hub.folder / "hooks/pre-receive").chmod(0o755)
+    hub.day("2.0", check=False)
+    assert hub.files("main") == ["data/app/1.0.json"] and hub.status and not hub.calls()
+    monkeypatch.setenv("GIT_COMMITTER_NAME", "")
+    hub.day("2.0", ["a.org"], check=False)
+    assert hub.status and not hub.calls()
+
+
+@posix
+def test_one_pull_request_collects_the_changes(hub):
+    assert "`app` `2.0`" in hub.day("2.0", ["a.org"])
     body = hub.day("3.0", ["b.org"])
-    assert "`app` `2.0`: nobody" in body and "`app` `3.0`: `b.org`" in body, "the text covers the whole pull request"
+    assert "`app` `2.0`: `a.org`" in body and "`app` `3.0`: `b.org`" in body, "the text covers the whole pull request"
     assert hub.files() == ["data/app/1.0.json", "data/app/2.0.json", "data/app/3.0.json"]
+    assert hub.files("main") == ["data/app/1.0.json"]
     assert hub.calls() == ["create", "edit 9"]
 
+    hub.day("4.0")  # goes to main, which is ahead of the pull request from now on
+    body = hub.day("5.0", ["c.org"])
+    assert "`app` `5.0` contacts `c.org` (`c.org`). `4.0` did not." in body
+    assert "`4.0`:" not in body, "it is on main already"
+    assert hub.files("main") == ["data/app/1.0.json", "data/app/4.0.json"]
+    assert hub.calls() == ["create", "edit 9", "run pages.yml", "edit 9"]
+
     (hub.state / "open").write_text("[]")  # closed without merging: the next one starts from main
-    hub.day("4.0")
-    assert hub.files() == ["data/app/1.0.json", "data/app/4.0.json"]
-    assert hub.calls() == ["create", "edit 9", "create"]
+    hub.day("6.0", ["d.org"])
+    assert hub.files() == ["data/app/1.0.json", "data/app/4.0.json", "data/app/6.0.json"]
+    assert hub.calls()[-1] == "create"
 
 
 @posix
@@ -101,6 +130,7 @@ def test_a_job_can_only_add_recordings_of_its_own_image(hub):
     assert "::warning::data/app/1.0.json is there already" in said
     hub.day("2.0", artifact="recording-other")
     assert not hub.calls()
+    assert hub.files("main") == ["data/app/1.0.json"]
     assert not git(hub.folder, "branch", "--list", "recordings")
 
 
@@ -109,6 +139,12 @@ def test_an_unknown_layout_is_an_error(hub):
     """A single artifact is unpacked without a folder of its own. Ignoring it would lose the recording."""
     said = hub.day("2.0", artifact=".", check=False)
     assert "::error::" in said and not hub.calls()
+
+
+def test_the_job_that_publishes_starts_from_the_newest_main():
+    """Recording takes a while. What was pushed meanwhile would make the push of the job fail."""
+    flow = (ROOT / ".github/workflows/record.yml").read_text(encoding="utf-8")
+    assert "ref: main" in flow.split("\n  propose:\n")[1]
 
 
 def test_there_is_always_a_second_artifact():
@@ -122,7 +158,7 @@ def test_there_is_always_a_second_artifact():
 @posix
 def test_says_which_setting_is_missing(hub):
     (hub.state / "forbidden").touch()
-    said = hub.day("2.0", check=False)
+    said = hub.day("2.0", ["a.org"], check=False)
     assert "::error::" in said and "Allow GitHub Actions to create and approve pull requests" in said
 
 

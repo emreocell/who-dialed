@@ -51,8 +51,9 @@ is not known.
 
 ## Automation
 
-A scheduled GitHub Actions run asks the registries for new versions of the listed images, records only the new ones,
-opens one pull request with the data and the computed changes. A person merges it. Pages are built from the data.
+A scheduled GitHub Actions run asks the registries for new versions of the listed images every six hours and records only
+the new ones. A recording that says what the one before it said is committed to main at once (`site/settled.py`). The others
+wait in one pull request with the computed changes, which a person merges. Pages are built from the data.
 
 ## Left out
 
