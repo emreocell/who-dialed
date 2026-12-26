@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "image": "changedetection",
+  "ref": "dgtlmoon/changedetection.io:0.51.4",
+  "version": "0.51.4",
+  "digest": "sha256:99cf11f04b5d1f1300b5b68f17dc22e76bdb5d6695d7e6590d2df92eca8fb339",
+  "released": "2025-11-28",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:35:35Z",
+  "sites": {
+    "changedetection.io": {
+      "changedetection.io": {
+        "first_s": 3,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 9,
+        "requests": []
+      }
+    },
+    "ycombinator.com": {
+      "news.ycombinator.com": {
+        "first_s": 3,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5000
+  ],
+  "end": "running",
+  "minutes": 15
+}

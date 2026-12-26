@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "nextcloud",
+  "ref": "nextcloud:32.0.3",
+  "version": "32.0.3-apache",
+  "digest": "sha256:b8658180f826242849b3f65c42a90529b582f9824bde0b7cc93fd08077bc4e14",
+  "released": "2026-01-13",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:37:01Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "who-dialed"
+version = "0.1.0"
+description = "Record whom a container image contacts on its own, and compare releases."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+who-dialed = "who_dialed.cli:main"
+
+[tool.setuptools]
+packages = ["who_dialed"]
+
+[tool.setuptools.package-data]
+who_dialed = ["public_suffix_list.dat", "probe/Dockerfile", "probe/probe.sh"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 119

@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "glances",
+  "ref": "nicolargo/glances:latest",
+  "version": "v5.0.1",
+  "digest": "sha256:920086373fa60cce831c7bc571d3f11328aa8cc7cf1297d92c4455a40a47640d",
+  "released": "2026-12-24",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "GLANCES_OPT": "-w"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:02:16Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    61208
+  ],
+  "end": "running",
+  "minutes": 15
+}

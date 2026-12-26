@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "victoriametrics",
+  "ref": "victoriametrics/victoria-metrics:latest",
+  "version": "v1.159.0",
+  "digest": "sha256:96d3d5b7f49e031b9fab57f4972ac792486fa0efa562bcc3b3113dffb6e1ea14",
+  "released": "2026-12-18",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:53:19Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8428
+  ],
+  "end": "running",
+  "minutes": 15
+}

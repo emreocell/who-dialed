@@ -1,0 +1,17 @@
+image = "karakeep"
+checked = "2026-12-26"
+
+[[site]]
+site = "raw.githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+library = "Ghostery adblocker"
+why = "Downloads ad blocking filter lists for the built in page crawler."
+when = "When the crawler worker starts and finds no saved copy in the container's temporary folder. A new container downloads them again."
+sent = "Plain download requests for public filter list files. The code adds no bookmarks, account data or custom headers."
+documented = "yes"
+documentation = "https://docs.karakeep.com/configuration/environment-variables"
+source = "https://github.com/karakeep-app/karakeep/blob/v0.36.0/apps/workers/workers/utils/browser.ts#L285"
+off = "Set CRAWLER_ENABLE_ADBLOCKER to false. The crawler then loads pages without blocking ads."
+off_documentation = "https://docs.karakeep.com/configuration/environment-variables"
+off_env = { CRAWLER_ENABLE_ADBLOCKER = "false" }
+off_recorded = "b6edd18580d4"

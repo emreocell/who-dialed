@@ -1,0 +1,14 @@
+image = "heimdall"
+checked = "2026-12-26"
+
+[[site]]
+site = "heimdall.site"
+hosts = ["appslist.heimdall.site"]
+why = "Downloads the list of supported apps that Heimdall offers when you add a tile."
+when = "While the database is set up, after an update, and at the start as long as no app of the list is in use."
+sent = "A plain request for list.json. The code adds no user data."
+documented = "yes"
+documentation = "https://github.com/linuxserver/Heimdall/blob/v2.8.8/readme.md#running-offline"
+source = "https://github.com/linuxserver/Heimdall/blob/v2.8.8/app/SupportedApps.php#L159"
+off = "Put a copy of list.json on a server of your own and set APP_SOURCE to its address, with a slash at the end. Heimdall then asks that server."
+off_documentation = "https://github.com/linuxserver/Heimdall/blob/v2.8.8/readme.md#running-offline"

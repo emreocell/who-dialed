@@ -1,0 +1,18 @@
+image = "portainer"
+checked = "2026-12-26"
+
+[[site]]
+site = "portainer-io-assets.sfo2.digitaloceanspaces.com"
+hosts = ["portainer-io-assets.sfo2.digitaloceanspaces.com"]
+why = "Downloads the message of the day that Portainer shows in its interface."
+when = "At start-up, then every 6 hours."
+sent = "A plain GET request for the file motd.json. The code adds no version, ID or other data."
+documented = "partly"
+documentation = "https://learn.portainer.io/module-5"
+source = "https://github.com/portainer/portainer/blob/2.45.6/api/motd/service.go#L78"
+off = ""
+off_note = "The code has a switch named disable-external-requests, but the Community Edition does not accept it. We recorded 2.45.6 with PORTAINER_FEATURE_FLAGS=disable-external-requests and it contacted the same host."
+off_documentation = ""
+started_in = "2.41.0"
+started_on = "2026-04-29"
+change = "https://github.com/portainer/portainer/commit/ac5fb731"

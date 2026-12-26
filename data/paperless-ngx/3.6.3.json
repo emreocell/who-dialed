@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "image": "paperless-ngx",
+  "ref": "ghcr.io/paperless-ngx/paperless-ngx:latest",
+  "version": "3.6.3",
+  "digest": "sha256:51992fd0d2b070a52c55b389025ee13d80991f05828f3c07b360e15d6a58b517",
+  "released": "2026-12-21",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "PAPERLESS_REDIS": "redis://localhost:6379",
+      "PAPERLESS_SECRET_KEY": "measure-only-measure-only"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:30:11Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8000
+  ],
+  "end": "running",
+  "minutes": 15
+}

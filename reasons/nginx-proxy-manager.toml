@@ -1,0 +1,30 @@
+image = "nginx-proxy-manager"
+checked = "2026-12-26"
+
+[[site]]
+site = "amazonaws.com"
+hosts = ["ip-ranges.amazonaws.com"]
+why = "Downloads CloudFront IP ranges for Nginx's trusted proxy and real IP settings."
+when = "At startup, seen after five seconds, then every six hours."
+sent = "A request for the AWS IP range file. It includes no account ID or list of your proxy hosts."
+documented = "yes"
+documentation = "https://nginxproxymanager.com/advanced-config/"
+source = "https://github.com/NginxProxyManager/nginx-proxy-manager/blob/v2.17.1/backend/internal/ip_ranges.js#L65"
+off = "Set IP_RANGES_FETCH_ENABLED=false. This stops the startup download and regular refresh for both AWS and Cloudflare ranges."
+off_documentation = "https://nginxproxymanager.com/advanced-config/"
+off_env = { IP_RANGES_FETCH_ENABLED = "false" }
+off_recorded = "2.17.1"
+
+[[site]]
+site = "cloudflare.com"
+hosts = ["www.cloudflare.com"]
+why = "Downloads Cloudflare IP ranges for Nginx's trusted proxy and real IP settings."
+when = "At startup after the AWS download, seen after five seconds, then every six hours."
+sent = "Requests for the IPv4 and IPv6 range lists. They include no proxy configuration."
+documented = "yes"
+documentation = "https://nginxproxymanager.com/advanced-config/"
+source = "https://github.com/NginxProxyManager/nginx-proxy-manager/blob/v2.17.1/backend/internal/ip_ranges.js#L88"
+off = "Set IP_RANGES_FETCH_ENABLED=false. This stops the startup download and regular refresh for both AWS and Cloudflare ranges."
+off_documentation = "https://nginxproxymanager.com/advanced-config/"
+off_env = { IP_RANGES_FETCH_ENABLED = "false" }
+off_recorded = "2.17.1"

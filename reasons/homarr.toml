@@ -1,0 +1,44 @@
+image = "homarr"
+checked = "2026-12-26"
+
+[[site]]
+site = "homarr.dev"
+hosts = ["hog.homarr.dev"]
+why = "Sends anonymous usage statistics to the PostHog server of Homarr."
+when = "At the first start, then at most once every seven days."
+sent = "A random installation ID, the Homarr version, kind of database, operating system, language, login methods, and counts of boards, users, apps, widgets and integrations."
+documented = "partly"
+documentation = "https://homarr.dev/docs/management/settings/"
+source = "https://github.com/homarr-labs/homarr/blob/v2.17.1/packages/analytics/src/send-server-analytics.ts#L244"
+off = "Set NO_EXTERNAL_CONNECTION=true before the first start. This also stops update checks, icons, weather and RSS feeds. Or turn off Help us improve Homarr in the settings."
+off_documentation = "https://homarr.dev/docs/management/settings/"
+off_env = { NO_EXTERNAL_CONNECTION = "true" }
+off_recorded = "b0b3ce2b5c02"
+
+[[site]]
+site = "github.com"
+hosts = ["api.github.com"]
+why = "Downloads lists of available icons for the icon picker."
+when = "At every start and once a week."
+sent = "Requests for the file lists of three public icon collections."
+documented = "yes"
+documentation = "https://homarr.dev/docs/advanced/icons/"
+source = "https://github.com/homarr-labs/homarr/blob/v2.17.1/packages/icons/src/icons-fetcher.ts#L12"
+off = "Set NO_EXTERNAL_CONNECTION=true. This also stops update checks, weather, location search and RSS feeds."
+off_documentation = "https://homarr.dev/docs/advanced/environment-variables/"
+off_env = { NO_EXTERNAL_CONNECTION = "true" }
+off_recorded = "b0b3ce2b5c02"
+
+[[site]]
+site = "jsdelivr.com"
+hosts = ["data.jsdelivr.com"]
+why = "Downloads lists of Papirus and Homelab SVG icons for the icon picker."
+when = "At every start and once a week."
+sent = "Requests for the file lists of two public icon collections."
+documented = "yes"
+documentation = "https://homarr.dev/docs/advanced/icons/"
+source = "https://github.com/homarr-labs/homarr/blob/v2.17.1/packages/icons/src/icons-fetcher.ts#L36"
+off = "Set NO_EXTERNAL_CONNECTION=true. This also stops update checks, weather, location search and RSS feeds."
+off_documentation = "https://homarr.dev/docs/advanced/environment-variables/"
+off_env = { NO_EXTERNAL_CONNECTION = "true" }
+off_recorded = "b0b3ce2b5c02"

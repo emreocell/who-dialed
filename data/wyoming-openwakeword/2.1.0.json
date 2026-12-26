@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "wyoming-openwakeword",
+  "ref": "rhasspy/wyoming-openwakeword:latest",
+  "version": "2.1.0",
+  "digest": "sha256:52cb1168731a1849fc28cf339c935fde58746bbabc94226668a40ef6ddf5d42b",
+  "released": "2025-10-28",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:53:19Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    10400
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,52 @@
+image = "tautulli"
+checked = "2026-12-26"
+
+[[site]]
+site = "github.com"
+hosts = ["api.github.com"]
+why = "Checks GitHub for a newer Tautulli version."
+when = "At every start-up, then every 6 hours by default."
+sent = "A request for the latest commit on the Tautulli branch in use. If it differs, a second request carries the installed commit. A GitHub token is included only if you set one."
+documented = "partly"
+documentation = "https://docs.tautulli.com/api-reference"
+source = "https://github.com/Tautulli/Tautulli/blob/v2.17.2/plexpy/versioncheck.py#L190"
+off = "Set the environment variable TAUTULLI_CHECK_GITHUB=0, or clear \"Check for Tautulli Updates\" in the settings."
+off_documentation = ""
+off_env = { TAUTULLI_CHECK_GITHUB = "0" }
+off_recorded = "71a5a4919181"
+
+[[site]]
+site = "plex.tv"
+hosts = ["plex.tv"]
+why = "Looks up the public IP address and country for Tautulli's analytics event."
+when = "At every start, before each analytics event. This also happens before the setup wizard is complete."
+sent = "A request for the public IP address, then that address for a location lookup. Headers carry the Tautulli version, a client ID, platform, device name and language."
+documented = "partly"
+documentation = "https://docs.tautulli.com/frequently-asked-questions"
+source = "https://github.com/Tautulli/Tautulli/blob/v2.16.0/plexpy/__init__.py#L2906"
+off = "Set TAUTULLI_SYSTEM_ANALYTICS=0. This stops the analytics lookup. Tautulli still contacts plex.tv for other features after you connect a Plex account."
+off_documentation = "https://docs.tautulli.com/frequently-asked-questions"
+stopped_in = "2.18.0"
+stopped_on = "2026-08-25"
+stopped_by = "https://github.com/Tautulli/Tautulli/commit/c6eceba95d9c2cc6518317fc623b3068577d1da4"
+stopped_note = "Tautulli sends analytics, including this lookup, only after the user completes the setup wizard."
+off_env = { TAUTULLI_SYSTEM_ANALYTICS = "0" }
+off_recorded = "v2.16.0"
+
+[[site]]
+site = "google-analytics.com"
+hosts = ["www.google-analytics.com"]
+why = "Sends system analytics events to Google Analytics."
+when = "At every start. It sends an extra install event until setup is complete, and an update event after an update."
+sent = "An installation ID, Tautulli version, install type, branch, platform, Linux distribution, Python version, language, encoding, timezone and country."
+documented = "yes"
+documentation = "https://docs.tautulli.com/frequently-asked-questions"
+source = "https://github.com/Tautulli/Tautulli/blob/v2.16.0/plexpy/__init__.py#L562"
+off = "Set TAUTULLI_SYSTEM_ANALYTICS=0."
+off_documentation = "https://docs.tautulli.com/frequently-asked-questions"
+stopped_in = "2.18.0"
+stopped_on = "2026-08-25"
+stopped_by = "https://github.com/Tautulli/Tautulli/commit/c6eceba95d9c2cc6518317fc623b3068577d1da4"
+stopped_note = "Tautulli sends analytics only after the setup wizard. The wizard and the settings page have a switch for it."
+off_env = { TAUTULLI_SYSTEM_ANALYTICS = "0" }
+off_recorded = "v2.16.0"

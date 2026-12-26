@@ -1,0 +1,62 @@
+image = "bazarr"
+checked = "2026-12-26"
+
+[[site]]
+site = "github.com"
+hosts = ["api.github.com"]
+why = "Fetches Bazarr's release list for its release history and update information."
+when = "At first run and every start, even with --no-update, which LinuxServer sets. Then every three hours."
+sent = "A request for the release list with ordinary headers. It includes no login, installed version or media data."
+documented = "partly"
+documentation = "https://wiki.bazarr.media/Additional-Configuration/Settings/Application/"
+source = "https://github.com/morpheus65535/bazarr/blob/v1.6.3/bazarr/app/check_update.py#L35"
+off = ""
+off_documentation = "https://wiki.bazarr.media/Additional-Configuration/Settings/Application/"
+
+[[site]]
+site = "jsdelivr.net"
+hosts = ["cdn.jsdelivr.net"]
+why = "Downloads Bazarr's announcements feed to show in the application."
+when = "At every start, then every six hours."
+sent = "A request for the announcements file with ordinary headers. It includes no login or media data. If it fails, Bazarr tries raw.githubusercontent.com instead."
+documented = "no"
+documentation = ""
+source = "https://github.com/morpheus65535/bazarr/blob/v1.6.3/bazarr/app/announcements.py#L60"
+off = ""
+off_documentation = ""
+started_in = "v1.5.5"
+started_on = "2026-02-01"
+change = "https://github.com/morpheus65535/bazarr/commit/b18bdae67c963b5bc4f044c2f2a811ba3b63b00c"
+release_notes = "vague"
+
+[[site]]
+site = "raw.githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+why = "Downloads the Bazarr announcements file that fills the Announcements page."
+when = "At every start, and then about every 6 hours."
+sent = "A plain GET request for announcements.json in the bazarr-binaries repository. The code adds no user or system data."
+documented = "no"
+documentation = ""
+source = "https://github.com/morpheus65535/bazarr/blob/v1.5.3/bazarr/app/announcements.py#L53"
+off = ""
+off_documentation = ""
+stopped_in = "1.5.4"
+stopped_on = "2026-01-04"
+stopped_by = "https://github.com/morpheus65535/bazarr/commit/d98915dfe5b894a698d2e1a7f807dec708c0a123"
+stopped_note = "Bazarr now loads announcements through a CDN. It contacts GitHub directly only if the CDN request fails."
+
+[[site]]
+site = "statically.io"
+hosts = ["cdn.statically.io"]
+why = "Downloads the announcements that Bazarr shows on its System page."
+when = "At every start, then about every six hours."
+sent = "A plain download request for announcements.json. The code adds no user data or custom headers."
+documented = "no"
+documentation = ""
+source = "https://github.com/morpheus65535/bazarr/blob/v1.5.4/bazarr/app/announcements.py#L59"
+off = ""
+off_documentation = ""
+stopped_in = "v1.5.5"
+stopped_on = "2026-02-01"
+stopped_by = "https://github.com/morpheus65535/bazarr/releases/tag/v1.5.5"
+stopped_note = "Bazarr now downloads the same announcements file from cdn.jsdelivr.net. The release notes give improved reliability as the reason."

@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "image": "libretranslate",
+  "ref": "libretranslate/libretranslate:v1.9.6",
+  "version": "v1.9.6",
+  "digest": "sha256:1de2d7056bb8ad607a412f4563d9abe324ff632b43b5be9428bcc8e213aebb32",
+  "released": "2026-05-26",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "LT_LOAD_ONLY": "en,tr"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:11:14Z",
+  "sites": {
+    "argos-net.com": {
+      "argos-net.com": {
+        "first_s": 5,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    },
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 5,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    },
+    "github.com": {
+      "github.com": {
+        "first_s": 325,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    },
+    "release-assets.githubusercontent.com": {
+      "release-assets.githubusercontent.com": {
+        "first_s": 326,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5000
+  ],
+  "end": "running",
+  "minutes": 15
+}

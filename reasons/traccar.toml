@@ -1,0 +1,23 @@
+image = "traccar"
+checked = "2026-12-26"
+
+[[site]]
+site = "liquibase.com"
+hosts = ["config.liquibase.com", "config-endpoint.liquibase.com"]
+library = "Liquibase"
+why = "Fetched the usage analytics settings of Liquibase, the library Traccar uses to create and update its database."
+when = "When Traccar created its database tables, and after an upgrade that changed them."
+sent = "A plain download request for the file analytics.yaml. The code adds no Traccar data. Liquibase sends a separate usage report only if that file allows it."
+documented = "no"
+documentation = ""
+source = "https://github.com/liquibase/liquibase/blob/v4.33.0/liquibase-standard/src/main/java/liquibase/analytics/configuration/LiquibaseRemoteAnalyticsConfiguration.java#L48"
+off = "Update to 6.10.0 or newer."
+off_documentation = ""
+started_in = "6.9.0"
+started_on = "2025-08-19"
+change = "https://github.com/traccar/traccar/commit/6e59b99e6d"
+release_notes = "no"
+stopped_in = "6.10.0"
+stopped_on = "2025-09-20"
+stopped_by = "https://github.com/traccar/traccar/commit/a4b7c63c36"
+stopped_note = "Traccar turns off Liquibase usage analytics in its own code."

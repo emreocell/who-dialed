@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "homer",
+  "ref": "b4bz/homer:latest",
+  "version": "v26.12.3",
+  "digest": "sha256:8dfb24308e962e3fd0321d971103651263210ee591c85945bc05a9c755f65e92",
+  "released": "2026-12-21",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:12:01Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080
+  ],
+  "end": "running",
+  "minutes": 15
+}

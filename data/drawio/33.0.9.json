@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "image": "drawio",
+  "ref": "jgraph/drawio:latest",
+  "version": "33.0.9",
+  "digest": "sha256:81fd604e330b2c96fd057a7225361e2032b95a9bdafaeb19c84906fccd9a112d",
+  "released": "2026-12-23",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:49:54Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080,
+    8443
+  ],
+  "end": "running",
+  "minutes": 15
+}

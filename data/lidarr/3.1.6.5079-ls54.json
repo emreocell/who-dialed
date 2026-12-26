@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "image": "lidarr",
+  "ref": "lscr.io/linuxserver/lidarr:latest",
+  "version": "3.1.6.5079-ls54",
+  "digest": "sha256:a41dc107e2ef71a8f6dd4dffb0e3d996dbdf1861203198f59b8a522953d1e77d",
+  "released": "2026-12-23",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/config"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:21:10Z",
+  "sites": {
+    "servarr.com": {
+      "lidarr.servarr.com": {
+        "first_s": 47,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 13,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8686
+  ],
+  "end": "running",
+  "minutes": 15
+}

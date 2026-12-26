@@ -1,0 +1,40 @@
+image = "anythingllm"
+checked = "2026-12-26"
+
+[[site]]
+site = "models.dev"
+hosts = ["models.dev"]
+why = "Downloads a public list of AI model prices and reasoning options."
+when = "At server start, when the saved copy is missing or older than three days."
+sent = "A plain request for the file api.json. The code adds no user data."
+documented = "no"
+documentation = ""
+source = "https://github.com/Mintplex-Labs/anything-llm/blob/v1.21.0/server/utils/helpers/modelPricing/index.js#L237"
+off = ""
+off_documentation = ""
+
+[[site]]
+site = "raw.githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+why = "Downloads a public list of AI model context window sizes from the LiteLLM project."
+when = "At server start, when the saved copy is missing or older than three days."
+sent = "A plain request for the file. The code adds no user data."
+documented = "yes"
+documentation = "https://github.com/Mintplex-Labs/anything-llm/blob/v1.21.0/README.md"
+source = "https://github.com/Mintplex-Labs/anything-llm/blob/v1.21.0/server/utils/AiProviders/modelMap/index.js#L108"
+off = ""
+off_documentation = ""
+
+[[site]]
+site = "posthog.com"
+hosts = ["app.posthog.com"]
+why = "Sends anonymous usage statistics to PostHog, an analytics service."
+when = "At every server start, and later when people use features such as chats or document uploads."
+sent = "At start: the event server_boot, a random installation ID, the code version and the kind of installation, such as docker."
+documented = "yes"
+documentation = "https://github.com/Mintplex-Labs/anything-llm/blob/v1.21.0/README.md"
+source = "https://github.com/Mintplex-Labs/anything-llm/blob/v1.21.0/server/models/telemetry.js#L114"
+off = "Set DISABLE_TELEMETRY to true, or turn it off in the app under Privacy."
+off_documentation = "https://github.com/Mintplex-Labs/anything-llm/blob/v1.21.0/README.md"
+off_env = { DISABLE_TELEMETRY = "true" }
+off_recorded = "4dab68427a7d"

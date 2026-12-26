@@ -1,0 +1,16 @@
+image = "joplin"
+checked = "2026-12-26"
+
+[[site]]
+site = "ntp.org"
+hosts = ["pool.ntp.org"]
+why = "Checks the server clock against an internet time server."
+when = "At every start of the server."
+sent = "A standard time request over UDP. It contains no data."
+documented = "partly"
+documentation = "https://joplinapp.org/help/about/changelog/server/"
+source = "https://github.com/laurent22/joplin/blob/server-v3.8.1/packages/server/src/app.ts#L313"
+off = "Set MAX_TIME_DRIFT to 0 to skip the check. NTP_SERVER sets another time server, for example ntp.example.com:123."
+off_documentation = "https://joplinapp.org/help/about/changelog/server/"
+off_env = { MAX_TIME_DRIFT = "0" }
+off_recorded = "3.8.1"

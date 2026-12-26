@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "solr",
+  "ref": "solr:latest",
+  "version": "10.1.0",
+  "digest": "sha256:b9d33f9975b64f1d59d553e4c4b9841d08c1a9cf48ddae17b585da559aef96ba",
+  "released": "2026-12-16",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:35:45Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    7983,
+    8983,
+    9983
+  ],
+  "end": "running",
+  "minutes": 15
+}

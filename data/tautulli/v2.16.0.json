@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "image": "tautulli",
+  "ref": "tautulli/tautulli:v2.16.0",
+  "version": "v2.16.0",
+  "digest": "sha256:7e6ede32f7923e01899db906aa6a96d978a4a8df8e2ef0dcf44c92b2d0206221",
+  "released": "2025-09-09",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:11:39Z",
+  "sites": {
+    "github.com": {
+      "api.github.com": {
+        "first_s": 4,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 12,
+        "requests": []
+      }
+    },
+    "plex.tv": {
+      "plex.tv": {
+        "first_s": 7,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 10,
+        "requests": []
+      }
+    },
+    "google-analytics.com": {
+      "www.google-analytics.com": {
+        "first_s": 7,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 10,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8181
+  ],
+  "end": "running",
+  "minutes": 15
+}

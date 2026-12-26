@@ -1,0 +1,15 @@
+image = "radarr"
+checked = "2026-12-26"
+
+[[site]]
+site = "servarr.com"
+hosts = ["radarr.servarr.com"]
+why = "Fetches health notifications, checks the system clock and may check for Radarr updates."
+when = "At startup and every six hours. Builds over 14 days old also check for updates. Notifications are cached two hours."
+sent = "Version, OS, architecture, runtime and branch. Update checks add runtime version, database type, major version preference and, if analytics is enabled, an activity flag."
+documented = "partly"
+documentation = "https://wiki.servarr.com/radarr/system"
+source = "https://github.com/Radarr/Radarr/blob/v7.1.2.11103/src/NzbDrone.Core/HealthCheck/ServerSideNotificationService.cs#L48"
+off = ""
+off_note = "Turning analytics off does not stop it. We recorded 7.1.2.11103-ls332 with RADARR__LOG__ANALYTICSENABLED=false."
+off_documentation = "https://wiki.servarr.com/radarr/settings"

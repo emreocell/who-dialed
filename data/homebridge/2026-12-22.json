@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "image": "homebridge",
+  "ref": "homebridge/homebridge:latest",
+  "version": "2026-12-22",
+  "digest": "sha256:3d3a8e879f5ac59800b666a779b24ce5f1fb7cf3a1b418175907a25aaf50bf62",
+  "released": "2026-12-22",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:18:18Z",
+  "sites": {
+    "npmjs.org": {
+      "registry.npmjs.org": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 132,
+        "requests": []
+      }
+    },
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 67,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {
+    "224.0.0.0/4": 18
+  },
+  "listening": [
+    8581,
+    51152
+  ],
+  "end": "running",
+  "minutes": 15
+}

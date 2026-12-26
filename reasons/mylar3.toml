@@ -1,0 +1,26 @@
+image = "mylar3"
+checked = "2026-12-26"
+
+[[site]]
+site = "github.com"
+hosts = ["api.github.com"]
+why = "Looks up the name of the installed Mylar3 release."
+when = "At the start, when the name is not stored yet."
+sent = "A request that contains the name of the repository and the installed version. A GitHub token goes along only if you set one."
+documented = "partly"
+documentation = "https://raw.githubusercontent.com/MylarComics/mylar3/v0.11.0/API_REFERENCE"
+source = "https://github.com/MylarComics/mylar3/blob/v0.11.0/mylar/versioncheck.py#L249"
+off = ""
+off_documentation = ""
+
+[[site]]
+site = "notaninja.party"
+hosts = ["talkhard.notaninja.party"]
+why = "Downloads the weekly list of new comic releases."
+when = "Shortly after the first start, then every 4 hours."
+sent = "A request with the number of the week and the year. The User-Agent carries the program name and a short version code."
+documented = "yes"
+documentation = "https://mylar.nerdfirehurricane.com/docs/mismatched"
+source = "https://github.com/MylarComics/mylar3/blob/v0.11.0/mylar/locg.py#L58"
+off = "Open Manage, then Activity / Jobs, and pause the Weekly Pullist job. Opening a week without stored data can still send a request."
+off_documentation = ""

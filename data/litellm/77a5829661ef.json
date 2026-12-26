@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "image": "litellm",
+  "ref": "ghcr.io/berriai/litellm:main-stable",
+  "version": "77a5829661ef",
+  "digest": "sha256:77a5829661ef3bcf03ba661ce9e59668ceaab6e1d1dc6dc52b14811209c43110",
+  "released": "2026-12-25",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "LITELLM_MASTER_KEY": "sk-measure-only"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T09:41:18Z",
+  "sites": {
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 9,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 5,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    4000
+  ],
+  "end": "running",
+  "minutes": 15
+}

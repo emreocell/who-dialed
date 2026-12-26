@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "image": "mattermost",
+  "ref": "mattermost/mattermost-team-edition:latest",
+  "version": "12.2.1",
+  "digest": "sha256:a622768eb335d90f323f1be9358f62eaa642b0483daf25012bf9a9c1e0c7d956",
+  "released": "2026-12-16",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "MM_SQLSETTINGS_DATASOURCE": "postgres://mattermost:measure-only@127.0.0.1:5432/mattermost?sslmode=disable&connect_timeout=10",
+      "MM_SQLSETTINGS_DRIVERNAME": "postgres"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:00:18Z",
+  "sites": {
+    "mattermost.com": {
+      "notices.mattermost.com": {
+        "first_s": 4,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 9,
+        "requests": []
+      },
+      "securityupdatecheck.mattermost.com": {
+        "first_s": 4,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 7,
+        "requests": []
+      },
+      "stun.global.calls.mattermost.com": {
+        "first_s": 31,
+        "ports": [
+          "udp/3478"
+        ],
+        "named_by": [
+          "dns"
+        ],
+        "answered": null,
+        "packets": 1,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8065,
+    8443
+  ],
+  "end": "running",
+  "minutes": 15
+}

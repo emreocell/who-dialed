@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "answer",
+  "ref": "apache/answer:latest",
+  "version": "2.0.4",
+  "digest": "sha256:9ef3a188823fff8e7fb1e3ebc00be7555a9cfd336c59c24c447b2f01ace1c46a",
+  "released": "2026-12-21",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/data"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:49:26Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

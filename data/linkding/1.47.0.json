@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "linkding",
+  "ref": "sissbruecker/linkding:latest",
+  "version": "1.47.0",
+  "digest": "sha256:e35cb50e0581178f245125ffaa909c565416c94c9f22ace305a7d234a4345522",
+  "released": "2026-09-13",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:09:33Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    9090,
+    9191,
+    36491
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "image": "searxng",
+  "ref": "searxng/searxng:2026.9.1-248e37991",
+  "version": "2026.9.1-248e37991",
+  "digest": "sha256:0f4f9b3fbc4c72a24027e1e4378bb9d082682dc46f6b2bb135c51c3006a255c4",
+  "released": "2026-09-01",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:48:36Z",
+  "sites": {
+    "clearurls.xyz": {
+      "rules1.clearurls.xyz": {
+        "first_s": 8,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {
+    "all.api.radio-browser.info": 2
+  },
+  "blocked_packets": {},
+  "listening": [
+    8080
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,16 @@
+image = "meilisearch"
+checked = "2026-12-26"
+
+[[site]]
+site = "meilisearch.com"
+hosts = ["telemetry.meilisearch.com"]
+why = "Reports first launches and regular usage, system and performance statistics to Meilisearch."
+when = "Immediately on first run, then every 24 hours."
+sent = "On first run, a launch event with a shared ID. Later reports include a persistent instance ID, version, system details, configuration and aggregated usage statistics."
+documented = "yes"
+documentation = "https://www.meilisearch.com/docs/resources/self_hosting/configuration/reference"
+source = "https://github.com/meilisearch/meilisearch/blob/v1.60.2/crates/meilisearch/src/analytics/segment_analytics.rs#L159"
+off = "Set MEILI_NO_ANALYTICS=true or pass --no-analytics, then restart Meilisearch."
+off_documentation = "https://www.meilisearch.com/docs/resources/help/telemetry"
+off_env = { MEILI_NO_ANALYTICS = "true" }
+off_recorded = "v1.60.2"

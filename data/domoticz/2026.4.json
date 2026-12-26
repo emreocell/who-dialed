@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "image": "domoticz",
+  "ref": "domoticz/domoticz:stable",
+  "version": "2026.4",
+  "digest": "sha256:ece392300d055395cac0b4edea4451b31f765ff5339e5597ca77371be8d7e93a",
+  "released": "2026-10-01",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:49:54Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {
+    "224.0.0.0/4": 3
+  },
+  "listening": [
+    443,
+    6144,
+    8080
+  ],
+  "end": "running",
+  "minutes": 15
+}

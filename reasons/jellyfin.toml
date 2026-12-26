@@ -1,0 +1,26 @@
+image = "jellyfin"
+checked = "2026-12-26"
+
+[[site]]
+site = "jellyfin.org"
+hosts = ["repo.jellyfin.org"]
+why = "Checks the official plugin catalog for updates to installed plugins."
+when = "Three seconds after startup, then every 24 hours, even if you installed no additional plugins."
+sent = "A request for the plugin catalog with the Jellyfin name and version. It does not include your library inventory."
+documented = "yes"
+documentation = "https://jellyfin.org/docs/general/server/tasks/"
+source = "https://github.com/jellyfin/jellyfin/blob/v12.4/Emby.Server.Implementations/Updates/InstallationManager.cs#L109"
+off = "Disable or remove the official plugin repository, or remove both default triggers from the Update Plugins scheduled task. Source shows the server respects a disabled repository. The documentation has no dedicated opt-out steps."
+off_documentation = "https://github.com/jellyfin/jellyfin/blob/v12.4/Emby.Server.Implementations/Updates/InstallationManager.cs#L182"
+
+[[site]]
+site = "jellyfin.org"
+hosts = ["fra2.mirror.jellyfin.org", "ams1.mirror.jellyfin.org", "ams2.mirror.jellyfin.org"]
+why = "Downloads the official plugin catalog from a Jellyfin mirror to check for updates."
+when = "At startup, then every 24 hours, if the official repository redirects the plugin check to this mirror."
+sent = "A request for the plugin catalog with the Jellyfin name and version. It includes no separate telemetry."
+documented = "yes"
+documentation = "https://jellyfin.org/docs/general/server/plugins/"
+source = "https://github.com/jellyfin/jellyfin/blob/v12.4/Emby.Server.Implementations/Updates/InstallationManager.cs#L109"
+off = "Disable or remove the official plugin repository, or remove the startup and interval triggers from the Update Plugins task. No separate switch for individual mirrors was found."
+off_documentation = "https://github.com/jellyfin/jellyfin/blob/v12.4/Emby.Server.Implementations/Updates/InstallationManager.cs#L182"

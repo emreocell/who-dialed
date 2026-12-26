@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "image": "dokuwiki",
+  "ref": "lscr.io/linuxserver/dokuwiki:latest",
+  "version": "2026-07-14d-ls342",
+  "digest": "sha256:fddfa15edff7bdb1fc9661080b067395c216ccb58fff430d681d494b9d70f83d",
+  "released": "2026-12-25",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/config"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:49:54Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80,
+    443,
+    9000
+  ],
+  "end": "running",
+  "minutes": 15
+}

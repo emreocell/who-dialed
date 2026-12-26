@@ -1,0 +1,16 @@
+image = "ghost"
+checked = "2026-12-26"
+
+[[site]]
+site = "gravatar.com"
+hosts = ["www.gravatar.com"]
+why = "Checks whether a staff user's email address has a Gravatar profile picture."
+when = "During first database set-up, when Ghost creates its default owner account. Again whenever a staff user is added or changes their email address."
+sent = "A web request containing the MD5 hash of the email address, plus image size, rating and fallback options. On first start the address is the placeholder ghost@example.com."
+documented = "yes"
+documentation = "https://docs.ghost.org/config"
+source = "https://github.com/TryGhost/Ghost/blob/v6.85.1/ghost/core/server/lib/image/gravatar.js#L37"
+off = "Set the environment variable privacy__useGravatar=false before the first start. You can also set useGravatar to false in the privacy section of the Ghost config file."
+off_documentation = "https://docs.ghost.org/config"
+off_env = { privacy__useGravatar = "false" }
+off_recorded = "6.85.1-bookworm"

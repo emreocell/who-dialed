@@ -1,0 +1,15 @@
+image = "photoprism"
+checked = "2026-12-26"
+
+[[site]]
+site = "photoprism.app"
+hosts = ["my.photoprism.app"]
+why = "Requests or renews the PhotoPrism API key used for maps and place names."
+when = "At every server start, then about once a day, at an interval between 23 and 25 hours. A failed request is tried up to three times."
+sent = "PhotoPrism version, a random instance ID, operating system, processor type, processor count, environment type, partner ID and an account token if set. Renewals also include the existing key in the address."
+documented = "yes"
+documentation = "https://www.photoprism.app/privacy"
+source = "https://github.com/photoprism/photoprism/blob/251130-b3068414c/internal/service/hub/service.go#L14"
+off = ""
+off_note = "PHOTOPRISM_DISABLE_PLACES=true turns the maps off, not this contact. We recorded 251130 with it."
+off_documentation = ""

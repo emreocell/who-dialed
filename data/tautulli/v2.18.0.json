@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "image": "tautulli",
+  "ref": "tautulli/tautulli:v2.18.0",
+  "version": "v2.18.0",
+  "digest": "sha256:f8b4a2693198b67497ecf4a35367eb7b40e91a7b225551b61587df164f6a99b1",
+  "released": "2026-08-25",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:55:07Z",
+  "sites": {
+    "github.com": {
+      "api.github.com": {
+        "first_s": 12,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 12,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8181
+  ],
+  "end": "running",
+  "minutes": 15
+}

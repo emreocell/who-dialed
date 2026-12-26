@@ -1,0 +1,25 @@
+image = "immich-machine-learning"
+checked = "2026-12-26"
+
+[[site]]
+site = "microsoft.com"
+hosts = ["mobile.events.data.microsoft.com"]
+library = "ONNX Runtime"
+why = "Sends telemetry to Microsoft from the bundled ONNX Runtime machine learning library."
+when = "When the machine learning worker starts, once per process. Further events go in batches, independently of user activity."
+sent = "A hashed persistent device ID when available, session ID, runtime version, OS and hardware details. Other events depend on runtime activity. The startup event contains no photos or image embeddings."
+documented = "no"
+documentation = ""
+source = "https://github.com/microsoft/onnxruntime/blob/v1.30.0/onnxruntime/core/platform/posix/telemetry.cc#L463"
+off = "Set ORT_DISABLE_TELEMETRY=1 on the immich-machine-learning container and recreate it. Immich v3.3.6 disabled this telemetry by default. IMMICH_TELEMETRY_INCLUDE and IMMICH_TELEMETRY_EXCLUDE control separate server instrumentation."
+off_documentation = "https://github.com/microsoft/onnxruntime/blob/v1.30.0/docs/Privacy.md"
+off_env = { ORT_DISABLE_TELEMETRY = "1" }
+off_recorded = "v3.3.5"
+started_in = "v3.3.0"
+started_on = "2026-10-07"
+change = "https://github.com/immich-app/immich/pull/31563"
+release_notes = "no"
+stopped_in = "v3.3.6"
+stopped_on = "2026-11-04"
+stopped_by = "https://github.com/immich-app/immich/pull/32956"
+stopped_note = "The release notes explain it: ONNX Runtime had enabled telemetry by default in a recent release."

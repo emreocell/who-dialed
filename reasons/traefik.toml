@@ -1,0 +1,28 @@
+image = "traefik"
+checked = "2026-12-26"
+
+[[site]]
+site = "traefik.io"
+hosts = ["update.traefik.io"]
+why = "Checks for a newer Traefik release."
+when = "Ten minutes after startup, then every 24 hours."
+sent = "Your public IP, which Traefik says it uses for usage statistics and marketing. Documentation says the version is also sent, but source shows no explicit version in the request."
+documented = "yes"
+documentation = "https://doc.traefik.io/traefik/v3.8/contributing/data-collection/"
+source = "https://github.com/traefik/traefik/blob/v3.8.3/pkg/version/version.go#L76"
+off = "Set global.checkNewVersion=false in the static configuration or pass --global.checknewversion=false. Disabling sendAnonymousUsage alone does not stop the version check."
+off_recorded = "v3.8.3"
+off_documentation = "https://doc.traefik.io/traefik/v3.8/contributing/data-collection/"
+
+[[site]]
+site = "github.com"
+hosts = ["api.github.com"]
+why = "Fetches the Traefik release list after update.traefik.io redirects the version check."
+when = "Ten minutes after startup, one second after the request to update.traefik.io. Then every 24 hours."
+sent = "A request for the release list with a go-github User-Agent. It includes no GitHub login token, and the version comparison happens locally."
+documented = "yes"
+documentation = "https://doc.traefik.io/traefik/v3.8/contributing/data-collection/"
+source = "https://github.com/traefik/traefik/blob/v3.8.3/pkg/version/version.go#L76"
+off = "Set global.checkNewVersion=false or pass --global.checknewversion=false. This stops both the version check and its redirect to GitHub."
+off_recorded = "v3.8.3"
+off_documentation = "https://doc.traefik.io/traefik/v3.8/contributing/data-collection/"

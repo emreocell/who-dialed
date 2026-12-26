@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "matomo",
+  "ref": "matomo:latest",
+  "version": "6.0.1-apache",
+  "digest": "sha256:f1ce5d6f3462d2f3e62839ebfa9653134c36772111bd3ff7cdd57ed7b17ab051",
+  "released": "2026-12-19",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:14:18Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

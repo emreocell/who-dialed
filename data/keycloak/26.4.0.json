@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "image": "keycloak",
+  "ref": "quay.io/keycloak/keycloak:26.4.0",
+  "version": "26.4.0",
+  "digest": "sha256:5f3fb534cde6bf006d79f5912473e5d2c828c707cdfc52e16972803aca9d43dd",
+  "released": "2025-09-30",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": [
+      "start-dev"
+    ]
+  },
+  "recorded": "2026-12-26T11:11:15Z",
+  "sites": {
+    "liquibase.com": {
+      "config.liquibase.com": {
+        "first_s": 117,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 7,
+        "requests": []
+      },
+      "config-endpoint.liquibase.com": {
+        "first_s": 118,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 7,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080,
+    41069
+  ],
+  "end": "running",
+  "minutes": 15
+}

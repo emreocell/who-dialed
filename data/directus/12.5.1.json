@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "image": "directus",
+  "ref": "directus/directus:12.5.1",
+  "version": "12.5.1",
+  "digest": "sha256:ef6fc027605ea659a972356e0c35fd7f88b02118b0b3a322dafbec3cc709fdab",
+  "released": "2026-10-23",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "ADMIN_EMAIL": "admin@example.com",
+      "ADMIN_PASSWORD": "measure-only",
+      "DB_CLIENT": "sqlite3",
+      "DB_FILENAME": "/directus/database/data.db",
+      "SECRET": "measure-only"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:37:39Z",
+  "sites": {
+    "npmjs.org": {
+      "registry.npmjs.org": {
+        "first_s": 1,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 6,
+        "requests": []
+      }
+    },
+    "directus.io": {
+      "telemetry.directus.io": {
+        "first_s": 41,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8055
+  ],
+  "end": "running",
+  "minutes": 15
+}

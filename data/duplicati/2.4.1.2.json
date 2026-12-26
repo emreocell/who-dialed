@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "image": "duplicati",
+  "ref": "duplicati/duplicati:latest",
+  "version": "2.4.1.2",
+  "digest": "sha256:c0bd06e8175b40ace43c3bfe1a4ba3e2f4e37127a27bd91a1b92846a35946937",
+  "released": "2026-11-30",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "DUPLICATI__WEBSERVICE_PASSWORD": "measure-only",
+      "SETTINGS_ENCRYPTION_KEY": "measure-only"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T08:47:12Z",
+  "sites": {
+    "duplicati.com": {
+      "updates.duplicati.com": {
+        "first_s": 66,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      },
+      "usage-reporter.duplicati.com": {
+        "first_s": 324,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8200
+  ],
+  "end": "running",
+  "minutes": 15
+}

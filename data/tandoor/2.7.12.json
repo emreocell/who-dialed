@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "image": "tandoor",
+  "ref": "vabene1111/recipes:latest",
+  "version": "2.7.12",
+  "digest": "sha256:03b17d8e70b94ea940df0e2d4ce39eacf25f89e8e1d15faeab44d69db6aea2d4",
+  "released": "2026-12-23",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "ALLOWED_HOSTS": "localhost,127.0.0.1",
+      "SECRET_KEY": "measure-only"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T09:08:05Z",
+  "sites": {
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 12,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 16,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

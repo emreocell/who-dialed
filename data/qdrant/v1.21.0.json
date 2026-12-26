@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "image": "qdrant",
+  "ref": "qdrant/qdrant:latest",
+  "version": "v1.21.0",
+  "digest": "sha256:2cbc4543e574deb7df55e41eea0acfe577765ed5c3eebd850e9b6000466aeb23",
+  "released": "2026-12-21",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:01:27Z",
+  "sites": {
+    "qdrant.io": {
+      "telemetry.qdrant.io": {
+        "first_s": 1,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 10,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    6333,
+    6334
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "image": "gitea",
+  "ref": "gitea/gitea:latest",
+  "version": "28.5.0",
+  "digest": "sha256:619803f3608fee9d3689e7747343f09ca341230a0c32122740802609b097fa3d",
+  "released": "2026-12-17",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:00:51Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    22,
+    3000
+  ],
+  "end": "running",
+  "minutes": 15
+}

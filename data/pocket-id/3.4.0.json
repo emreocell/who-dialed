@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "image": "pocket-id",
+  "ref": "ghcr.io/pocket-id/pocket-id:v3",
+  "version": "3.4.0",
+  "digest": "sha256:a8ea109244b62dec1384f70715ba6a9b1a3a155f86c6bcf8792a08915f85611d",
+  "released": "2026-12-24",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "APP_URL": "http://localhost:1411",
+      "ENCRYPTION_KEY": "bWVhc3VyZS1vbmx5bWVhc3VyZS1vbmx5bWVhc3VyZS0="
+    },
+    "volumes": [
+      "/app/data",
+      "/app/cache"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:01:15Z",
+  "sites": {
+    "pocket-id.org": {
+      "analytics.pocket-id.org": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    },
+    "fidoalliance.org": {
+      "c-mds.fidoalliance.org": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 282,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    1411
+  ],
+  "end": "running",
+  "minutes": 15
+}

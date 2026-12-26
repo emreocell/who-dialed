@@ -1,0 +1,27 @@
+image = "prowlarr"
+checked = "2026-12-26"
+
+[[site]]
+site = "prowlarr.com"
+hosts = ["indexers.prowlarr.com"]
+why = "Downloads Prowlarr's official indexer definitions and updates the local copies."
+when = "At startup and every 24 hours, even if you have configured no indexers."
+sent = "A request for the definitions package with its branch and schema version, plus Prowlarr's version and OS details. It includes no configured indexer list, credentials or search terms."
+documented = "yes"
+documentation = "https://wiki.servarr.com/prowlarr/system"
+source = "https://github.com/Prowlarr/Prowlarr/blob/v3.2.1.5871/src/NzbDrone.Core/IndexerVersions/IndexerDefinitionUpdateService.cs#L314"
+off = ""
+off_documentation = ""
+
+[[site]]
+site = "servarr.com"
+hosts = ["prowlarr.servarr.com"]
+why = "Fetches health notifications, checks the system clock and may check for Prowlarr updates."
+when = "At startup and every six hours. Builds over 14 days old also check for updates. Notifications are cached two hours."
+sent = "Version, OS, architecture, runtime and branch. Update checks add runtime version, database type, major version preference and, if analytics is enabled, an activity flag."
+documented = "partly"
+documentation = "https://wiki.servarr.com/prowlarr/system"
+source = "https://github.com/Prowlarr/Prowlarr/blob/v3.2.1.5871/src/NzbDrone.Core/HealthCheck/ServerSideNotificationService.cs#L48"
+off = ""
+off_note = "Turning analytics off does not stop it. We recorded 3.2.1.5871-ls174 with PROWLARR__LOG__ANALYTICSENABLED=false."
+off_documentation = "https://wiki.servarr.com/prowlarr/settings"

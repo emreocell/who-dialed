@@ -1,0 +1,51 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - run: pip install pytest ruff
+      - run: python -m pytest -q
+      - run: ruff check .
+      - run: python -m unittest discover -s site/tests
+      - run: node --test site/tests/compose.test.js
+      - run: python site/build.py data reasons images.toml public
+
+  # The whole way with a real Docker, on a case whose result is known.
+  known-case:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Immich 3.3.0 contacts Microsoft, 3.2.4 does not
+        id: compare
+        continue-on-error: true
+        uses: ./
+        with:
+          old: ghcr.io/immich-app/immich-machine-learning:v3.2.4
+          new: ghcr.io/immich-app/immich-machine-learning:v3.3.0
+          minutes: "3"
+      - run: test "${{ steps.compare.outcome }}" = failure
+      - name: The same is fine when it is allowed
+        uses: ./
+        with:
+          old: ghcr.io/immich-app/immich-machine-learning:v3.2.4
+          new: ghcr.io/immich-app/immich-machine-learning:v3.3.0
+          minutes: "3"
+          allow: microsoft.com

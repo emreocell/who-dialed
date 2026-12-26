@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "image": "wyoming-piper",
+  "ref": "rhasspy/wyoming-piper:latest",
+  "version": "2.5.7",
+  "digest": "sha256:c20e2b4db66e4deafab706bc9200243f6848e87d42e17aa9c7c22b7f8b9d7020",
+  "released": "2026-12-15",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/data"
+    ],
+    "command": [
+      "--voice",
+      "en_US-lessac-medium"
+    ]
+  },
+  "recorded": "2026-12-26T10:23:48Z",
+  "sites": {
+    "huggingface.co": {
+      "huggingface.co": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 12,
+        "requests": []
+      }
+    },
+    "hf.co": {
+      "us.aws.cdn.hf.co": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    10200
+  ],
+  "end": "running",
+  "minutes": 15
+}

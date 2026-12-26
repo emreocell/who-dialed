@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "image": "keycloak",
+  "ref": "quay.io/keycloak/keycloak:26.3.5",
+  "version": "26.3.5",
+  "digest": "sha256:357829ec7c4693397533035092ad13b0644bcc95ded311f33a3738c4d9e9bdba",
+  "released": "2025-09-25",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": [
+      "start-dev"
+    ]
+  },
+  "recorded": "2026-12-26T11:11:15Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080,
+    39645
+  ],
+  "end": "running",
+  "minutes": 15
+}

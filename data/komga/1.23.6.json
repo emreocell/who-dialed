@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "komga",
+  "ref": "gotson/komga:1.23.6",
+  "version": "1.23.6",
+  "digest": "sha256:09129eae6eff50337f039bd6e99d995126cb03226950c80e9864cbc05f10a661",
+  "released": "2025-11-28",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:11:15Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    25600
+  ],
+  "end": "running",
+  "minutes": 15
+}

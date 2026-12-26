@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "image": "nocodb",
+  "ref": "nocodb/nocodb:latest",
+  "version": "2026.12.0",
+  "digest": "sha256:21ad9b7518dce838a8c858a642405b2341f1f795b0ac5f5f98e4c89fbdde9d11",
+  "released": "2026-12-18",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T09:01:52Z",
+  "sites": {
+    "nocodb.com": {
+      "telemetry.nocodb.com": {
+        "first_s": 80,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 7,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5433,
+    8080
+  ],
+  "end": "running",
+  "minutes": 15
+}

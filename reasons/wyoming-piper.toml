@@ -1,0 +1,14 @@
+image = "wyoming-piper"
+checked = "2026-12-26"
+
+[[site]]
+site = "huggingface.co"
+hosts = ["huggingface.co", "us.aws.cdn.hf.co"]
+why = "Downloads the text-to-speech voice chosen with --voice."
+when = "At start-up, if the voice files are missing from the data folder. Later starts reuse the saved files."
+sent = "Plain download requests for the voice files. The address contains the voice name and language. The code adds no account, token or request body."
+documented = "yes"
+documentation = "https://github.com/home-assistant/addons/blob/master/piper/DOCS.md"
+source = "https://github.com/rhasspy/wyoming-piper/blob/v2.5.7/wyoming_piper/download.py#L47"
+off = "Put the voice's .onnx and .onnx.json files in the data folder before the first start, and leave --update-voices off. Keep the data folder on a volume, so the download happens once."
+off_documentation = ""

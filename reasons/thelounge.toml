@@ -1,0 +1,14 @@
+image = "thelounge"
+checked = "2026-12-26"
+
+[[site]]
+site = "github.com"
+hosts = ["api.github.com"]
+why = "Checks for a newer release of The Lounge."
+when = "When the server starts, then about once a day until it finds a newer release."
+sent = "A request for the public release list. The User-Agent names The Lounge, without the installed version."
+documented = "partly"
+documentation = "https://thelounge.chat/docs/usage"
+source = "https://github.com/thelounge/thelounge/blob/v4.5.2/server/plugins/changelog.ts#L37"
+off = ""
+off_documentation = ""

@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "image": "firefly-iii",
+  "ref": "fireflyiii/core:latest",
+  "version": "v6.7.24",
+  "digest": "sha256:86e8bc9be181fb36f038d262b5246ba21e4dc350238096609ccb9f2dd33ea46b",
+  "released": "2026-12-25",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "APP_KEY": "measure-onlymeasure-onlymeasure-",
+      "DB_CONNECTION": "sqlite"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:50:53Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080,
+    9000
+  ],
+  "end": "running",
+  "minutes": 15
+}

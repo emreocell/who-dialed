@@ -1,0 +1,16 @@
+image = "navidrome"
+checked = "2026-12-26"
+
+[[site]]
+site = "navidrome.org"
+hosts = ["www.navidrome.org"]
+why = "Downloads the list of background images for the login page."
+when = "At startup, even if nobody visits the login page. The list is cached for 24 hours."
+sent = "A request for the image list with the Navidrome version. Individual images are fetched separately when requested."
+documented = "yes"
+documentation = "https://navidrome.org/docs/usage/configuration/options/"
+source = "https://github.com/navidrome/navidrome/blob/v0.66.0/server/backgrounds/handler.go#L116"
+off = "Set ND_ENABLEEXTERNALSERVICES=false, or EnableExternalServices=false in the configuration file. The default background then becomes an embedded offline image. A custom UILoginBackgroundURL without a leading slash also works. Disabling Insights alone does not."
+off_documentation = "https://navidrome.org/docs/usage/configuration/options/"
+off_env = { ND_ENABLEEXTERNALSERVICES = "false" }
+off_recorded = "0.66.0"

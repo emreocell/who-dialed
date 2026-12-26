@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "immich-machine-learning",
+  "ref": "ghcr.io/immich-app/immich-machine-learning:v3.2.4",
+  "version": "v3.2.4",
+  "digest": "sha256:e16c2f166a8174901959fdf85e2e4c7bd1ebc4b37e0b6655de97c41408a260c4",
+  "released": "2026-09-28",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T09:17:58Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3003
+  ],
+  "end": "running",
+  "minutes": 15
+}

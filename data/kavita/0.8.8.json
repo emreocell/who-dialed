@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "image": "kavita",
+  "ref": "jvmilazz0/kavita:0.8.8",
+  "version": "0.8.8",
+  "digest": "sha256:22c42f3cc83fb98b98a6d6336200b615faf2cfd2db22dab363136744efda1bb0",
+  "released": "2025-10-23",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:02:33Z",
+  "sites": {
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 19,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    },
+    "github.com": {
+      "api.github.com": {
+        "first_s": 22,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5000
+  ],
+  "end": "running",
+  "minutes": 15
+}

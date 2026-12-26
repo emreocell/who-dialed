@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "image": "radarr",
+  "ref": "lscr.io/linuxserver/radarr:6.0.4.10291-ls289",
+  "version": "6.0.4.10291-ls289",
+  "digest": "sha256:6c0948b42c149e36bb3dbc0b64d36c77b2d3c9dccf1b424c4f72af1e57ba0c21",
+  "released": "2025-12-14",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:47:49Z",
+  "sites": {
+    "servarr.com": {
+      "radarr.servarr.com": {
+        "first_s": 20,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 13,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    7878
+  ],
+  "end": "running",
+  "minutes": 15
+}

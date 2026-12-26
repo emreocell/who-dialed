@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "image": "sonarr",
+  "ref": "lscr.io/linuxserver/sonarr:4.0.16.2944-ls300",
+  "version": "4.0.16.2944-ls300",
+  "digest": "sha256:8b9f2138ec50fc9e521960868f79d2ad0d529bc610aef19031ea8ff80b54c5e0",
+  "released": "2025-12-19",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:50:03Z",
+  "sites": {
+    "sonarr.tv": {
+      "services.sonarr.tv": {
+        "first_s": 40,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 14,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8989
+  ],
+  "end": "running",
+  "minutes": 15
+}

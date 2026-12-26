@@ -1,0 +1,48 @@
+image = "directus"
+checked = "2026-12-26"
+
+[[site]]
+site = "npmjs.org"
+hosts = ["registry.npmjs.org"]
+why = "Checks the npm registry for a newer Directus release."
+when = "At container start, when the installed version is known. Seen after one second."
+sent = "A request for the directus package details. It includes no installation ID, and the version comparison happens locally."
+documented = "partly"
+documentation = "https://directus.com/docs/community/codebase/overview"
+source = "https://github.com/directus/directus/blob/v12.8.0/packages/update-check/src/index.ts#L17"
+off = ""
+off_documentation = ""
+
+[[site]]
+site = "directus.com"
+hosts = ["telemetry.directus.com"]
+why = "Reports Directus installation details and aggregate usage statistics."
+when = "At startup if no startup lock is present, seen after 62 seconds. Then every six hours."
+sent = "Your PUBLIC_URL, project ID, version, database type and size, file volume, user and schema counts, feature indicators, extension counts and aggregate API request statistics."
+documented = "yes"
+documentation = "https://directus.com/docs/licensing/telemetry"
+source = "https://github.com/directus/directus/blob/v12.8.0/api/src/telemetry/lib/send-report.ts#L31"
+off = ""
+off_note = "TELEMETRY=false works only with a license that permits it. The Core tier and Open Innovation Grant require telemetry. We recorded 12.8.0 without a license and with TELEMETRY=false, and it still contacted this site."
+off_documentation = "https://directus.com/docs/licensing/telemetry"
+started_in = "12.6.0"
+started_on = "2026-10-27"
+change = "https://github.com/directus/directus/pull/28385"
+release_notes = "yes"
+
+[[site]]
+site = "directus.io"
+hosts = ["telemetry.directus.io"]
+why = "Sends a usage report about this installation to Directus."
+when = "Shortly after start, and then every 6 hours."
+sent = "Public URL, project ID, Directus version, database type, counts of users, items, files, flows and extensions, storage sizes, and some feature flags."
+documented = "yes"
+documentation = "https://directus.com/docs/licensing/telemetry"
+source = "https://github.com/directus/directus/blob/v11.14.0/api/src/schedules/telemetry.ts#L32"
+off = "Set TELEMETRY=false and restart Directus."
+off_documentation = "https://directus.com/docs/configuration/general"
+stopped_in = "12.6.0"
+stopped_on = "2026-10-27"
+stopped_by = "https://github.com/directus/directus/pull/28385"
+stopped_note = "Directus changed the default telemetry address from telemetry.directus.io to telemetry.directus.com. The reports continue."
+off_env = { TELEMETRY = "false" }

@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "image": "ghost",
+  "ref": "ghost:6.10.3",
+  "version": "6.10.3-bookworm",
+  "digest": "sha256:808ad1a4aac2eba4177ba3a17aa3cc3cd11c3fbe700f3173ca126474362d084c",
+  "released": "2025-12-30",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "NODE_ENV": "development",
+      "url": "http://localhost:2368"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:42:21Z",
+  "sites": {
+    "gravatar.com": {
+      "www.gravatar.com": {
+        "first_s": 71,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    2368
+  ],
+  "end": "running",
+  "minutes": 15
+}

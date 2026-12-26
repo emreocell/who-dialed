@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "image": "bazarr",
+  "ref": "lscr.io/linuxserver/bazarr:latest",
+  "version": "v1.6.3-ls378",
+  "digest": "sha256:80949d78aac6b9b1fb7a242b480e74b0370a80be966fc14bdd2133ecd93098fa",
+  "released": "2026-12-23",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T08:45:39Z",
+  "sites": {
+    "github.com": {
+      "api.github.com": {
+        "first_s": 6,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    },
+    "jsdelivr.net": {
+      "cdn.jsdelivr.net": {
+        "first_s": 9,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    6767
+  ],
+  "end": "running",
+  "minutes": 15
+}

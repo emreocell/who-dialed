@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "prometheus",
+  "ref": "prom/prometheus:latest",
+  "version": "v3.17.0",
+  "digest": "sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c",
+  "released": "2026-12-11",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:29:36Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    9090
+  ],
+  "end": "running",
+  "minutes": 15
+}

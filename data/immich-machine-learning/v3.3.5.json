@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "image": "immich-machine-learning",
+  "ref": "ghcr.io/immich-app/immich-machine-learning:v3.3.5",
+  "version": "v3.3.5",
+  "digest": "sha256:5b28c9352c8374b8a1ed96fbdd8d6755fea6e43510ec43fdf6538aa02ea40f56",
+  "released": "2026-10-21",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T09:17:59Z",
+  "sites": {
+    "microsoft.com": {
+      "mobile.events.data.microsoft.com": {
+        "first_s": 19,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 26,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3003
+  ],
+  "end": "running",
+  "minutes": 15
+}

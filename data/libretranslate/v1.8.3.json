@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "image": "libretranslate",
+  "ref": "libretranslate/libretranslate:v1.8.3",
+  "version": "v1.8.3",
+  "digest": "sha256:bc1aeac6c085d35338a63d9231257ef7517b633e5ee2a16df83edaa71b3caf0a",
+  "released": "2025-12-04",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "LT_LOAD_ONLY": "en,tr"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:11:14Z",
+  "sites": {
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 6,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    },
+    "argos-net.com": {
+      "argos-net.com": {
+        "first_s": 7,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5000
+  ],
+  "end": "running",
+  "minutes": 15
+}

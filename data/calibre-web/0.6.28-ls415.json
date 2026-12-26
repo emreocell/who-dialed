@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "calibre-web",
+  "ref": "lscr.io/linuxserver/calibre-web:latest",
+  "version": "0.6.28-ls415",
+  "digest": "sha256:280408b88e21b7ea835ab8b2840ac042fe82b22dfa06623439dafe1c88ead430",
+  "released": "2026-12-20",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:49:35Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8083
+  ],
+  "end": "running",
+  "minutes": 15
+}

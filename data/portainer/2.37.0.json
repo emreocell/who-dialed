@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "portainer",
+  "ref": "portainer/portainer-ce:2.37.0",
+  "version": "2.37.0",
+  "digest": "sha256:b48a491b8d2838c7ee98da6e00e32a04d0347a26466f48b20fb11e484e28f32a",
+  "released": "2025-12-10",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:46:36Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8000,
+    9000,
+    9443
+  ],
+  "end": "running",
+  "minutes": 15
+}

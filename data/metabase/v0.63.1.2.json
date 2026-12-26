@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "image": "metabase",
+  "ref": "metabase/metabase:v0.63.1.2",
+  "version": "v0.63.1.2",
+  "digest": "sha256:98ce8b44f0fe2929e267c7c19df5e54001ca8bff40ffa43a54b806a89e107757",
+  "released": "2026-07-17",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "JAVA_OPTS": "-Xmx900m"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:18:50Z",
+  "sites": {
+    "liquibase.com": {
+      "config-endpoint.liquibase.com": {
+        "first_s": 227,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 7,
+        "requests": []
+      },
+      "config.liquibase.com": {
+        "first_s": 227,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 7,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3000
+  ],
+  "end": "running",
+  "minutes": 15
+}

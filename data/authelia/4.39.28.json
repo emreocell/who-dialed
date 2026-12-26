@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "image": "authelia",
+  "ref": "authelia/authelia:latest",
+  "version": "4.39.28",
+  "digest": "sha256:bd97cff4fcbf715b5ff1f9ae286afbe6033afce385302520b0368122d43a6f54",
+  "released": "2026-09-17",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/config"
+    ],
+    "command": [
+      "/bin/sh",
+      "-c",
+      "set -eu\ncat > /config/users_database.yml <<'USERS'\nusers:\n  authelia:\n    disabled: true\n    displayname: \"Test User\"\n    password: \"$argon2id$v=19$m=32768,t=1,p=8$eUhVT1dQa082YVk2VUhDMQ$E8QI4jHbUBt3EdsU1NFDu4Bq5jObKNx7nBKSn1EYQxk\"\n    email: authelia@authelia.com\n    groups: [admins, dev]\nUSERS\ncat > /config/configuration.yml <<'CONFIG'\nidentity_validation:\n  reset_password:\n    jwt_secret: \"measure-onlymeasure-onlymeasure-only\"\nauthentication_backend:\n  file:\n    path: /config/users_database.yml\naccess_control:\n  default_policy: one_factor\nsession:\n  secret: \"measure-onlymeasure-onlymeasure-only\"\n  cookies:\n    - domain: example.com\n      authelia_url: https://authelia.example.com\nstorage:\n  encryption_key: \"measure-onlymeasure-onlymeasure-only\"\n  local:\n    path: /config/db.sqlite3\nnotifier:\n  filesystem:\n    filename: /config/notification.txt\nCONFIG\nexec authelia --config /config/configuration.yml\n"
+    ]
+  },
+  "recorded": "2026-12-26T08:31:02Z",
+  "sites": {
+    "cloudflare.com": {
+      "time.cloudflare.com": {
+        "first_s": 1,
+        "ports": [
+          "udp/123"
+        ],
+        "named_by": [
+          "dns"
+        ],
+        "answered": null,
+        "packets": 1,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    9091
+  ],
+  "end": "running",
+  "minutes": 15
+}

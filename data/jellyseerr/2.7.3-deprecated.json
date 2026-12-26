@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "jellyseerr",
+  "ref": "fallenbagel/jellyseerr:latest",
+  "version": "2.7.3-deprecated",
+  "digest": "sha256:91edd5620e51ed512ecdfd8b2e157c473faf385edf88c3764dc9ec32d310c0df",
+  "released": "2026-10-13",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:09:33Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5055
+  ],
+  "end": "running",
+  "minutes": 15
+}

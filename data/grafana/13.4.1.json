@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "image": "grafana",
+  "ref": "grafana/grafana:latest",
+  "version": "13.4.1",
+  "digest": "sha256:5733544633c2af3000acf7cb689848aaa9a87f8562d15e3f27b3f0f1341263a7",
+  "released": "2026-12-21",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T08:46:47Z",
+  "sites": {
+    "grafana.com": {
+      "grafana.com": {
+        "first_s": 30,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 55,
+        "requests": []
+      }
+    },
+    "storage.googleapis.com": {
+      "storage.googleapis.com": {
+        "first_s": 32,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 10,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3000
+  ],
+  "end": "running",
+  "minutes": 15
+}

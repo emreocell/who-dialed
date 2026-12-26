@@ -1,0 +1,49 @@
+image = "emby"
+checked = "2026-12-26"
+
+[[site]]
+site = "github.com"
+hosts = ["api.github.com"]
+why = "Checks the Emby release list on GitHub for a newer server version."
+when = "At startup. Older published source also repeats the check every 24 hours. The current schedule could not be confirmed."
+sent = "A request for the public Emby release list. A 2022 log shows no parameters in the address. The headers sent by the current version are not known."
+documented = "partly"
+documentation = "https://emby.media/support/articles/Server-Settings.html"
+source = "https://github.com/MediaBrowser/Emby/blob/master/Emby.Server.Implementations/ScheduledTasks/SystemUpdateTask.cs#L72"
+off = ""
+off_documentation = ""
+
+[[site]]
+site = "mb3admin.com"
+hosts = ["www.mb3admin.com"]
+why = "Fetches the Emby plugin catalog to check installed plugins for updates."
+when = "At startup. Older published source also repeats the plugin check every 24 hours. The current schedule could not be confirmed."
+sent = "A request for the public plugin list. A 2022 log shows no parameters in the address. What the current version sends in full is not known."
+documented = "partly"
+documentation = "https://emby.media/support/articles/Premiere-Key-Invalid.html"
+source = "https://github.com/MediaBrowser/Emby/blob/master/Emby.Server.Implementations/Updates/InstallationManager.cs#L216"
+off = ""
+off_documentation = ""
+
+[[site]]
+site = "ipify.org"
+hosts = ["api.ipify.org"]
+why = "Looks up the public IP address of the server so Emby apps can connect remotely."
+when = "Shortly after startup, according to a forum report and this recording. Whether and how often it repeats is not known."
+sent = "A web request to the ipify address service, which sees the public IP address of the server. The other contents are not known because the current code is not public."
+documented = "partly"
+documentation = "https://emby.media/support/articles/Connectivity.html"
+off = ""
+off_documentation = ""
+
+[[site]]
+site = "embydata.com"
+hosts = ["embydata.com"]
+why = "Probably downloads plugin updates. Emby's public plugin catalog points to files on this host."
+when = "Seen once, 8 seconds after the first start. The trigger is probably the plugin update check. Later timing is not known."
+sent = "Not known, because the current code is not public. Older published source requests the file address given in the plugin catalog."
+documented = "partly"
+documentation = "https://emby.media/support/articles/Server-Settings.html"
+source = "https://github.com/MediaBrowser/Emby/blob/master/Emby.Server.Implementations/Updates/InstallationManager.cs#L578"
+off = ""
+off_documentation = ""

@@ -1,0 +1,30 @@
+image = "duplicati"
+checked = "2026-12-26"
+
+[[site]]
+site = "duplicati.com"
+hosts = ["updates.duplicati.com"]
+why = "Checks for a newer Duplicati release."
+when = "About one minute after the first start, then once a week by default."
+sent = "A GET request for the version file of the release channel. Headers carry the Duplicati version, an installation ID and the package type."
+documented = "yes"
+documentation = "https://docs.duplicati.com/duplicati-programs/command-line-interface-cli-1/autoupdater"
+source = "https://github.com/duplicati/duplicati/blob/v2.4.1.2_stable_2026-11-30/Duplicati/Library/AutoUpdater/UpdaterManager.cs#L266"
+off = "Set the environment variable AUTOUPDATER_Duplicati_SKIP_UPDATE=true (from version 2.4.1.0). It also stops manual checks. To stop only automatic checks, start the server with --disable-update-check."
+off_documentation = "https://docs.duplicati.com/duplicati-programs/command-line-interface-cli-1/autoupdater.md"
+off_env = { AUTOUPDATER_Duplicati_SKIP_UPDATE = "true" }
+off_recorded = "2.4.1.2"
+
+[[site]]
+site = "duplicati.com"
+hosts = ["usage-reporter.duplicati.com"]
+why = "Sends anonymous usage statistics to the Duplicati project."
+when = "About five minutes after start-up, because events are collected before sending. Later events, such as backups, are sent in the same way."
+sent = "A reporter ID, operating system and version, .NET version, package type, Duplicati version and a list of events. After an unused start, the code shows a \"Started\" event."
+documented = "yes"
+documentation = "https://docs.duplicati.com/security-and-secrets/telemetry-collection"
+source = "https://github.com/duplicati/duplicati/blob/v2.4.1.2_stable_2026-11-30/Duplicati/Library/UsageReporter/ReportSetUploader.cs#L85"
+off = "Set the environment variable USAGEREPORTER_Duplicati_LEVEL=none before start. The choice \"None / disabled\" in the settings page still leaves the start-up event."
+off_documentation = "https://docs.duplicati.com/security-and-secrets/telemetry-collection"
+off_env = { USAGEREPORTER_Duplicati_LEVEL = "none" }
+off_recorded = "2.4.1.2"

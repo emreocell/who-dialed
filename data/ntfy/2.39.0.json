@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "ntfy",
+  "ref": "binwiederhier/ntfy:latest",
+  "version": "2.39.0",
+  "digest": "sha256:0d9454429e6ae94723076da75068319e9ad6a9a0d1a4cf73004ba9f21a48e16d",
+  "released": "2026-12-22",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": [
+      "serve"
+    ]
+  },
+  "recorded": "2026-12-26T07:15:58Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

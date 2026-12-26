@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "privatebin",
+  "ref": "privatebin/nginx-fpm-alpine:latest",
+  "version": "2.1.1",
+  "digest": "sha256:bbfac6c86b0af050d7a8c3706ed21c9adf3e1ff792e3f790f683f279f682e47c",
+  "released": "2026-12-26",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:35:46Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080
+  ],
+  "end": "running",
+  "minutes": 15
+}

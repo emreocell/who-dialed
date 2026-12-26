@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "image": "siyuan",
+  "ref": "b3log/siyuan:v3.5.1",
+  "version": "v3.5.1",
+  "digest": "sha256:bac87c146ebd11338be28b392971944bcf76a4c530e3ec2384eed5ceb37b9bf3",
+  "released": "2025-12-23",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/siyuan/workspace"
+    ],
+    "command": [
+      "--workspace=/siyuan/workspace/",
+      "--accessAuthCode=measure-only"
+    ]
+  },
+  "recorded": "2026-12-26T11:48:41Z",
+  "sites": {
+    "b3logfile.com": {
+      "siyuan-sync.b3logfile.com": {
+        "first_s": 33,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 7,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    6806
+  ],
+  "end": "running",
+  "minutes": 15
+}

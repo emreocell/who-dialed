@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "image": "libretranslate",
+  "ref": "libretranslate/libretranslate:latest",
+  "version": "c8c79a3cb672",
+  "digest": "sha256:c8c79a3cb672ca300b0b34f2091c3ccf8027676305abd0f2a357d595e7e78bba",
+  "released": "2026-12-22",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "LT_LOAD_ONLY": "en,tr"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T09:41:03Z",
+  "sites": {
+    "argos-net.com": {
+      "argos-net.com": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    },
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    },
+    "github.com": {
+      "github.com": {
+        "first_s": 10,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    },
+    "microsoft.com": {
+      "mobile.events.data.microsoft.com": {
+        "first_s": 10,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 40,
+        "requests": []
+      }
+    },
+    "release-assets.githubusercontent.com": {
+      "release-assets.githubusercontent.com": {
+        "first_s": 11,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5000
+  ],
+  "end": "running",
+  "minutes": 15
+}

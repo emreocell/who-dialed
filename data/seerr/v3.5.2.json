@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "image": "seerr",
+  "ref": "ghcr.io/seerr-team/seerr:latest",
+  "version": "v3.5.2",
+  "digest": "sha256:aadee014b40e28cf9aa4928bc9d1183a6eb08f8c44d543cddc9efdcb16549be2",
+  "released": "2026-11-12",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:50:51Z",
+  "sites": {
+    "npmjs.org": {
+      "registry.npmjs.org": {
+        "first_s": 5,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5055
+  ],
+  "end": "running",
+  "minutes": 15.0
+}

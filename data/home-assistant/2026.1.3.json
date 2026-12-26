@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "image": "home-assistant",
+  "ref": "ghcr.io/home-assistant/home-assistant:2026.1.3",
+  "version": "2026.1.3",
+  "digest": "sha256:c36741490472518338323db8ee67775d7df70d2fa1f68eff9b9e63679fe64a18",
+  "released": "2026-01-23",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:53:05Z",
+  "sites": {
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 7,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    },
+    "home-assistant.io": {
+      "alerts.home-assistant.io": {
+        "first_s": 22,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 6,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {
+    "224.0.0.0/4": 19,
+    "240.0.0.0/4": 2
+  },
+  "listening": [
+    8123,
+    18554,
+    18555
+  ],
+  "end": "running",
+  "minutes": 15
+}

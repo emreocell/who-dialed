@@ -1,0 +1,14 @@
+image = "siyuan"
+checked = "2026-12-26"
+
+[[site]]
+site = "b3logfile.com"
+hosts = ["siyuan-sync.b3logfile.com"]
+why = "Asks the SiYuan cloud server for the latest version information."
+when = "Shortly after start-up, then every 6 hours."
+sent = "A GET request to /apis/siyuan/version with the installed SiYuan version in the address. The User-Agent header names SiYuan and a version."
+documented = "partly"
+documentation = "https://github.com/siyuan-note/siyuan/blob/v3.9.1/app/guide/20210808180117-6v0mkxr/20200923234011-ieuun1p/20210808180303-xaduj2o/20260614104204-staofnm.sy"
+source = "https://github.com/siyuan-note/siyuan/blob/v3.9.1/kernel/util/rhy.go#L77"
+off = ""
+off_documentation = ""

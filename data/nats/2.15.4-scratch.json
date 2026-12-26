@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "nats",
+  "ref": "nats:latest",
+  "version": "2.15.4-scratch",
+  "digest": "sha256:a12897667ebef56d372cf2d3cc18bdea3491c1af362e641e28668f71e83fe23d",
+  "released": "2026-12-16",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:16:04Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    4222,
+    6222,
+    8222
+  ],
+  "end": "running",
+  "minutes": 15
+}

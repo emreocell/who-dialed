@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "image": "nginx",
+  "ref": "lscr.io/linuxserver/nginx:latest",
+  "version": "1.30.9-r0-ls392",
+  "digest": "sha256:989a40c65e631267d3c196e6dc4e8bf72bde7e7a25c43e1e0b2b178a47e32a5b",
+  "released": "2026-12-17",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/config"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:29:45Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80,
+    443,
+    9000
+  ],
+  "end": "running",
+  "minutes": 15
+}

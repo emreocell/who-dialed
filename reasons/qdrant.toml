@@ -1,0 +1,16 @@
+image = "qdrant"
+checked = "2026-12-26"
+
+[[site]]
+site = "qdrant.io"
+hosts = ["telemetry.qdrant.io"]
+why = "Sends anonymized Qdrant usage statistics to the Qdrant team."
+when = "At startup, then one hour after each attempt."
+sent = "Anonymized data: a random process ID, build and configuration details, collection statistics, cluster and request counters, memory, hardware, search pool and applicable quota details. Per-collection detail is disabled."
+documented = "yes"
+documentation = "https://qdrant.tech/documentation/ops-configuration/usage-statistics/"
+source = "https://github.com/qdrant/qdrant/blob/v1.21.0/src/common/telemetry_reporting.rs#L57"
+off = "Use one of these: set QDRANT__TELEMETRY_DISABLED=true, set telemetry_disabled: true in the configuration, or pass --disable-telemetry."
+off_documentation = "https://qdrant.tech/documentation/ops-configuration/usage-statistics/"
+off_env = { QDRANT__TELEMETRY_DISABLED = "true" }
+off_recorded = "v1.21.0"

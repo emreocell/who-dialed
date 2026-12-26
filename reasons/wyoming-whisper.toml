@@ -1,0 +1,14 @@
+image = "wyoming-whisper"
+checked = "2026-12-26"
+
+[[site]]
+site = "huggingface.co"
+hosts = ["huggingface.co", "us.aws.cdn.hf.co", "cas-server.xethub.hf.co"]
+why = "Downloads the speech-to-text model chosen with --model."
+when = "At start-up, if the model is missing from the data folder. Later starts load the saved copy without contacting Hugging Face."
+sent = "Requests for the model name and its files. The Hugging Face library adds its own version and the Python version. It adds an access token only if one is configured."
+documented = "yes"
+documentation = "https://github.com/rhasspy/wyoming-faster-whisper/blob/v3.13.0/README.md#running-without-internet-access"
+source = "https://github.com/rhasspy/wyoming-faster-whisper/blob/v3.13.0/wyoming_faster_whisper/models.py#L324"
+off = "Once the model is in the data folder, set WYO_WHISPER_LOCAL_FILES_ONLY=true. Without the model the start then fails. Keep the data folder on a volume, so the download happens once."
+off_documentation = "https://github.com/rhasspy/wyoming-faster-whisper/blob/v3.13.0/README.md#running-without-internet-access"

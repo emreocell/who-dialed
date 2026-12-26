@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "image": "langfuse",
+  "ref": "langfuse/langfuse:2",
+  "version": "2.95.11",
+  "digest": "sha256:85c278dcab96c15db94191a5c1664f85aba2d7fb6771a00e99681c902c4b7015",
+  "released": "2025-11-07",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "DATABASE_URL": "postgresql://postgres:measure-only@127.0.0.1:5432/postgres",
+      "NEXTAUTH_SECRET": "measure-only",
+      "NEXTAUTH_URL": "http://localhost:3000",
+      "SALT": "measure-only"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:13:50Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3000
+  ],
+  "end": "running",
+  "minutes": 15
+}

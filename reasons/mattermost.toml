@@ -1,0 +1,16 @@
+image = "mattermost"
+checked = "2026-12-26"
+
+[[site]]
+site = "mattermost.com"
+hosts = ["notices.mattermost.com", "securityupdatecheck.mattermost.com", "stun.global.calls.mattermost.com"]
+why = "Fetches product notices, checks for security bulletins, and finds the server's public address for calls."
+when = "Notices: at start-up, then hourly. Security check: at start-up, then at most once every 24 hours. Address lookup: when the Calls plugin starts."
+sent = "Notices: a plain download request. Security check: server ID, version, edition flag, database type, operating system, test flag, user, active user and team counts. Address lookup: an empty STUN request."
+documented = "yes"
+documentation = "https://docs.mattermost.com/administration-guide/configure/site-configuration-settings"
+source = "https://github.com/mattermost/mattermost/blob/v12.2.1/server/channels/app/product_notices.go#L344"
+off = "Set these four lines, or change the same settings in the System Console: admin notices, end user notices, security alerts, and the ICE servers of the Calls plugin."
+off_documentation = "https://docs.mattermost.com/administration-guide/configure/site-configuration-settings"
+off_env = { MM_ANNOUNCEMENTSETTINGS_ADMINNOTICESENABLED = "false", MM_ANNOUNCEMENTSETTINGS_USERNOTICESENABLED = "false", MM_SERVICESETTINGS_ENABLESECURITYFIXALERT = "false", MM_CALLS_ICE_SERVERS_CONFIGS = "[]" }
+off_recorded = "12.2.1"

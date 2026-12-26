@@ -1,0 +1,17 @@
+image = "tandoor"
+checked = "2026-12-26"
+
+[[site]]
+site = "raw.githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+library = "LiteLLM"
+why = "Downloads a public list of AI model prices for the bundled LiteLLM library."
+when = "At every start, also when no AI provider is set up."
+sent = "A plain request for model_prices_and_context_window.json in the LiteLLM repository. The code adds no recipes or user data."
+documented = "no"
+documentation = ""
+source = "https://github.com/BerriAI/litellm/blob/v1.106.2/litellm/__init__.py#L567"
+off = "Set the environment variable LITELLM_LOCAL_MODEL_COST_MAP=True. LiteLLM then uses the price list inside its own package."
+off_documentation = "https://docs.litellm.ai/docs/proxy/keep_prices_up_to_date"
+off_env = { LITELLM_LOCAL_MODEL_COST_MAP = "True" }
+off_recorded = "2.7.12"

@@ -1,0 +1,38 @@
+image = "pihole"
+checked = "2026-12-26"
+
+[[site]]
+site = "githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+why = "Downloads StevenBlack's Unified Hosts List, the default Pi-hole blocking list."
+when = "On first startup without a Gravity database, seen after one second. Scheduled Gravity updates download it again."
+sent = "A request for the blocking list. Later requests can include cache headers. Gravity also looks up this hostname to check that DNS works."
+documented = "yes"
+documentation = "https://docs.pi-hole.net/"
+source = "https://github.com/pi-hole/docker-pi-hole/blob/2026.12.0/src/bash_functions.sh#L109"
+off = "Disable or remove the StevenBlack subscription in Lists to stop future downloads. An existing initialized Gravity database prevents the first-run download. No dedicated Docker environment switch for that download was found."
+off_documentation = "https://docs.pi-hole.net/"
+
+[[site]]
+site = "github.com"
+hosts = ["api.github.com"]
+why = "Checks for newer Pi-hole Core, web interface, FTL and Docker releases."
+when = "At container start, seen after four seconds, then daily."
+sent = "Requests for the latest release of each applicable component. They include no local configuration or installation ID."
+documented = "partly"
+documentation = "https://docs.pi-hole.net/main/pihole-command/"
+source = "https://github.com/pi-hole/pi-hole/blob/v6.7/advanced/Scripts/updatecheck.sh#L53"
+off = ""
+off_documentation = ""
+
+[[site]]
+site = "github.com"
+hosts = ["github.com"]
+why = "Fetches Git reference hashes to compare Pi-hole Core, web and FTL versions."
+when = "At container start, seen after four seconds, then daily."
+sent = "Git requests that list references in Pi-hole repositories. They do not upload local configuration or check out a repository."
+documented = "partly"
+documentation = "https://docs.pi-hole.net/main/pihole-command/"
+source = "https://github.com/pi-hole/pi-hole/blob/v6.7/advanced/Scripts/updatecheck.sh#L60"
+off = ""
+off_documentation = ""

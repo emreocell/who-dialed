@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "image": "seaweedfs",
+  "ref": "chrislusf/seaweedfs:latest",
+  "version": "4.59",
+  "digest": "sha256:99e4fa17c0e5e449e75faa67957a6216b4c342f9c5ab868474c25d5f028c3aef",
+  "released": "2026-12-21",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/data"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:35:46Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    7333,
+    8090,
+    8181,
+    8333,
+    8888,
+    9101,
+    9333,
+    9340,
+    12535,
+    17777,
+    18333,
+    18888,
+    19333,
+    19340,
+    22535,
+    23646,
+    33646
+  ],
+  "end": "running",
+  "minutes": 15
+}

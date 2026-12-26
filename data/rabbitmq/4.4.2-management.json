@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "image": "rabbitmq",
+  "ref": "rabbitmq:4-management",
+  "version": "4.4.2-management",
+  "digest": "sha256:55a4d0c7057da93a9888eaba861745a673c863b6fd161e2bb01f0de4802c1df5",
+  "released": "2026-12-14",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:35:04Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    4369,
+    5672,
+    15672,
+    15692,
+    25672
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "image": "pgadmin",
+  "ref": "dpage/pgadmin4:latest",
+  "version": "9.20.0",
+  "digest": "sha256:be5b963a2c81bef2aef121e88d0258842b9594f096d83eb95ab6b11f071e1077",
+  "released": "2026-12-08",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "PGADMIN_DEFAULT_EMAIL": "measure-only@example.com",
+      "PGADMIN_DEFAULT_PASSWORD": "measure-only"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:29:06Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    25,
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

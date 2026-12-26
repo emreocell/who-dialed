@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "audiobookshelf",
+  "ref": "ghcr.io/advplyr/audiobookshelf:latest",
+  "version": "3.0.1",
+  "digest": "sha256:75bb72d40f0bc36791f24c3a1aef95cd4ddab3e1e39ad5eab9ea4fca91a9ef69",
+  "released": "2026-12-22",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:49:52Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,14 @@
+image = "openhab"
+checked = "2026-12-26"
+
+[[site]]
+site = "openhab.org"
+hosts = ["community.openhab.org"]
+why = "Downloads the list of community add-ons from the openHAB Community Marketplace."
+when = "Shortly after the start. Again when the settings of the marketplace change."
+sent = "Requests for the pages of the marketplace. An API key is added only if you set one."
+documented = "partly"
+documentation = "https://www.openhab.org/docs/mainui/addons.html"
+source = "https://github.com/openhab/openhab-core/blob/5.3.0/bundles/org.openhab.core.addon.marketplace/src/main/java/org/openhab/core/addon/marketplace/internal/community/CommunityMarketplaceAddonService.java#L174"
+off = "Open Settings, then Community Marketplace, and turn off Enable Community Marketplace. Before the first start you can set remote = false in conf/services/addons.cfg, which turns off all remote add-on lists."
+off_documentation = "https://github.com/openhab/openhab-distro/blob/5.3.0/distributions/openhab/src/main/resources/conf/services/addons.cfg"

@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "image": "nginx-proxy-manager",
+  "ref": "jc21/nginx-proxy-manager:latest",
+  "version": "2.17.1",
+  "digest": "sha256:d2af7b6fd844a03d20a4db93d0ec78391d66a87d71682ea84865bbb2493ad7de",
+  "released": "2026-12-10",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/data",
+      "/etc/letsencrypt"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:01:06Z",
+  "sites": {
+    "amazonaws.com": {
+      "ip-ranges.amazonaws.com": {
+        "first_s": 10,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    },
+    "cloudflare.com": {
+      "www.cloudflare.com": {
+        "first_s": 11,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80,
+    81,
+    443,
+    3000
+  ],
+  "end": "running",
+  "minutes": 15
+}

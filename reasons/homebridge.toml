@@ -1,0 +1,27 @@
+image = "homebridge"
+checked = "2026-12-26"
+
+[[site]]
+site = "npmjs.org"
+hosts = ["registry.npmjs.org"]
+why = "Installs Homebridge and the plugins you listed from the npm registry."
+when = "At every start of the container, before Homebridge runs."
+sent = "Requests for the packages in package.json, which is only Homebridge on a new volume. npm also sends its version, the Node.js version, the system and the processor type."
+documented = "partly"
+documentation = "https://github.com/homebridge/docker-homebridge/blob/2026-12-22/README.md"
+source = "https://github.com/homebridge/docker-homebridge/blob/2026-12-22/rootfs/etc/s6-overlay/scripts/setup.sh#L293"
+off = ""
+off_note = "You can send these requests to an npm mirror of your own with the environment variable npm_config_registry. We have not tried it."
+off_documentation = ""
+
+[[site]]
+site = "raw.githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+why = "Downloads the list of Homebridge plugins with their icons."
+when = "When the web interface starts, then every 12 hours."
+sent = "A plain request for the file plugins-v2.min.json. The code adds no account, plugin or device data."
+documented = "partly"
+documentation = "https://github.com/homebridge/plugins"
+source = "https://github.com/homebridge/homebridge-config-ui-x/blob/v5.31.0/src/modules/plugins/plugins.service.ts#L3218"
+off = ""
+off_documentation = ""

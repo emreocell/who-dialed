@@ -1,0 +1,69 @@
+image = "n8n"
+checked = "2026-12-26"
+
+[[site]]
+site = "n8n.io"
+hosts = ["ph.n8n.io"]
+why = "Checks feature flags with PostHog and can send product analytics."
+when = "At startup, seen after 26 seconds. The agents module checks its human approval flag then."
+sent = "The PostHog project key, an ID derived from your instance, the instance ID and requested flag names. Analytics events can also go to this host."
+documented = "yes"
+documentation = "https://docs.n8n.io/build/agentic-context-management/collections"
+source = "https://github.com/n8n-io/n8n/blob/n8n@3.7.6/packages/@n8n/backend-services/src/services/posthog-client.ts#L289"
+off = "Set N8N_DIAGNOSTICS_ENABLED=false and restart. This stops the backend PostHog client from starting."
+off_documentation = "https://docs.n8n.io/hosting/securing/telemetry-opt-out/"
+started_in = "2.18.0"
+started_on = "2026-04-21"
+change = "https://github.com/n8n-io/n8n/pull/27115"
+release_notes = "no"
+off_env = { N8N_DIAGNOSTICS_ENABLED = "false", N8N_DISABLED_MODULES = "mcp-registry" }
+off_recorded = "3.7.6"
+
+[[site]]
+site = "n8n.io"
+hosts = ["telemetry.n8n.io"]
+why = "Sends n8n diagnostic and usage telemetry through RudderStack, including instance starts."
+when = "At startup, seen after 28 seconds. Events are queued before sending."
+sent = "Instance ID, installation ID when available, event name, n8n and database versions, OS, CPU, memory, container and runtime details, execution mode and configuration indicators."
+documented = "yes"
+documentation = "https://docs.n8n.io/hosting/securing/telemetry-opt-out/"
+source = "https://github.com/n8n-io/n8n/blob/n8n@3.7.6/packages/cli/src/telemetry/index.ts#L693"
+off = "Set N8N_DIAGNOSTICS_ENABLED=false. The isolation guide also recommends clearing the frontend and backend diagnostics configuration."
+off_documentation = "https://docs.n8n.io/hosting/configuration/configuration-examples/isolation/"
+off_env = { N8N_DIAGNOSTICS_ENABLED = "false", N8N_DISABLED_MODULES = "mcp-registry" }
+off_recorded = "3.7.6"
+
+[[site]]
+site = "n8n.io"
+hosts = ["api.n8n.io"]
+why = "Fetches the MCP server list, workflow templates, version information and verified community node catalogs."
+when = "At startup or leader takeover, seen after 32 seconds, then every eight hours. This covers the MCP list only."
+sent = "MCP list requests include the API version, page number and page size. Later requests can ask for details of selected servers."
+documented = "yes"
+documentation = "https://docs.n8n.io/hosting/configuration/configuration-examples/isolation/"
+source = "https://github.com/n8n-io/n8n/blob/n8n@3.7.6/packages/cli/src/modules/mcp-registry/registry/mcp-registry-api.client.ts#L38"
+off = "Several switches are needed. Add mcp-registry to N8N_DISABLED_MODULES for the MCP list. For other uses, disable N8N_TEMPLATES_ENABLED, N8N_VERSION_NOTIFICATIONS_ENABLED and N8N_VERIFIED_PACKAGES_ENABLED as applicable. No single documented switch for all uses was found."
+off_documentation = "https://docs.n8n.io/hosting/configuration/configuration-examples/isolation/"
+started_in = "2.22.0"
+started_on = "2026-05-19"
+change = "https://github.com/n8n-io/n8n/pull/30298"
+release_notes = "vague"
+off_env = { N8N_DIAGNOSTICS_ENABLED = "false", N8N_DISABLED_MODULES = "mcp-registry" }
+off_recorded = "3.7.6"
+
+[[site]]
+site = "posthog.com"
+hosts = ["us.i.posthog.com"]
+why = "Sends n8n telemetry events to the PostHog analytics service."
+when = "Shortly after every start. It can send more events while n8n runs."
+sent = "Instance ID, n8n version, database type, operating system, memory, processor, Docker use, licence plan, and settings for executions, metrics and storage."
+documented = "yes"
+documentation = "https://docs.n8n.io/privacy-and-security/privacy/"
+source = "https://github.com/n8n-io/n8n/blob/n8n@2.2.1/packages/cli/src/posthog/index.ts#L36"
+off = "Set N8N_DIAGNOSTICS_ENABLED=false."
+off_documentation = "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/control-telemetry"
+stopped_in = "2.18.0"
+stopped_on = "2026-04-21"
+stopped_by = "https://github.com/n8n-io/n8n/pull/27115"
+stopped_note = "n8n changed its default PostHog address from us.i.posthog.com to ph.n8n.io."
+off_env = { N8N_DIAGNOSTICS_ENABLED = "false" }

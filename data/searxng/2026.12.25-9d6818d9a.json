@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "image": "searxng",
+  "ref": "searxng/searxng:latest",
+  "version": "2026.12.25-9d6818d9a",
+  "digest": "sha256:a49d5072fcdf5a5b3e907815e65103e44a155be986a8d92d617a5f6f38b39cf2",
+  "released": "2026-12-25",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:23:48Z",
+  "sites": {
+    "jsdelivr.net": {
+      "cdn.jsdelivr.net": {
+        "first_s": 4,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {
+    "all.api.radio-browser.info": 2
+  },
+  "blocked_packets": {},
+  "listening": [
+    8080
+  ],
+  "end": "running",
+  "minutes": 15
+}

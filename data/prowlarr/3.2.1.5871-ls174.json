@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "image": "prowlarr",
+  "ref": "lscr.io/linuxserver/prowlarr:latest",
+  "version": "3.2.1.5871-ls174",
+  "digest": "sha256:e89b1e7cabe90c1764742170febaaf01bb8feb2e59c1bbcdb76a3db20fd33c3f",
+  "released": "2026-12-22",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T09:03:54Z",
+  "sites": {
+    "prowlarr.com": {
+      "indexers.prowlarr.com": {
+        "first_s": 7,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 34,
+        "requests": []
+      }
+    },
+    "servarr.com": {
+      "prowlarr.servarr.com": {
+        "first_s": 9,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 9,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    9696
+  ],
+  "end": "running",
+  "minutes": 15
+}

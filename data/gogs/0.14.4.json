@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "image": "gogs",
+  "ref": "gogs/gogs:latest",
+  "version": "0.14.4",
+  "digest": "sha256:ad893b78298754fe83010b3fa3cfe6b3f6cf42dfb8944fdb42c9a75e7420056b",
+  "released": "2026-11-12",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/data"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:04:16Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    22,
+    3000
+  ],
+  "end": "running",
+  "minutes": 15
+}

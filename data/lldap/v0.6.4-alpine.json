@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "image": "lldap",
+  "ref": "lldap/lldap:stable",
+  "version": "v0.6.4-alpine",
+  "digest": "sha256:e788c81d3533c9af927d0ec077103f36c298b542223366da965d39ad3af89703",
+  "released": "2026-12-05",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "LLDAP_JWT_SECRET": "measure-onlymeasure-onlymeasure-only",
+      "LLDAP_KEY_SEED": "measure-onlymeasure-onlymeasure-only",
+      "LLDAP_LDAP_BASE_DN": "dc=example,dc=com",
+      "LLDAP_LDAP_USER_PASS": "measure-only"
+    },
+    "volumes": [
+      "/data"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:09:29Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3890,
+    17170
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "image": "authentik",
+  "ref": "ghcr.io/goauthentik/server:2026.11",
+  "version": "2026.11.1",
+  "digest": "sha256:14657b22a2a406c7f33bf4884c6bef5ae69ac328fd9e8df183adccd9b28f1c9d",
+  "released": "2026-12-17",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "AUTHENTIK_POSTGRESQL__HOST": "127.0.0.1",
+      "AUTHENTIK_POSTGRESQL__NAME": "authentik",
+      "AUTHENTIK_POSTGRESQL__PASSWORD": "measure-only",
+      "AUTHENTIK_POSTGRESQL__USER": "authentik",
+      "AUTHENTIK_SECRET_KEY": "measure-onlymeasure-onlymeasure-only"
+    },
+    "volumes": [],
+    "command": [
+      "allinone"
+    ]
+  },
+  "recorded": "2026-12-26T08:31:17Z",
+  "sites": {
+    "goauthentik.io": {
+      "goauthentik.io": {
+        "first_s": 136,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 5,
+        "requests": []
+      },
+      "version.goauthentik.io": {
+        "first_s": 148,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    9000,
+    9300,
+    9443
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,30 @@
+name: who-dialed
+description: Fails when a new build of your container image contacts a site that the released one does not.
+inputs:
+  old:
+    description: The released image, for example ghcr.io/me/app:latest
+    required: true
+  new:
+    description: The new build. An image that exists only on this runner works too.
+    required: true
+  minutes:
+    description: How long both images run without a user
+    default: "5"
+  allow:
+    description: Sites the new build may contact, separated by spaces
+    default: ""
+  options:
+    description: Settings both images need to start, for example "-e MODE=demo --volume /data"
+    default: ""
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        OLD: ${{ inputs.old }}
+        NEW: ${{ inputs.new }}
+        MINUTES: ${{ inputs.minutes }}
+        ALLOW: ${{ inputs.allow }}
+        OPTIONS: ${{ inputs.options }}
+        PYTHONPATH: ${{ github.action_path }}
+      run: bash "$PYTHONPATH/tools/action.sh"

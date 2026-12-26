@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "image": "pihole",
+  "ref": "pihole/pihole:2025.11.1",
+  "version": "2025.11.1",
+  "digest": "sha256:91dc91ddd413bf461c283204558f8f21839851e9824799075a7ceff7c77eea40",
+  "released": "2025-11-27",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:46:43Z",
+  "sites": {
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 6,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    },
+    "github.com": {
+      "api.github.com": {
+        "first_s": 13,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 29,
+        "requests": []
+      },
+      "github.com": {
+        "first_s": 14,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 27,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    53,
+    80,
+    443
+  ],
+  "end": "running",
+  "minutes": 15
+}

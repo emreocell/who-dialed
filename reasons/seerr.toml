@@ -1,0 +1,17 @@
+image = "seerr"
+checked = "2026-12-26"
+
+[[site]]
+site = "npmjs.org"
+hosts = ["registry.npmjs.org"]
+why = "Checks for a newer version of npm, the tool that starts Seerr."
+when = "When the container starts, once for every new container and then weekly."
+sent = "A request for the public package information of npm itself. The code for this check adds no Seerr data."
+documented = "no"
+documentation = ""
+source = "https://github.com/nodejs/node/blob/v22.23.5/deps/npm/lib/cli/update-notifier.js#L25"
+started_in = "v3.0.0"
+off = "Set NPM_CONFIG_UPDATE_NOTIFIER to false."
+off_documentation = "https://docs.npmjs.com/cli/v10/using-npm/config"
+off_env = { NPM_CONFIG_UPDATE_NOTIFIER = "false" }
+off_recorded = "v3.5.2"

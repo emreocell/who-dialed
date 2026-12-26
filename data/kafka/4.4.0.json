@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "kafka",
+  "ref": "apache/kafka:latest",
+  "version": "4.4.0",
+  "digest": "sha256:833b867a9585a141da455dc2b57431c65cbccb27f11c91f694444cca9f777e0f",
+  "released": "2026-10-07",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:09:30Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    9092,
+    9093,
+    39687
+  ],
+  "end": "running",
+  "minutes": 15
+}

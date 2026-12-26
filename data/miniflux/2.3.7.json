@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "image": "miniflux",
+  "ref": "miniflux/miniflux:latest",
+  "version": "2.3.7",
+  "digest": "sha256:7dee4a95e5b8a954f95568d5ac9dac4571e7ff41a4432cbe9d59d5f8e4b0a58a",
+  "released": "2026-12-24",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "DATABASE_URL": "postgresql://miniflux:measure-only@127.0.0.1:5432/miniflux?sslmode=disable",
+      "RUN_MIGRATIONS": "1"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:14:01Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080
+  ],
+  "end": "running",
+  "minutes": 15
+}

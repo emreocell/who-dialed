@@ -1,0 +1,725 @@
+# The images that are recorded, each started alone the way its own documentation starts it, and used by nobody.
+# Not listed: images that need the Docker socket, a device, a paid licence or an account, and peer-to-peer programs.
+# every_days: how often an image with a new build every day is recorded.
+# listens = false: the image opens no port. Without it, a release that opens none is taken for a failed start.
+# Settings here are only what an image needs to start. The passwords belong to containers that nobody can reach.
+
+[[image]]
+name = "postgres"
+ref = "postgres:18"
+env = { POSTGRES_PASSWORD = "measure-only" }
+
+[[image]]
+name = "redis"
+ref = "redis:8"
+
+[[image]]
+name = "immich-machine-learning"
+ref = "ghcr.io/immich-app/immich-machine-learning:release"
+memory = "1g"
+
+[[image]]
+name = "uptime-kuma"
+ref = "louislam/uptime-kuma:2"
+
+[[image]]
+name = "vaultwarden"
+ref = "vaultwarden/server:latest"
+env = { I_REALLY_WANT_VOLATILE_STORAGE = "true" }
+
+[[image]]
+name = "grafana"
+ref = "grafana/grafana:latest"
+
+[[image]]
+name = "prometheus"
+ref = "prom/prometheus:latest"
+
+[[image]]
+name = "netdata"
+ref = "netdata/netdata:latest"
+every_days = 7
+
+[[image]]
+name = "home-assistant"
+ref = "ghcr.io/home-assistant/home-assistant:stable"
+memory = "1g"
+
+[[image]]
+name = "node-red"
+ref = "nodered/node-red:latest"
+
+[[image]]
+name = "gitea"
+ref = "gitea/gitea:latest"
+
+[[image]]
+name = "forgejo"
+ref = "codeberg.org/forgejo/forgejo:15"
+
+[[image]]
+name = "jellyfin"
+ref = "jellyfin/jellyfin:latest"
+
+[[image]]
+name = "sonarr"
+ref = "lscr.io/linuxserver/sonarr:latest"
+
+[[image]]
+name = "radarr"
+ref = "lscr.io/linuxserver/radarr:latest"
+
+[[image]]
+name = "prowlarr"
+ref = "lscr.io/linuxserver/prowlarr:latest"
+
+[[image]]
+name = "bazarr"
+ref = "lscr.io/linuxserver/bazarr:latest"
+
+[[image]]
+name = "calibre-web"
+ref = "lscr.io/linuxserver/calibre-web:latest"
+
+[[image]]
+name = "code-server"
+ref = "lscr.io/linuxserver/code-server:latest"
+
+[[image]]
+name = "homepage"
+ref = "ghcr.io/gethomepage/homepage:latest"
+env = { HOMEPAGE_ALLOWED_HOSTS = "*" }
+
+[[image]]
+name = "homer"
+ref = "b4bz/homer:latest"
+
+[[image]]
+name = "adguard-home"
+ref = "adguard/adguardhome:latest"
+
+[[image]]
+name = "pihole"
+ref = "pihole/pihole:latest"
+
+[[image]]
+name = "nginx-proxy-manager"
+ref = "jc21/nginx-proxy-manager:latest"
+volumes = ["/data", "/etc/letsencrypt"]
+
+[[image]]
+name = "traefik"
+ref = "traefik:latest"
+
+[[image]]
+name = "caddy"
+ref = "caddy:latest"
+
+[[image]]
+name = "n8n"
+ref = "n8nio/n8n:latest"
+memory = "1g"
+
+[[image]]
+name = "qdrant"
+ref = "qdrant/qdrant:latest"
+
+[[image]]
+name = "meilisearch"
+ref = "getmeili/meilisearch:latest"
+
+[[image]]
+name = "influxdb"
+ref = "influxdb:2"
+
+[[image]]
+name = "filebrowser"
+ref = "filebrowser/filebrowser:latest"
+
+[[image]]
+name = "actual"
+ref = "actualbudget/actual-server:latest"
+
+[[image]]
+name = "mealie"
+ref = "ghcr.io/mealie-recipes/mealie:latest"
+
+[[image]]
+name = "freshrss"
+ref = "freshrss/freshrss:latest"
+
+[[image]]
+name = "wallabag"
+ref = "wallabag/wallabag:latest"
+
+[[image]]
+name = "linkding"
+ref = "sissbruecker/linkding:latest"
+
+[[image]]
+name = "changedetection"
+ref = "dgtlmoon/changedetection.io:latest"
+
+[[image]]
+name = "audiobookshelf"
+ref = "ghcr.io/advplyr/audiobookshelf:latest"
+
+[[image]]
+name = "navidrome"
+ref = "deluan/navidrome:latest"
+
+[[image]]
+name = "gotify"
+ref = "gotify/server:latest"
+
+[[image]]
+name = "ntfy"
+ref = "binwiederhier/ntfy:latest"
+command = ["serve"]
+
+[[image]]
+name = "it-tools"
+ref = "corentinth/it-tools:latest"
+
+[[image]]
+name = "searxng"
+ref = "searxng/searxng:latest"
+every_days = 7
+
+[[image]]
+name = "nocodb"
+ref = "nocodb/nocodb:latest"
+memory = "1536m"
+
+[[image]]
+name = "directus"
+ref = "directus/directus:latest"
+env = { SECRET = "measure-only", ADMIN_EMAIL = "admin@example.com", ADMIN_PASSWORD = "measure-only", DB_CLIENT = "sqlite3", DB_FILENAME = "/directus/database/data.db" }
+
+[[image]]
+name = "trilium"
+ref = "triliumnext/trilium:latest"
+
+[[image]]
+name = "memos"
+ref = "neosmemo/memos:stable"
+
+[[image]]
+name = "siyuan"
+ref = "b3log/siyuan:latest"
+volumes = ["/siyuan/workspace"]
+command = ["serve", "--workspace=/siyuan/workspace/", "--accessAuthCode=measure-only"]
+
+[[image]]
+name = "alist"
+ref = "xhofe/alist:latest"
+
+[[image]]
+name = "kavita"
+ref = "jvmilazz0/kavita:latest"
+
+[[image]]
+name = "jellyseerr"
+ref = "fallenbagel/jellyseerr:latest"
+
+[[image]]
+name = "seerr"
+ref = "ghcr.io/seerr-team/seerr:latest"
+
+[[image]]
+name = "tautulli"
+ref = "ghcr.io/tautulli/tautulli:latest"
+
+[[image]]
+name = "duplicati"
+ref = "duplicati/duplicati:latest"
+env = { SETTINGS_ENCRYPTION_KEY = "measure-only", DUPLICATI__WEBSERVICE_PASSWORD = "measure-only" }
+
+[[image]]
+name = "esphome"
+ref = "ghcr.io/esphome/esphome:latest"
+
+[[image]]
+name = "glances"
+ref = "nicolargo/glances:latest"
+env = { GLANCES_OPT = "-w" }
+
+[[image]]
+name = "portainer"
+ref = "portainer/portainer-ce:latest"
+
+[[image]]
+name = "ghost"
+ref = "ghost:6"
+env = { NODE_ENV = "development", url = "http://localhost:2368" }
+
+[[image]]
+name = "nextcloud"
+ref = "nextcloud:stable"
+
+[[image]]
+name = "komga"
+ref = "gotson/komga:latest"
+memory = "1g"
+
+[[image]]
+name = "stirling-pdf"
+ref = "stirlingtools/stirling-pdf:latest"
+memory = "1500m"
+
+[[image]]
+name = "photoprism"
+ref = "photoprism/photoprism:latest"
+memory = "1500m"
+env = { PHOTOPRISM_ADMIN_PASSWORD = "measure-only", PHOTOPRISM_DATABASE_DRIVER = "sqlite" }
+
+[[image]]
+name = "paperless-ngx"
+ref = "ghcr.io/paperless-ngx/paperless-ngx:latest"
+memory = "1500m"
+needs = [{ ref = "redis:8", memory = "128m" }]
+env = { PAPERLESS_REDIS = "redis://localhost:6379", PAPERLESS_SECRET_KEY = "measure-only-measure-only" }
+
+
+[[image]]
+name = "metabase"
+ref = "metabase/metabase:latest"
+memory = "1500m"
+env = { JAVA_OPTS = "-Xmx900m" }
+
+[[image]]
+name = "libretranslate"
+ref = "libretranslate/libretranslate:latest"
+memory = "1500m"
+env = { LT_LOAD_ONLY = "en,tr" }
+
+# Added on 26 December 2026.
+
+[[image]]
+name = "heimdall"
+ref = "lscr.io/linuxserver/heimdall:latest"
+volumes = ["/config"]
+
+[[image]]
+name = "dokuwiki"
+ref = "lscr.io/linuxserver/dokuwiki:latest"
+volumes = ["/config"]
+
+[[image]]
+name = "babybuddy"
+ref = "lscr.io/linuxserver/babybuddy:latest"
+volumes = ["/config"]
+env = { CSRF_TRUSTED_ORIGINS = "http://127.0.0.1:8000" }
+
+[[image]]
+name = "lychee"
+ref = "lscr.io/linuxserver/lychee:latest"
+volumes = ["/config", "/pictures"]
+env = { DB_CONNECTION = "sqlite" }
+
+[[image]]
+name = "piwigo"
+ref = "lscr.io/linuxserver/piwigo:latest"
+volumes = ["/config", "/gallery"]
+
+[[image]]
+name = "lidarr"
+ref = "lscr.io/linuxserver/lidarr:latest"
+volumes = ["/config"]
+
+[[image]]
+name = "mylar3"
+ref = "lscr.io/linuxserver/mylar3:latest"
+volumes = ["/config", "/comics", "/downloads"]
+
+[[image]]
+name = "airsonic-advanced"
+ref = "lscr.io/linuxserver/airsonic-advanced:latest"
+volumes = ["/config", "/music", "/playlists", "/podcasts"]
+memory = "1500m"
+
+[[image]]
+name = "emby"
+ref = "lscr.io/linuxserver/emby:latest"
+volumes = ["/config", "/data/tvshows", "/data/movies"]
+
+[[image]]
+name = "librespeed"
+ref = "lscr.io/linuxserver/librespeed:latest"
+volumes = ["/config"]
+env = { PASSWORD = "measure-only" }
+
+[[image]]
+name = "nginx"
+ref = "lscr.io/linuxserver/nginx:latest"
+volumes = ["/config"]
+
+[[image]]
+name = "phpmyadmin"
+ref = "lscr.io/linuxserver/phpmyadmin:latest"
+volumes = ["/config"]
+
+[[image]]
+name = "litellm"
+ref = "ghcr.io/berriai/litellm:main-stable"
+env = { LITELLM_MASTER_KEY = "sk-measure-only" }
+memory = "1500m"
+
+[[image]]
+name = "langfuse"
+ref = "langfuse/langfuse:2"
+env = { DATABASE_URL = "postgresql://postgres:measure-only@127.0.0.1:5432/postgres", NEXTAUTH_SECRET = "measure-only", NEXTAUTH_URL = "http://localhost:3000", SALT = "measure-only" }
+needs = [{ ref = "postgres:17", memory = "256m", env = { POSTGRES_PASSWORD = "measure-only" } }]
+memory = "1500m"
+
+[[image]]
+name = "anythingllm"
+ref = "mintplexlabs/anythingllm:latest"
+env = { STORAGE_DIR = "/app/server/storage" }
+volumes = ["/app/server/storage"]
+memory = "1500m"
+
+[[image]]
+name = "localai"
+ref = "localai/localai:latest"
+memory = "1500m"
+
+[[image]]
+name = "keycloak"
+ref = "quay.io/keycloak/keycloak:latest"
+command = ["start-dev"]
+memory = "1500m"
+
+[[image]]
+name = "authelia"
+ref = "authelia/authelia:latest"
+volumes = ["/config"]
+command = ["/bin/sh", "-c", "set -eu\ncat > /config/users_database.yml <<'USERS'\nusers:\n  authelia:\n    disabled: true\n    displayname: \"Test User\"\n    password: \"$argon2id$v=19$m=32768,t=1,p=8$eUhVT1dQa082YVk2VUhDMQ$E8QI4jHbUBt3EdsU1NFDu4Bq5jObKNx7nBKSn1EYQxk\"\n    email: authelia@authelia.com\n    groups: [admins, dev]\nUSERS\ncat > /config/configuration.yml <<'CONFIG'\nidentity_validation:\n  reset_password:\n    jwt_secret: \"measure-onlymeasure-onlymeasure-only\"\nauthentication_backend:\n  file:\n    path: /config/users_database.yml\naccess_control:\n  default_policy: one_factor\nsession:\n  secret: \"measure-onlymeasure-onlymeasure-only\"\n  cookies:\n    - domain: example.com\n      authelia_url: https://authelia.example.com\nstorage:\n  encryption_key: \"measure-onlymeasure-onlymeasure-only\"\n  local:\n    path: /config/db.sqlite3\nnotifier:\n  filesystem:\n    filename: /config/notification.txt\nCONFIG\nexec authelia --config /config/configuration.yml\n"]
+
+[[image]]
+name = "authentik"
+ref = "ghcr.io/goauthentik/server:2026.11"
+command = ["allinone"]
+env = { AUTHENTIK_POSTGRESQL__HOST = "127.0.0.1", AUTHENTIK_POSTGRESQL__NAME = "authentik", AUTHENTIK_POSTGRESQL__USER = "authentik", AUTHENTIK_POSTGRESQL__PASSWORD = "measure-only", AUTHENTIK_SECRET_KEY = "measure-onlymeasure-onlymeasure-only" }
+needs = [{ ref = "postgres:16-alpine", memory = "256m", env = { POSTGRES_USER = "authentik", POSTGRES_PASSWORD = "measure-only", POSTGRES_DB = "authentik" } }]
+memory = "2g"
+
+[[image]]
+name = "zitadel"
+ref = "ghcr.io/zitadel/zitadel:latest"
+command = ["start-from-init", "--masterkey", "measure-onlymeasure-onlymeasure-"]
+env = { ZITADEL_DATABASE_POSTGRES_HOST = "127.0.0.1", ZITADEL_DATABASE_POSTGRES_PORT = "5432", ZITADEL_DATABASE_POSTGRES_DATABASE = "zitadel", ZITADEL_DATABASE_POSTGRES_USER_USERNAME = "zitadel", ZITADEL_DATABASE_POSTGRES_USER_PASSWORD = "measure-only", ZITADEL_DATABASE_POSTGRES_USER_SSL_MODE = "disable", ZITADEL_DATABASE_POSTGRES_ADMIN_USERNAME = "postgres", ZITADEL_DATABASE_POSTGRES_ADMIN_PASSWORD = "measure-only", ZITADEL_DATABASE_POSTGRES_ADMIN_SSL_MODE = "disable", ZITADEL_EXTERNALSECURE = "false", ZITADEL_TLS_ENABLED = "false" }
+needs = [{ ref = "postgres:17", memory = "256m", env = { POSTGRES_PASSWORD = "measure-only", POSTGRES_DB = "zitadel" } }]
+memory = "1g"
+
+[[image]]
+name = "lldap"
+ref = "lldap/lldap:stable"
+env = { LLDAP_JWT_SECRET = "measure-onlymeasure-onlymeasure-only", LLDAP_KEY_SEED = "measure-onlymeasure-onlymeasure-only", LLDAP_LDAP_BASE_DN = "dc=example,dc=com", LLDAP_LDAP_USER_PASS = "measure-only" }
+volumes = ["/data"]
+
+[[image]]
+name = "seaweedfs"
+ref = "chrislusf/seaweedfs:latest"
+volumes = ["/data"]
+
+[[image]]
+name = "jenkins"
+ref = "jenkins/jenkins:lts-jdk21"
+memory = "1g"
+
+[[image]]
+name = "gogs"
+ref = "gogs/gogs:latest"
+volumes = ["/data"]
+
+[[image]]
+name = "rabbitmq"
+ref = "rabbitmq:4-management"
+
+[[image]]
+name = "nats"
+ref = "nats:latest"
+
+[[image]]
+name = "mosquitto"
+ref = "eclipse-mosquitto:2"
+
+[[image]]
+name = "kafka"
+ref = "apache/kafka:latest"
+memory = "1500m"
+
+[[image]]
+name = "artemis"
+ref = "apache/artemis:latest"
+memory = "1g"
+
+[[image]]
+name = "clickhouse"
+ref = "clickhouse/clickhouse-server:latest"
+memory = "2g"
+
+[[image]]
+name = "neo4j"
+ref = "neo4j:latest"
+memory = "2g"
+
+[[image]]
+name = "chroma"
+ref = "chromadb/chroma:latest"
+volumes = ["/data"]
+
+[[image]]
+name = "opensearch"
+ref = "opensearchproject/opensearch:latest"
+env = { "discovery.type" = "single-node", OPENSEARCH_INITIAL_ADMIN_PASSWORD = "Measure-only!7Qv4#zP9" }
+memory = "3g"
+
+[[image]]
+name = "surrealdb"
+ref = "surrealdb/surrealdb:latest"
+command = ["start"]
+
+[[image]]
+name = "mariadb"
+ref = "mariadb:latest"
+env = { MARIADB_ROOT_PASSWORD = "measure-only" }
+
+[[image]]
+name = "couchdb"
+ref = "couchdb:3"
+env = { COUCHDB_USER = "measure-only", COUCHDB_PASSWORD = "measure-only" }
+
+[[image]]
+name = "victoriametrics"
+ref = "victoriametrics/victoria-metrics:latest"
+
+[[image]]
+name = "matomo"
+ref = "matomo:latest"
+
+[[image]]
+name = "umami"
+ref = "ghcr.io/umami-software/umami:latest"
+needs = [{ ref = "postgres:15-alpine", memory = "256m", env = { POSTGRES_USER = "umami", POSTGRES_PASSWORD = "measure-only", POSTGRES_DB = "umami" } }]
+env = { DATABASE_URL = "postgresql://umami:measure-only@127.0.0.1:5432/umami", APP_SECRET = "measure-only" }
+memory = "1g"
+
+[[image]]
+name = "wordpress"
+ref = "wordpress:latest"
+
+[[image]]
+name = "drupal"
+ref = "drupal:latest"
+
+[[image]]
+name = "dashy"
+ref = "lissy93/dashy:latest"
+
+[[image]]
+name = "homarr"
+ref = "ghcr.io/homarr-labs/homarr:latest"
+env = { SECRET_ENCRYPTION_KEY = "6d6561737572652d6f6e6c796d6561737572652d6f6e6c796d6561737572652d" }
+
+[[image]]
+name = "wiki-js"
+ref = "ghcr.io/requarks/wiki:2"
+env = { DB_TYPE = "sqlite", DB_FILEPATH = "/tmp/wiki.sqlite" }
+
+[[image]]
+name = "joplin"
+ref = "joplin/server:latest"
+
+[[image]]
+name = "miniflux"
+ref = "miniflux/miniflux:latest"
+needs = [{ ref = "postgres:18", memory = "256m", env = { POSTGRES_USER = "miniflux", POSTGRES_PASSWORD = "measure-only", POSTGRES_DB = "miniflux" } }]
+env = { DATABASE_URL = "postgresql://miniflux:measure-only@127.0.0.1:5432/miniflux?sslmode=disable", RUN_MIGRATIONS = "1" }
+
+[[image]]
+name = "rsshub"
+ref = "diygod/rsshub:latest"
+
+[[image]]
+name = "shaarli"
+ref = "ghcr.io/shaarli/shaarli:latest"
+volumes = ["/var/www/shaarli/data", "/var/www/shaarli/cache"]
+
+[[image]]
+name = "karakeep"
+ref = "ghcr.io/karakeep-app/karakeep:release"
+env = { DATA_DIR = "/data", NEXTAUTH_SECRET = "measure-onlymeasure-onlymeasure-only", NEXTAUTH_URL = "http://localhost:3000" }
+volumes = ["/data"]
+memory = "1500m"
+
+[[image]]
+name = "firefly-iii"
+ref = "fireflyiii/core:latest"
+env = { APP_KEY = "measure-onlymeasure-onlymeasure-", DB_CONNECTION = "sqlite" }
+
+[[image]]
+name = "tandoor"
+ref = "vabene1111/recipes:latest"
+env = { SECRET_KEY = "measure-only", ALLOWED_HOSTS = "localhost,127.0.0.1" }
+memory = "1500m"
+
+[[image]]
+name = "mattermost"
+ref = "mattermost/mattermost-team-edition:latest"
+env = { MM_SQLSETTINGS_DRIVERNAME = "postgres", MM_SQLSETTINGS_DATASOURCE = "postgres://mattermost:measure-only@127.0.0.1:5432/mattermost?sslmode=disable&connect_timeout=10" }
+needs = [{ ref = "postgres:18.6-alpine", memory = "256m", env = { POSTGRES_USER = "mattermost", POSTGRES_PASSWORD = "measure-only", POSTGRES_DB = "mattermost" } }]
+memory = "4g"
+
+[[image]]
+name = "thelounge"
+ref = "ghcr.io/thelounge/thelounge:latest"
+
+[[image]]
+name = "answer"
+ref = "apache/answer:latest"
+volumes = ["/data"]
+
+[[image]]
+name = "passbolt"
+ref = "passbolt/passbolt:latest-ce"
+env = { APP_FULL_BASE_URL = "https://localhost", DATASOURCES_DEFAULT_HOST = "127.0.0.1", DATASOURCES_DEFAULT_USERNAME = "passbolt", DATASOURCES_DEFAULT_PASSWORD = "measure-only", DATASOURCES_DEFAULT_DATABASE = "passbolt" }
+command = ["/usr/bin/wait-for.sh", "-t", "0", "127.0.0.1:3306", "--", "/docker-entrypoint.sh"]
+needs = [{ ref = "mariadb:10.11", memory = "512m", env = { MYSQL_ROOT_PASSWORD = "measure-only", MYSQL_DATABASE = "passbolt", MYSQL_USER = "passbolt", MYSQL_PASSWORD = "measure-only" } }]
+
+[[image]]
+name = "openhab"
+ref = "openhab/openhab:latest"
+memory = "1500m"
+
+[[image]]
+name = "domoticz"
+ref = "domoticz/domoticz:stable"
+
+[[image]]
+name = "homebridge"
+ref = "homebridge/homebridge:latest"
+
+[[image]]
+name = "alertmanager"
+ref = "quay.io/prometheus/alertmanager:latest"
+
+[[image]]
+name = "loki"
+ref = "grafana/loki:latest"
+
+[[image]]
+name = "adminer"
+ref = "adminer:latest"
+
+[[image]]
+name = "pgadmin"
+ref = "dpage/pgadmin4:latest"
+env = { PGADMIN_DEFAULT_EMAIL = "measure-only@example.com", PGADMIN_DEFAULT_PASSWORD = "measure-only" }
+
+[[image]]
+name = "plantuml"
+ref = "plantuml/plantuml-server:jetty"
+
+[[image]]
+name = "drawio"
+ref = "jgraph/drawio:latest"
+
+[[image]]
+name = "privatebin"
+ref = "privatebin/nginx-fpm-alpine:latest"
+
+[[image]]
+name = "kanboard"
+ref = "kanboard/kanboard:latest"
+
+[[image]]
+name = "gotenberg"
+ref = "gotenberg/gotenberg:9"
+
+[[image]]
+name = "tika"
+ref = "apache/tika:latest"
+memory = "1g"
+
+[[image]]
+name = "pigallery2"
+ref = "bpatrik/pigallery2:latest"
+volumes = ["/app/data/config", "/app/data/db", "/app/data/images", "/app/data/tmp"]
+
+[[image]]
+name = "rustfs"
+ref = "rustfs/rustfs:latest"
+volumes = ["/data"]
+command = ["/data"]
+env = { RUSTFS_ACCESS_KEY = "measure-only", RUSTFS_SECRET_KEY = "measure-only" }
+
+[[image]]
+name = "verdaccio"
+ref = "verdaccio/verdaccio:latest"
+
+[[image]]
+name = "registry"
+ref = "registry:3"
+
+[[image]]
+name = "memcached"
+ref = "memcached:latest"
+
+[[image]]
+name = "valkey"
+ref = "valkey/valkey:latest"
+
+[[image]]
+name = "mongo"
+ref = "mongo:latest"
+
+[[image]]
+name = "solr"
+ref = "solr:latest"
+memory = "1500m"
+
+[[image]]
+name = "homebox"
+ref = "ghcr.io/sysadminsmedia/homebox:latest"
+env = { HBOX_AUTH_API_KEY_PEPPER = "measure-only-measure-only-measure-only" }
+
+[[image]]
+name = "wakapi"
+ref = "ghcr.io/muety/wakapi:latest"
+volumes = ["/data"]
+env = { WAKAPI_PASSWORD_SALT = "measure-onlymeasure-onlymeasure-" }
+
+[[image]]
+name = "mysql"
+ref = "mysql:latest"
+env = { MYSQL_ROOT_PASSWORD = "measure-only" }
+
+[[image]]
+name = "pocket-id"
+ref = "ghcr.io/pocket-id/pocket-id:v3"
+env = { APP_URL = "http://localhost:1411", ENCRYPTION_KEY = "bWVhc3VyZS1vbmx5bWVhc3VyZS1vbmx5bWVhc3VyZS0=" }
+volumes = ["/app/data", "/app/cache"]
+
+[[image]]
+name = "wyoming-piper"
+ref = "rhasspy/wyoming-piper:latest"
+volumes = ["/data"]
+command = ["--voice", "en_US-lessac-medium"]
+
+[[image]]
+name = "wyoming-whisper"
+ref = "rhasspy/wyoming-whisper:latest"
+memory = "1500m"
+volumes = ["/data"]
+command = ["--model", "tiny-int8", "--language", "en"]
+
+[[image]]
+name = "wyoming-openwakeword"
+ref = "rhasspy/wyoming-openwakeword:latest"
+
+[[image]]
+name = "traccar"
+ref = "traccar/traccar:latest"
+memory = "1g"

@@ -1,0 +1,16 @@
+image = "rustfs"
+checked = "2026-12-26"
+
+[[site]]
+site = "rustfs.com"
+hosts = ["version.rustfs.com"]
+why = "Checks for a newer RustFS release."
+when = "Once at every start."
+sent = "A request for latest.json. The user agent carries the RustFS version."
+documented = "yes"
+documentation = "https://docs.rustfs.com/reference/environment-variables"
+source = "https://github.com/rustfs/rustfs/blob/1.1.0/rustfs/src/update.rs#L145"
+off = "Set RUSTFS_CHECK_UPDATE to false."
+off_documentation = "https://docs.rustfs.com/reference/environment-variables"
+off_env = { RUSTFS_CHECK_UPDATE = "false" }
+off_recorded = "v1.1.0"

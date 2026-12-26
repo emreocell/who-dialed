@@ -1,0 +1,16 @@
+image = "influxdb"
+checked = "2026-12-26"
+
+[[site]]
+site = "influxdata.com"
+hosts = ["telemetry.influxdata.com"]
+why = "Reports InfluxDB usage and operational metrics to InfluxData."
+when = "At startup, then every eight hours, if there are metrics to send."
+sent = "Build and instance details, uptime, resource counts, API requests, writes, query counts, function usage, durations, series cardinality and storage sizes. InfluxData also sees your source IP."
+documented = "yes"
+documentation = "https://docs.influxdata.com/influxdb/v2/install/?t=Docker"
+source = "https://github.com/influxdata/influxdb/blob/v2.10.3/telemetry/push.go#L79"
+off = "Use one of these: set INFLUXD_REPORTING_DISABLED=true, set reporting-disabled=true in the configuration, or start influxd with --reporting-disabled."
+off_documentation = "https://docs.influxdata.com/influxdb/v2/reference/config-options/"
+off_env = { INFLUXD_REPORTING_DISABLED = "true" }
+off_recorded = "2.10.3"

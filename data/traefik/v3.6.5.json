@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "image": "traefik",
+  "ref": "traefik:v3.6.5",
+  "version": "v3.6.5",
+  "digest": "sha256:67622638cd88dbfcfba40159bc652ecf0aea0e032f8a3c7e3134ae7c037b9910",
+  "released": "2025-12-18",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T12:01:54Z",
+  "sites": {
+    "traefik.io": {
+      "update.traefik.io": {
+        "first_s": 601,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 7,
+        "requests": []
+      }
+    },
+    "github.com": {
+      "api.github.com": {
+        "first_s": 602,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 38,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

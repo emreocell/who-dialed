@@ -1,0 +1,98 @@
+image = "searxng"
+checked = "2026-12-26"
+
+[[site]]
+site = "jsdelivr.net"
+hosts = ["cdn.jsdelivr.net"]
+why = "Downloads ClearURLs rules that remove tracking parameters from search result links."
+when = "At plugin startup, if the rules are not cached. Seen after two seconds."
+sent = "A request for the rules file. It includes no search terms or result URLs."
+documented = "partly"
+documentation = "https://docs.searxng.org/admin/plugins.html"
+source = "https://github.com/searxng/searxng/blob/9d6818d9a/searx/data/tracker_patterns.py#L89"
+off = "Override the plugins mapping in settings.yml and omit searx.plugins.tracker_url_remover.SXNGPlugin. Setting active=false alone may not stop the download, because the plugin may still initialize."
+off_documentation = "https://docs.searxng.org/admin/settings/settings_plugins.html"
+started_in = "2026.9.1-18af21159"
+started_on = "2026-09-01"
+change = "https://github.com/searxng/searxng/pull/6618"
+release_notes = "no"
+
+[[site]]
+site = "radio-browser.info"
+hosts = ["all.api.radio-browser.info"]
+why = "Finds available Radio Browser servers for the radio station search engine."
+when = "When the engine starts without a cached server list. The list is cached for 24 hours."
+sent = "A DNS lookup of this hostname and reverse lookups of returned addresses when available. It includes no search query, and the lookup itself opens no TCP connection."
+documented = "partly"
+documentation = "https://docs.searxng.org/dev/engines/online/radio_browser.html"
+source = "https://github.com/searxng/searxng/blob/9d6818d9a/searx/engines/radio_browser.py#L86"
+off = "Remove the 'radio browser' engine with use_default_settings.engines.remove, or set inactive: true for it. Disabling it only in search preferences can leave the lookup active."
+off_documentation = "https://docs.searxng.org/admin/settings/settings.html"
+started_in = "2025.4.6-8c8aba8cf"
+started_on = "2025-04-06"
+change = "https://github.com/searxng/searxng/commit/8c8aba8cf50c74399d1ba7a86e0953ab32dbc3f3"
+release_notes = "no"
+
+[[site]]
+site = "clearurls.xyz"
+hosts = ["rules1.clearurls.xyz"]
+why = "Downloads the ClearURLs rules that remove tracking parameters from result links."
+when = "At start, if the rules are not yet in the local cache."
+sent = "A plain GET request for data.minify.json. The code adds no search or user data."
+documented = "partly"
+documentation = "https://docs.searxng.org/admin/plugins.html"
+source = "https://github.com/searxng/searxng/blob/da45859f3/searx/data/tracker_patterns.py#L33"
+off = "In settings.yml, write your own plugins list without searx.plugins.tracker_url_remover.SXNGPlugin. Setting the plugin to active: false does not stop the download."
+off_documentation = "https://docs.searxng.org/admin/settings/settings_plugins.html"
+stopped_in = "2026.9.1-18af21159"
+stopped_on = "2026-09-01"
+stopped_by = "https://github.com/searxng/searxng/commit/18af21159bd7b84880cd7265b184825493322232"
+stopped_note = "SearXNG now tries cdn.jsdelivr.net first. The rules1.clearurls.xyz address remains as the last fallback."
+
+[[site]]
+site = "wikidata.org"
+hosts = ["query.wikidata.org"]
+why = "Fetches property names that the Wikidata search engine shows in its results."
+when = "At every start, when SearXNG prepares the Wikidata engine."
+sent = "A fixed SPARQL query for the labels of Wikidata properties, and a SearXNG user agent. It contains no search terms."
+documented = "partly"
+documentation = "https://docs.searxng.org/user/configured_engines.html"
+source = "https://github.com/searxng/searxng/blob/da45859f3/searx/engines/wikidata.py#L803"
+off = "In settings.yml, add wikidata to the engines remove list under use_default_settings. This also removes Wikidata results. Setting disabled: true does not stop the request."
+off_documentation = "https://docs.searxng.org/admin/settings/settings.html"
+stopped_in = "2026.9.1-79c8ffe0d"
+stopped_on = "2026-09-01"
+stopped_by = "https://github.com/searxng/searxng/commit/2b1c88c54c6900a3684a6733b9749e91ecf7de4b"
+stopped_note = "SearXNG now ships the Wikidata property names in its own data files, so the query at start is gone."
+
+[[site]]
+site = "soundcloud.com"
+hosts = ["soundcloud.com", "a-v2.sndcdn.com"]
+why = "Fetches a guest ID that the SoundCloud search engine needs for later searches."
+when = "At every start of this old release, before any search."
+sent = "A request for the home page of SoundCloud, then for its script files. It contains no search terms."
+documented = "partly"
+documentation = "https://docs.searxng.org/user/configured_engines.html"
+source = "https://github.com/searxng/searxng/blob/8c8aba8cf50c74399d1ba7a86e0953ab32dbc3f3/searx/engines/soundcloud.py#L116"
+off = "Update to 2025.5.3 or newer. On the old release, remove the soundcloud engine in settings.yml, under use_default_settings, engines, remove."
+off_documentation = "https://docs.searxng.org/admin/settings/settings.html"
+stopped_in = "2025.5.3-8ef5fbca4"
+stopped_on = "2025-05-03"
+stopped_by = "https://github.com/searxng/searxng/commit/bdfe1c2a158ea4d9f52391e2527078045eca9cdd"
+stopped_note = "SearXNG now fetches the client ID on the first SoundCloud search and keeps it in a cache. Startup only prepares the cache."
+
+[[site]]
+site = "wolframalpha.com"
+hosts = ["www.wolframalpha.com"]
+why = "Fetches a token that the Wolfram Alpha search engine needs for later searches."
+when = "At every start of this old release, before any search, although the engine is off by default."
+sent = "A request with a fixed value. It contains no search terms."
+documented = "partly"
+documentation = "https://docs.searxng.org/user/configured_engines.html"
+source = "https://github.com/searxng/searxng/blob/8c8aba8cf50c74399d1ba7a86e0953ab32dbc3f3/searx/engines/wolframalpha_noapi.py#L54"
+off = "Update to 2025.5.3 or newer. On the old release, remove the wolframalpha engine in settings.yml, under use_default_settings, engines, remove."
+off_documentation = "https://docs.searxng.org/admin/settings/settings.html"
+stopped_in = "2025.5.3-8ef5fbca4"
+stopped_on = "2025-05-03"
+stopped_by = "https://github.com/searxng/searxng/commit/bdfe1c2a158ea4d9f52391e2527078045eca9cdd"
+stopped_note = "SearXNG now fetches the token only when someone runs a Wolfram Alpha search. Startup only prepares a cache."

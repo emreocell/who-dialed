@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "image": "tautulli",
+  "ref": "ghcr.io/tautulli/tautulli:latest",
+  "version": "71a5a4919181",
+  "digest": "sha256:71a5a49191817b7704029d1ffe3daac1195c556c989dc2c6e62373d88a80c10e",
+  "released": "2026-12-08",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:23:48Z",
+  "sites": {
+    "github.com": {
+      "api.github.com": {
+        "first_s": 14,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8181
+  ],
+  "end": "running",
+  "minutes": 15
+}

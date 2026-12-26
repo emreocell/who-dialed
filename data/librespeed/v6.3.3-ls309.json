@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "image": "librespeed",
+  "ref": "lscr.io/linuxserver/librespeed:latest",
+  "version": "v6.3.3-ls309",
+  "digest": "sha256:1091b6a15fe7972bbd83ceee2dcc989e5111243226cb3c8cc606a796ca058080",
+  "released": "2026-12-20",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "PASSWORD": "measure-only"
+    },
+    "volumes": [
+      "/config"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:09:29Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80,
+    443,
+    9000
+  ],
+  "end": "running",
+  "minutes": 15
+}

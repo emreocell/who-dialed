@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "valkey",
+  "ref": "valkey/valkey:latest",
+  "version": "9.2.2",
+  "digest": "sha256:4f4df4329a2987d49cc51196136f523cbba2f8bd331cca23a7d85ca058e2d28d",
+  "released": "2026-12-21",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:53:19Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    6379
+  ],
+  "end": "running",
+  "minutes": 15
+}

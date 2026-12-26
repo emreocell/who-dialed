@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "image": "influxdb",
+  "ref": "influxdb:2.8.0",
+  "version": "2.8.0",
+  "digest": "sha256:e6d293bedc5800bc5f7f61af6335d90a355c78be88fa41e591431ff44df553a5",
+  "released": "2026-11-05",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:02:34Z",
+  "sites": {
+    "influxdata.com": {
+      "telemetry.influxdata.com": {
+        "first_s": 4,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8086
+  ],
+  "end": "running",
+  "minutes": 15
+}

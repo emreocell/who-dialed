@@ -1,0 +1,21 @@
+image = "keycloak"
+checked = "2026-12-26"
+
+[[site]]
+site = "liquibase.com"
+hosts = ["config.liquibase.com", "config-endpoint.liquibase.com"]
+library = "Liquibase"
+why = "Fetches the usage analytics settings of Liquibase, the library Keycloak uses to create and update its database."
+when = "When Keycloak creates its database tables, and after an upgrade that changes them. A restart without such changes skips it."
+sent = "A plain download request for the file analytics.yaml. The code adds no Keycloak data. Liquibase sends a separate usage report only if that file allows it."
+documented = "no"
+documentation = ""
+source = "https://github.com/liquibase/liquibase/blob/v4.33.0/liquibase-standard/src/main/java/liquibase/analytics/configuration/LiquibaseRemoteAnalyticsConfiguration.java#L48"
+off = "Set JAVA_OPTS_APPEND=-Dliquibase.analytics.enabled=false before the first start. If you already use JAVA_OPTS_APPEND, add the option to it."
+off_documentation = "https://docs.liquibase.com/parameters/analytics-enabled.html"
+off_env = { JAVA_OPTS_APPEND = "-Dliquibase.analytics.enabled=false" }
+off_recorded = "26.8.4"
+started_in = "26.4.0"
+started_on = "2025-09-30"
+change = "https://github.com/keycloak/keycloak/commit/37f799ec5f"
+release_notes = "no"

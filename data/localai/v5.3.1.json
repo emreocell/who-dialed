@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "image": "localai",
+  "ref": "localai/localai:latest",
+  "version": "v5.3.1",
+  "digest": "sha256:f0f8ec6b36a5987277f6c063210f9d52dc08bc8896f124254b8fff00b7885c42",
+  "released": "2026-12-23",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:00:06Z",
+  "sites": {
+    "github.com": {
+      "github.com": {
+        "first_s": 3,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 7,
+        "requests": []
+      }
+    },
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 4,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 202,
+        "requests": []
+      }
+    },
+    "release-assets.githubusercontent.com": {
+      "release-assets.githubusercontent.com": {
+        "first_s": 4,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 29,
+        "requests": []
+      }
+    },
+    "huggingface.co": {
+      "huggingface.co": {
+        "first_s": 12,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3898,
+        "requests": []
+      }
+    },
+    "hf.co": {
+      "us.aws.cdn.hf.co": {
+        "first_s": 12,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "dns",
+          "tls"
+        ],
+        "answered": true,
+        "packets": 130664,
+        "requests": []
+      },
+      "cdn-lfs-us-1.hf.co": {
+        "first_s": 102,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 151,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080,
+    46879
+  ],
+  "end": "running",
+  "minutes": 15
+}

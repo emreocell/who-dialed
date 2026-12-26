@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "image": "opensearch",
+  "ref": "opensearchproject/opensearch:latest",
+  "version": "3.10.1",
+  "digest": "sha256:e4376b22e50c281676aba06a35eefcb28c6481d956ac751c71f2a4551eb4a108",
+  "released": "2026-12-15",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "OPENSEARCH_INITIAL_ADMIN_PASSWORD": "Measure-only!7Qv4#zP9",
+      "discovery.type": "single-node"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:13:57Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    9200,
+    9300
+  ],
+  "end": "running",
+  "minutes": 15
+}

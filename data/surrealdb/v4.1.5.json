@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "surrealdb",
+  "ref": "surrealdb/surrealdb:latest",
+  "version": "v4.1.5",
+  "digest": "sha256:e6be8b4861a993cf2a6214723540c090716efb95c205e8be10904d56327467dc",
+  "released": "2026-12-23",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": [
+      "start"
+    ]
+  },
+  "recorded": "2026-12-26T07:35:46Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8000
+  ],
+  "end": "running",
+  "minutes": 15
+}

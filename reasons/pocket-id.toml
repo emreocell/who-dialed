@@ -1,0 +1,30 @@
+image = "pocket-id"
+checked = "2026-12-26"
+
+[[site]]
+site = "pocket-id.org"
+hosts = ["analytics.pocket-id.org"]
+why = "Sends an anonymous sign of life, so that the project can count running instances."
+when = "Right after the start, then every 24 hours."
+sent = "A small message with the Pocket ID version and a random instance ID."
+documented = "yes"
+documentation = "https://pocket-id.org/docs/advanced/hardening"
+source = "https://github.com/pocket-id/pocket-id/blob/v3.4.0/backend/internal/analytics/job.go#L85"
+off = "Set ANALYTICS_DISABLED to true."
+off_documentation = "https://pocket-id.org/docs/configuration/environment-variables"
+off_env = { ANALYTICS_DISABLED = "true" }
+off_recorded = "3.4.0"
+
+[[site]]
+site = "fidoalliance.org"
+hosts = ["c-mds.fidoalliance.org"]
+why = "Downloads names and icons of passkey providers from the FIDO Alliance."
+when = "Right after the first start, then weekly."
+sent = "A plain request. Later ones add the serial number of the stored copy. The code adds no user data."
+documented = "yes"
+documentation = "https://pocket-id.org/docs/advanced/hardening"
+source = "https://github.com/pocket-id/pocket-id/blob/v3.4.0/backend/internal/webauthn/metadata_job.go#L281"
+off = "Set FIDO_CMDS_URL to disabled. Passkeys then get generic names and no icons."
+off_documentation = "https://pocket-id.org/docs/configuration/environment-variables"
+off_env = { FIDO_CMDS_URL = "disabled" }
+off_recorded = "3.4.0"

@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "image": "homarr",
+  "ref": "ghcr.io/homarr-labs/homarr:latest",
+  "version": "b0b3ce2b5c02",
+  "digest": "sha256:b0b3ce2b5c025331b78c899938eefc56e073bfe973cb387a0d44957cf60ef33a",
+  "released": "2026-12-19",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "SECRET_ENCRYPTION_KEY": "6d6561737572652d6f6e6c796d6561737572652d6f6e6c796d6561737572652d"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T08:30:38Z",
+  "sites": {
+    "homarr.dev": {
+      "hog.homarr.dev": {
+        "first_s": 4,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3,
+        "requests": []
+      }
+    },
+    "github.com": {
+      "api.github.com": {
+        "first_s": 5,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 9,
+        "requests": []
+      }
+    },
+    "jsdelivr.com": {
+      "data.jsdelivr.com": {
+        "first_s": 5,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 6,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3000,
+    3001,
+    6379,
+    7575
+  ],
+  "end": "running",
+  "minutes": 15
+}

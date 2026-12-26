@@ -1,0 +1,16 @@
+image = "homebox"
+checked = "2026-12-26"
+
+[[site]]
+site = "github.com"
+hosts = ["api.github.com"]
+why = "Checks for a newer Homebox release."
+when = "When the server starts, then every hour."
+sent = "A plain request for the latest release. The code adds no account, inventory or version data."
+documented = "yes"
+documentation = "https://github.com/sysadminsmedia/homebox/blob/v0.27.1/docs/src/content/docs/en/quick-start/configure/index.mdx"
+source = "https://github.com/sysadminsmedia/homebox/blob/v0.27.1/backend/internal/core/services/service_background.go#L109"
+off = "Set HBOX_OPTIONS_GITHUB_RELEASE_CHECK to false."
+off_documentation = "https://github.com/sysadminsmedia/homebox/blob/v0.27.1/docs/src/content/docs/en/quick-start/configure/index.mdx"
+off_env = { HBOX_OPTIONS_GITHUB_RELEASE_CHECK = "false" }
+off_recorded = "0.27.1"

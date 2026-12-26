@@ -1,0 +1,94 @@
+# Looks for new releases every day, records each one on a machine of its own and proposes the result.
+# Needs Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests", which is off by default.
+name: record
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+concurrency: record
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      names: ${{ steps.plan.outputs.names }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Count what waits in the open pull request as recorded
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(bash tools/open.sh)" != 0 ]; then
+            git fetch --depth 1 origin recordings
+            git checkout FETCH_HEAD -- data
+          fi
+      - id: plan
+        name: List releases without a recording
+        run: |
+          python3 -m who_dialed update --dry-run --limit 40 > plan.txt || echo "::warning::Some images could not be looked up."
+          cat plan.txt
+          names=$(awk '/^Would record / {print $3}' plan.txt | jq -Rnc '[inputs]')
+          echo "names=$names" >> "$GITHUB_OUTPUT"
+      # A single artifact would be unpacked without a folder of its own. With this one there are always two.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: plan
+          path: plan.txt
+
+  # Runs images of strangers: this job has no secrets and cannot write to the repository.
+  record:
+    needs: plan
+    if: needs.plan.outputs.names != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        name: ${{ fromJSON(needs.plan.outputs.names) }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Record
+        env:
+          NAME: ${{ matrix.name }}
+        run: |
+          python3 -m who_dialed update --only "$NAME" --data new
+      - uses: actions/upload-artifact@v7
+        with:
+          name: recording-${{ matrix.name }}
+          path: new
+          if-no-files-found: error
+
+  propose:
+    needs: record
+    if: ${{ !cancelled() && needs.record.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          path: new
+      - name: Add them to the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash tools/propose.sh

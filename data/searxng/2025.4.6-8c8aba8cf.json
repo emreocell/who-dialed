@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "image": "searxng",
+  "ref": "searxng/searxng:2025.4.6-8c8aba8cf",
+  "version": "2025.4.6-8c8aba8cf",
+  "digest": "sha256:bb58ae9d3a401bb090e350992870ecfcd994c55bd70de7e4416d01f10b5775b4",
+  "released": "2025-04-06",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:48:24Z",
+  "sites": {
+    "sndcdn.com": {
+      "a-v2.sndcdn.com": {
+        "first_s": 23,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 1152,
+        "requests": []
+      }
+    },
+    "wikidata.org": {
+      "query.wikidata.org": {
+        "first_s": 23,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 1194,
+        "requests": []
+      }
+    },
+    "soundcloud.com": {
+      "soundcloud.com": {
+        "first_s": 23,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 1194,
+        "requests": []
+      }
+    },
+    "wolframalpha.com": {
+      "www.wolframalpha.com": {
+        "first_s": 23,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "dns",
+          "tls"
+        ],
+        "answered": true,
+        "packets": 799,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {
+    "all.api.radio-browser.info": 398
+  },
+  "blocked_packets": {},
+  "listening": [
+    8080
+  ],
+  "end": "running",
+  "minutes": 15
+}

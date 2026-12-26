@@ -1,0 +1,15 @@
+image = "sonarr"
+checked = "2026-12-26"
+
+[[site]]
+site = "sonarr.tv"
+hosts = ["services.sonarr.tv"]
+why = "Fetches health notifications, checks the system clock and may check for Sonarr updates."
+when = "At startup and every six hours. Builds over 14 days old also check for updates."
+sent = "Version, OS, architecture and branch. Update checks add runtime and its version, database type, major version preference and, if analytics is enabled, an activity flag."
+documented = "partly"
+documentation = "https://wiki.servarr.com/sonarr/system"
+source = "https://github.com/Sonarr/Sonarr/blob/v4.0.20.3014/src/NzbDrone.Core/HealthCheck/ServerSideNotificationService.cs#L33"
+off = ""
+off_note = "Turning analytics off does not stop it. We recorded 4.0.20.3014-ls10 with SONARR__LOG__ANALYTICSENABLED=false."
+off_documentation = "https://wiki.servarr.com/sonarr/settings"

@@ -1,0 +1,16 @@
+image = "nocodb"
+checked = "2026-12-26"
+
+[[site]]
+site = "nocodb.com"
+hosts = ["telemetry.nocodb.com"]
+why = "Sends anonymous usage data to the NocoDB project."
+when = "At start-up, then an \"alive\" message every 8 hours. Some actions in the app also send events."
+sent = "NocoDB version, operating system, Node version, Docker flag, a machine ID and a server ID. Also counts of users, bases, tables, views and files, and the database type."
+documented = "yes"
+documentation = "https://nocodb.com/docs/self-hosting/environment-variables"
+source = "https://github.com/nocodb/nocodb/blob/2026.12.0/packages/nocodb/src/utils/tele.ts#L93"
+off = "Set the environment variable NC_DISABLE_TELE=true."
+off_documentation = "https://nocodb.com/docs/self-hosting/environment-variables"
+off_env = { NC_DISABLE_TELE = "true" }
+off_recorded = "2026.12.0"

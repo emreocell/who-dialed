@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "memos",
+  "ref": "neosmemo/memos:stable",
+  "version": "26.11.3",
+  "digest": "sha256:544d36b5f2a0747addb16e320bd601fddf626e29d71ddcbd371c3443c2636274",
+  "released": "2026-11-28",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:14:18Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5230
+  ],
+  "end": "running",
+  "minutes": 15
+}

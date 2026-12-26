@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "node-red",
+  "ref": "nodered/node-red:latest",
+  "version": "5.0.12",
+  "digest": "sha256:00fffe22270e5d7428240f1ba249dcb5ef7559e2744ffe0878d6d5eb94d032c8",
+  "released": "2026-12-18",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:13:57Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    1880
+  ],
+  "end": "running",
+  "minutes": 15
+}

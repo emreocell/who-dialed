@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "image": "rustfs",
+  "ref": "rustfs/rustfs:latest",
+  "version": "v1.1.0",
+  "digest": "sha256:2b7ab5b97481d4670de29826b09999ec809ad94e1825cec39642023477742620",
+  "released": "2026-12-18",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "RUSTFS_ACCESS_KEY": "measure-only",
+      "RUSTFS_SECRET_KEY": "measure-only"
+    },
+    "volumes": [
+      "/data"
+    ],
+    "command": [
+      "/data"
+    ]
+  },
+  "recorded": "2026-12-26T10:01:50Z",
+  "sites": {
+    "rustfs.com": {
+      "version.rustfs.com": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 6,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    9000,
+    9001
+  ],
+  "end": "running",
+  "minutes": 15
+}

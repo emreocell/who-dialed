@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "image": "caddy",
+  "ref": "caddy:latest",
+  "version": "v2.11.9",
+  "digest": "sha256:ba5419d52b77fc3e52d78418342ed27f009d9d36dbae790d12a5dfbbde1b4ab7",
+  "released": "2026-11-05",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:49:35Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80,
+    2019
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "image": "tika",
+  "ref": "apache/tika:latest",
+  "version": "4.3.0",
+  "digest": "sha256:12c38d08541b5cfc5b2da7c1da8f561444fefed96a34ced42d3241c98f073864",
+  "released": "2026-12-09",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:35:48Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    9998,
+    34701
+  ],
+  "end": "running",
+  "minutes": 15
+}

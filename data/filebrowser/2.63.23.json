@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "filebrowser",
+  "ref": "filebrowser/filebrowser:latest",
+  "version": "2.63.23",
+  "digest": "sha256:a469ea076d4a1b4b1d86a41d130f2f536cd9da996a2b1fb39c0d7635f9d89b9a",
+  "released": "2026-07-27",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:50:21Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

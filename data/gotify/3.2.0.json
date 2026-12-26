@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "gotify",
+  "ref": "gotify/server:latest",
+  "version": "3.2.0",
+  "digest": "sha256:0d136716127ca81f2ffd451b9aaf98c3e9e335e50c0c16d5a49180b5a40468eb",
+  "released": "2026-12-04",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:09:31Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

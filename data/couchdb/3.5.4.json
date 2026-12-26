@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "image": "couchdb",
+  "ref": "couchdb:3",
+  "version": "3.5.4",
+  "digest": "sha256:5f8a06dd9abc87a90bebd86aee882d402314d68ebc3149b916f82677d63ade8e",
+  "released": "2026-12-19",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "COUCHDB_PASSWORD": "measure-only",
+      "COUCHDB_USER": "measure-only"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:49:53Z",
+  "sites": {},
+  "asked_only": {
+    "localhost": 1
+  },
+  "blocked_packets": {},
+  "listening": [
+    5984
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,27 @@
+image = "changedetection"
+checked = "2026-12-26"
+
+[[site]]
+site = "ycombinator.com"
+hosts = ["news.ycombinator.com"]
+why = "Checks Hacker News for changes because a default example watch monitors it."
+when = "After two seconds on a new datastore, unless you supplied startup URLs. Then on the normal watch schedule."
+sent = "A normal page request with the usual watch headers and your configured User-Agent. It includes no telemetry fields."
+documented = "no"
+documentation = ""
+source = "https://github.com/dgtlmoon/changedetection.io/blob/0.71.5/changedetectionio/store/__init__.py#L321"
+off = "Pause or delete the Hacker News watch. To prevent both default watches on a new datastore, start with -u URL, using a watch you want. Source shows this prevents them."
+off_documentation = "https://changedetection.io/docs/api_v1/"
+
+[[site]]
+site = "changedetection.io"
+hosts = ["changedetection.io"]
+why = "Checks for new versions, sends anonymous statistics and watches the changelog by default."
+when = "After two seconds. The version check repeats daily. A new datastore adds the changelog watch, which follows the watch schedule."
+sent = "The version check sends the version, app ID (app_guid) and number of watches. The changelog watch sends a normal request for CHANGELOG.txt."
+documented = "partly"
+documentation = "https://github.com/dgtlmoon/changedetection.io/blob/0.71.5/docker-compose.yml#L121"
+source = "https://github.com/dgtlmoon/changedetection.io/blob/0.71.5/changedetectionio/flask_app.py#L2100"
+off = "Two steps are needed. Set DISABLE_VERSION_CHECK=true to stop the version check and statistics. Also pause or delete the changelog watch. On a new datastore, starting with -u URL prevents the example watches."
+off_note = "We recorded 0.71.5 with DISABLE_VERSION_CHECK=true alone. It still contacted this site, because of the changelog watch."
+off_documentation = "https://github.com/dgtlmoon/changedetection.io/blob/0.71.5/docker-compose.yml#L121"

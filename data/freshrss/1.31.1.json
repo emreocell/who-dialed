@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "freshrss",
+  "ref": "freshrss/freshrss:latest",
+  "version": "1.31.1",
+  "digest": "sha256:53369190b19f3df7a1eff4fbc950b32fb4adf38562869161ce4d6311c9d00c43",
+  "released": "2026-12-24",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:49:55Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

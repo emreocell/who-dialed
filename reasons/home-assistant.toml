@@ -1,0 +1,48 @@
+image = "home-assistant"
+checked = "2026-12-26"
+
+[[site]]
+site = "home-assistant.io"
+hosts = ["alerts.home-assistant.io"]
+why = "Fetches Home Assistant integration alerts and creates Repairs issues for relevant ones."
+when = "When Home Assistant starts, then every three hours. Loading more components can trigger an extra refresh."
+sent = "A request for the alerts list, then for each new or changed alert that applies to you. Filtering happens locally. The first request includes no installation inventory."
+documented = "yes"
+documentation = "https://www.home-assistant.io/integrations/homeassistant_alerts/"
+source = "https://github.com/home-assistant/core/blob/2026.12.3/homeassistant/components/homeassistant_alerts/coordinator.py#L56"
+off = "Remove default_config: from configuration.yaml, then add the other default integrations you want, but omit homeassistant_alerts:. This also affects other default integrations unless you restore them individually."
+off_documentation = "https://www.home-assistant.io/integrations/homeassistant_alerts/"
+
+[[site]]
+site = "hacs.xyz"
+hosts = ["data-v2.hacs.xyz"]
+why = "Downloads the Marketplace catalog of community repositories, including removed and critical repository lists."
+when = "After Home Assistant starts, then every six hours. The Marketplace is set up automatically."
+sent = "Requests for catalog files, with the Home Assistant version and, when available, a tag from the cached copy. They include no user account credentials."
+documented = "yes"
+documentation = "https://contributors.home-assistant.io/marketplace/how-it-works/"
+source = "https://github.com/home-assistant/core/blob/2026.12.3/homeassistant/components/marketplace/data_client.py#L163"
+off = "Go to Settings > Devices & services > Marketplace, open the entry's three-dot menu and select Disable. Do not delete the entry, because Home Assistant recreates it at startup."
+off_documentation = "https://www.home-assistant.io/integrations/marketplace/"
+started_in = "2026.11.0"
+started_on = "2026-11-04"
+change = "https://github.com/home-assistant/core/pull/183502"
+release_notes = "vague"
+
+[[site]]
+site = "raw.githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+library = "LiteLLM"
+why = "Downloads a public list of AI model prices for the bundled LiteLLM library."
+when = "At every start, when the default cloud integration loads the LiteLLM library."
+sent = "A plain GET request for model_prices_and_context_window.json in the LiteLLM repository. The code adds no Home Assistant data."
+documented = "no"
+documentation = ""
+source = "https://github.com/home-assistant/core/blob/2025.12.4/homeassistant/components/cloud/entity.py#L18"
+off = "Set the environment variable LITELLM_LOCAL_MODEL_COST_MAP=True. LiteLLM then uses the price list inside its own package."
+off_documentation = "https://docs.litellm.ai/docs/proxy/keep_prices_up_to_date"
+stopped_in = "2026.2.0"
+stopped_on = "2026-02-04"
+stopped_by = "https://github.com/home-assistant/core/pull/161663"
+stopped_note = "The cloud integration moved to hass-nabucasa 1.12.0 and OpenAI data classes. It no longer imports LiteLLM."
+off_env = { LITELLM_LOCAL_MODEL_COST_MAP = "True" }

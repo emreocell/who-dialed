@@ -1,0 +1,44 @@
+image = "localai"
+checked = "2026-12-26"
+
+[[site]]
+site = "github.com"
+hosts = ["github.com", "release-assets.githubusercontent.com"]
+why = "Downloads the official list of LocalAI add-ons."
+when = "At every start."
+sent = "A request for addons-index.yaml. The address contains the LocalAI version."
+documented = "yes"
+documentation = "https://localai.io/docs/addons/install-and-update/"
+source = "https://github.com/mudler/LocalAI/blob/v5.3.1/core/services/addons/catalog/sources.go#L642"
+off = "Set LOCALAI_OFFICIAL_LIBRARIES to false. Then you need your own sources to install models, backends and plugins from a list."
+off_documentation = "https://localai.io/docs/addons/install-and-update/"
+off_env = { LOCALAI_OFFICIAL_LIBRARIES = "false" }
+off_recorded = "v5.3.1"
+
+[[site]]
+site = "raw.githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+why = "Downloads the official LocalAI lists of backends, models and plugins."
+when = "At start, then every 6 hours."
+sent = "Requests for public list files in the LocalAI repository."
+documented = "yes"
+documentation = "https://localai.io/docs/features/plugins/"
+source = "https://github.com/mudler/LocalAI/blob/v5.3.1/core/services/addons/catalog/official.go#L131"
+off = "Set LOCALAI_OFFICIAL_LIBRARIES to false. Then you need your own sources to install models, backends and plugins from a list."
+off_documentation = "https://localai.io/docs/addons/install-and-update/"
+off_env = { LOCALAI_OFFICIAL_LIBRARIES = "false" }
+off_recorded = "v5.3.1"
+
+[[site]]
+site = "huggingface.co"
+hosts = ["huggingface.co", "us.aws.cdn.hf.co", "cdn-lfs-us-1.hf.co"]
+why = "Reads the sizes and headers of model files in its list to estimate how much memory they need."
+when = "In the background after the start, for up to 300 models of the list."
+sent = "Requests for the size and the header of model files, without an access token."
+documented = "yes"
+documentation = "https://localai.io/docs/models/vram-management/"
+source = "https://github.com/mudler/LocalAI/blob/v5.3.1/core/application/startup.go#L596"
+off = "Set LOCALAI_VRAM_WARM_LIMIT to 0. Then it makes these estimates only when somebody views the models."
+off_documentation = "https://localai.io/docs/models/vram-management/"
+off_env = { LOCALAI_VRAM_WARM_LIMIT = "0" }
+off_recorded = "v5.3.1"

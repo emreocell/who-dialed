@@ -1,0 +1,37 @@
+image = "netdata"
+checked = "2026-12-26"
+
+[[site]]
+site = "netdata.cloud"
+hosts = ["agent-events.netdata.cloud"]
+why = "Reports Netdata Agent starts, previous shutdowns and crashes to Netdata."
+when = "At startup, including the first one. Later duplicate reports may be skipped."
+sent = "Exit cause, status, agent version, health, memory, system and hardware details, uptime, restart counts, identifiers including machine and boot IDs, and any crash details. It excludes metric samples."
+documented = "yes"
+documentation = "https://learn.netdata.cloud/docs/netdata-agent/anonymous-telemetry-events"
+source = "https://github.com/netdata/netdata/blob/0253586e42e95cb2430da6e5f766278987cd938e/src/daemon/status-file.c#L1282"
+off = "Set DISABLE_TELEMETRY=1 on the container. If the Agent was ever connected to Netdata Cloud, also set crash reports = off under [global] in netdata.conf."
+off_documentation = "https://learn.netdata.cloud/docs/netdata-agent/anonymous-telemetry-events"
+off_env = { DISABLE_TELEMETRY = "1" }
+off_recorded = "v2.13.0-907-nightly"
+started_in = "2.3.1"
+started_on = "2025-03-24"
+change = "https://github.com/netdata/netdata/pull/19912"
+release_notes = "vague"
+
+[[site]]
+site = "us-east1-netdata-analytics-bi.cloudfunctions.net"
+hosts = ["us-east1-netdata-analytics-bi.cloudfunctions.net"]
+why = "Sends anonymous usage statistics about the Netdata Agent to Netdata."
+when = "At every start, again after about two minutes, then every six hours. The documentation also lists stops and fatal errors."
+sent = "Machine identifier, Netdata version and settings, operating system, kernel, container and hardware details, counts of charts, metrics and alerts, and the names of collectors and notification methods."
+documented = "yes"
+documentation = "https://raw.githubusercontent.com/netdata/netdata/v2.3.0/docs/netdata-agent/configuration/anonymous-telemetry-events.md"
+source = "https://github.com/netdata/netdata/blob/v2.3.0/src/daemon/anonymous-statistics.sh.in#L188"
+off = "Set DISABLE_TELEMETRY=1 on the container. You can also create an empty file named .opt-out-from-anonymous-statistics in /etc/netdata."
+off_documentation = "https://learn.netdata.cloud/docs/netdata-agent/installation/docker"
+stopped_in = "v2.6.0"
+stopped_on = "2025-07-17"
+stopped_by = "https://github.com/netdata/netdata/pull/20654"
+stopped_note = "Netdata stopped sending the old analytics and uses its newer agent events system instead."
+off_env = { DISABLE_TELEMETRY = "1" }

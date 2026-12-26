@@ -1,0 +1,30 @@
+image = "grafana"
+checked = "2026-12-26"
+
+[[site]]
+site = "grafana.com"
+hosts = ["grafana.com"]
+why = "Checks for Grafana and plugin updates, fetches signing keys and finds default plugins."
+when = "All start with Grafana. The Grafana version check repeats every 24 hours and the plugin check every 10 minutes."
+sent = "Requests for versions, signing keys and plugin downloads. Plugin checks include plugin IDs and the Grafana version. Installs can include OS, architecture, edition and installation origin."
+documented = "yes"
+documentation = "https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/"
+source = "https://github.com/grafana/grafana/blob/v13.4.1/pkg/services/updatemanager/plugins.go#L183"
+off = "Set all four: [plugins] preinstall_disabled=true and public_key_retrieval_disabled=true, plus [analytics] check_for_updates=false and check_for_plugin_updates=false. They control separate requests."
+off_documentation = "https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/"
+off_env = { GF_PLUGINS_PREINSTALL_DISABLED = "true", GF_PLUGINS_PUBLIC_KEY_RETRIEVAL_DISABLED = "true", GF_ANALYTICS_CHECK_FOR_UPDATES = "false", GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES = "false" }
+off_recorded = "13.4.1"
+
+[[site]]
+site = "storage.googleapis.com"
+hosts = ["storage.googleapis.com"]
+why = "Downloads plugin files for Grafana's automatic plugin installs and updates."
+when = "At startup, when a preinstalled plugin is missing or an unpinned one has an update. grafana.com redirects the download here."
+sent = "A download request that names the plugin, its version and sometimes the platform. The initial request to Grafana includes compatibility and installation details."
+documented = "yes"
+documentation = "https://grafana.com/docs/grafana/latest/administration/plugin-management/plugin-install/"
+source = "https://github.com/grafana/grafana/blob/v13.4.1/pkg/plugins/repo/client.go#L242"
+off = "Set [plugins] preinstall_disabled=true or GF_PLUGINS_PREINSTALL_DISABLED=true. To keep preinstallation but stop automatic updates of existing preinstalled plugins, set preinstall_auto_update=false."
+off_documentation = "https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/"
+off_env = { GF_PLUGINS_PREINSTALL_DISABLED = "true" }
+off_recorded = "13.4.1"

@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "image": "kanboard",
+  "ref": "kanboard/kanboard:latest",
+  "version": "v1.2.60",
+  "digest": "sha256:b6f8947d588fdb71e2bd7bca22cd9f07ca8b04366265fa20b81ca41b2cd628ce",
+  "released": "2026-12-20",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:09:36Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80,
+    443
+  ],
+  "end": "running",
+  "minutes": 15
+}

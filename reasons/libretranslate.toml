@@ -1,0 +1,60 @@
+image = "libretranslate"
+checked = "2026-12-26"
+
+[[site]]
+site = "argos-net.com"
+hosts = ["argos-net.com"]
+why = "Downloads the translation models for the languages you enabled."
+when = "At container start, if fewer than two language packages are installed or model updates are switched on."
+sent = "A plain download request for each model file. The address names the language pair and model version. The User-Agent is \"ArgosTranslate\"."
+documented = "yes"
+documentation = "https://docs.libretranslate.com/guides/build_from_sources/"
+source = "https://github.com/LibreTranslate/argos-translate/blob/v1.12.1/argostranslate/package.py#L301"
+off = "Keep /home/libretranslate/.local on a volume, so models download only once. Or build the image with --build-arg with_models=true. Leave LT_UPDATE_MODELS unset."
+off_documentation = "https://docs.libretranslate.com/guides/build_from_sources/"
+
+[[site]]
+site = "raw.githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+why = "Downloads the Argos package index, which lists the available translation models."
+when = "At container start, before the model download, if fewer than two language packages are installed or model updates are switched on."
+sent = "A plain download request for the index file. The code adds no user data or custom headers."
+documented = "yes"
+documentation = "https://docs.libretranslate.com/guides/faq/"
+source = "https://github.com/LibreTranslate/argos-translate/blob/v1.12.1/argostranslate/package.py#L360"
+off = "Keep /home/libretranslate/.local on a volume, so later starts skip this step. Or build the image with --build-arg with_models=true. Leave LT_UPDATE_MODELS unset."
+off_documentation = "https://docs.libretranslate.com/guides/build_from_sources/"
+
+[[site]]
+site = "microsoft.com"
+hosts = ["mobile.events.data.microsoft.com"]
+library = "ONNX Runtime"
+why = "Sends usage telemetry from the bundled ONNX Runtime library to Microsoft."
+when = "Starts when the ONNX Runtime library starts. A user issue reports connections a couple of times a minute."
+sent = "Library version, operating system, processor, memory, container details and a hashed device identifier. ONNX Runtime also has session, model, error and performance events."
+documented = "no"
+documentation = ""
+source = "https://github.com/microsoft/onnxruntime/blob/v1.31.0/onnxruntime/core/platform/telemetry_1ds.cc#L414"
+off = "Set the environment variable ORT_DISABLE_TELEMETRY=1 on the container."
+off_documentation = "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.31.0/docs/Privacy.md"
+started_in = "v1.10.0"
+started_on = "2026-11-24"
+change = "https://github.com/LibreTranslate/LibreTranslate/issues/1035"
+release_notes = "no"
+off_env = { ORT_DISABLE_TELEMETRY = "1" }
+off_recorded = "c8c79a3cb672"
+
+[[site]]
+site = "github.com"
+hosts = ["github.com", "release-assets.githubusercontent.com"]
+why = "Downloads the MiniSBD models that split text into sentences."
+when = "At container start, after the translation models, if fewer than two language packages are installed or model updates are switched on."
+sent = "A plain download request for each model file. The code adds no custom headers or user data."
+documented = "partly"
+documentation = "https://github.com/LibreTranslate/MiniSBD"
+source = "https://github.com/LibreTranslate/MiniSBD/blob/v0.9.5/minisbd/models.py#L164"
+off = "Keep /home/libretranslate/.local and /home/libretranslate/.cache on volumes, so models download only once. Or build the image with --build-arg with_models=true. Leave LT_UPDATE_MODELS unset."
+off_documentation = "https://docs.libretranslate.com/guides/build_from_sources/"
+started_in = "v1.9.5"
+started_on = "2026-03-03"
+change = "https://github.com/LibreTranslate/LibreTranslate/pull/953"

@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "mongo",
+  "ref": "mongo:latest",
+  "version": "9.0.9",
+  "digest": "sha256:798193aa1672bb8afd04afd2d1cca5db88e9f2f4a269215e984fbb9ecebcdee5",
+  "released": "2026-12-08",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:13:39Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    27017
+  ],
+  "end": "running",
+  "minutes": 15
+}

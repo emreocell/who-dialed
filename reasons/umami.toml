@@ -1,0 +1,17 @@
+image = "umami"
+checked = "2026-12-26"
+
+[[site]]
+site = "prisma.io"
+hosts = ["checkpoint.prisma.io"]
+library = "Prisma"
+why = "Checks for a newer Prisma release and sends Prisma usage data."
+when = "At every container start, when Umami runs the command \"prisma migrate deploy\" to update its database."
+sent = "Prisma version, command name, database type, operating system, processor type, Node version, a timestamp, a random signature, and hashes of the project and program paths."
+documented = "no"
+documentation = ""
+source = "https://github.com/umami-software/umami/blob/v3.5.1/scripts/check-db.js#L75"
+off = "Set CHECKPOINT_DISABLE to 1 on the Umami container. Database updates still run."
+off_documentation = "https://www.prisma.io/docs/orm/v6/tools/prisma-cli"
+off_env = { CHECKPOINT_DISABLE = "1" }
+off_recorded = "3a7d6bc4a873"

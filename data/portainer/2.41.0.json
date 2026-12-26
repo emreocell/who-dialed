@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "image": "portainer",
+  "ref": "portainer/portainer-ce:2.41.0",
+  "version": "2.41.0",
+  "digest": "sha256:7e859a1d90eaf96b1d934ffd42972cb337747e31ff4e1fac934869d842c10151",
+  "released": "2026-04-29",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:46:58Z",
+  "sites": {
+    "portainer-io-assets.sfo2.digitaloceanspaces.com": {
+      "portainer-io-assets.sfo2.digitaloceanspaces.com": {
+        "first_s": 4,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 22,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8000,
+    9000,
+    9443
+  ],
+  "end": "running",
+  "minutes": 15
+}

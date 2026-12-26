@@ -1,0 +1,14 @@
+image = "jenkins"
+checked = "2026-12-26"
+
+[[site]]
+site = "jenkins.io"
+hosts = ["updates.jenkins.io", "mirrors.updates.jenkins.io", "westeurope.cloudflare.jenkins.io"]
+why = "Downloads the list of available plugins and Jenkins versions from the Jenkins Update Center."
+when = "During the first start, while Jenkins prepares the setup wizard. After that, Jenkins checks once every 24 hours."
+sent = "The update site ID (\"default\") and the Jenkins version, as part of the web address."
+documented = "yes"
+documentation = "https://www.jenkins.io/doc/book/managing/plugins/"
+source = "https://github.com/jenkinsci/jenkins/blob/jenkins-2.580.3/core/src/main/java/jenkins/install/SetupWizard.java#L214"
+off = "No simple switch stops the first request. Before the first start you can set the Java property hudson.model.UpdateCenter.updateCenterUrl to an update server of your own. We have not tried it."
+off_documentation = "https://www.jenkins.io/doc/book/managing/system-properties/"

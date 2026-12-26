@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "redis",
+  "ref": "redis:8",
+  "version": "8.12.2",
+  "digest": "sha256:1a83f8503a70bf0197c8a1dbf96a12ade5954714e9170955cc6e9159431b7a71",
+  "released": "2026-12-19",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:35:04Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    6379
+  ],
+  "end": "running",
+  "minutes": 15
+}

@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "stirling-pdf",
+  "ref": "stirlingtools/stirling-pdf:latest",
+  "version": "3.6.3",
+  "digest": "sha256:140fb187a1a4d6b3fc2d10713c24c52eced6f0898743ce277a77d14ca57d8667",
+  "released": "2026-12-24",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:48:51Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080
+  ],
+  "end": "running",
+  "minutes": 15
+}

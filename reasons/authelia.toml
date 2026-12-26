@@ -1,0 +1,16 @@
+image = "authelia"
+checked = "2026-12-26"
+
+[[site]]
+site = "cloudflare.com"
+hosts = ["time.cloudflare.com"]
+why = "Checks that the system clock is correct, using a Cloudflare time server."
+when = "Once at each start of Authelia. The documentation says the time is currently checked only during startup."
+sent = "One standard NTP time request over UDP port 123. It carries the protocol version and the current time of the server's clock."
+documented = "yes"
+documentation = "https://www.authelia.com/configuration/miscellaneous/ntp/"
+source = "https://github.com/authelia/authelia/blob/v4.39.28/internal/ntp/ntp.go#L48"
+off = "Set disable_startup_check to true in the ntp section, or set AUTHELIA_NTP_DISABLE_STARTUP_CHECK=true. To keep the check, set the ntp address to your own time server."
+off_documentation = "https://www.authelia.com/configuration/miscellaneous/ntp/"
+off_env = { AUTHELIA_NTP_DISABLE_STARTUP_CHECK = "true" }
+off_recorded = "4.39.28"

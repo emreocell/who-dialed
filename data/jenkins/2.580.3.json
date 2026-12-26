@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "image": "jenkins",
+  "ref": "jenkins/jenkins:lts-jdk21",
+  "version": "2.580.3",
+  "digest": "sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5",
+  "released": "2026-11-25",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:18:19Z",
+  "sites": {
+    "jenkins.io": {
+      "updates.jenkins.io": {
+        "first_s": 11,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 35,
+        "requests": []
+      },
+      "mirrors.updates.jenkins.io": {
+        "first_s": 12,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 21,
+        "requests": []
+      },
+      "westeurope.cloudflare.jenkins.io": {
+        "first_s": 13,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 21,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080,
+    50000
+  ],
+  "end": "running",
+  "minutes": 15
+}

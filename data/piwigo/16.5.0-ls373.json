@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "image": "piwigo",
+  "ref": "lscr.io/linuxserver/piwigo:latest",
+  "version": "16.5.0-ls373",
+  "digest": "sha256:56f83ae35f071e4c0c56ec47d4699c75ae2c7fdec9987515c1b58f7c7ad91900",
+  "released": "2026-12-19",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/config",
+      "/gallery"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:29:58Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80,
+    443,
+    9000
+  ],
+  "end": "running",
+  "minutes": 15
+}

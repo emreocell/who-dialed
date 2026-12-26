@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "image": "wyoming-whisper",
+  "ref": "rhasspy/wyoming-whisper:latest",
+  "version": "3.13.0",
+  "digest": "sha256:7f7a34703ccf5ba6bb9343be6c9194caa9422ef2be0cdadb2ea577f092b3dfdd",
+  "released": "2026-12-15",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/data"
+    ],
+    "command": [
+      "--model",
+      "tiny-int8",
+      "--language",
+      "en"
+    ]
+  },
+  "recorded": "2026-12-26T10:33:49Z",
+  "sites": {
+    "huggingface.co": {
+      "huggingface.co": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 19,
+        "requests": []
+      }
+    },
+    "hf.co": {
+      "cas-server.xethub.hf.co": {
+        "first_s": 3,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 7,
+        "requests": []
+      },
+      "us.aws.cdn.hf.co": {
+        "first_s": 4,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 6,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    10300
+  ],
+  "end": "running",
+  "minutes": 15
+}

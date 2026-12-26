@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "image": "loki",
+  "ref": "grafana/loki:latest",
+  "version": "3.7.11",
+  "digest": "sha256:4c86f2ad5003304c8da84d29da2279b04eb999d716f8089c88e4fa4a44b0781e",
+  "released": "2026-11-27",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:13:13Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3100,
+    9095
+  ],
+  "end": "running",
+  "minutes": 15
+}

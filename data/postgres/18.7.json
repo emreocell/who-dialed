@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "postgres",
+  "ref": "postgres:18",
+  "version": "18.7",
+  "digest": "sha256:5bf055c7e002b432aea71501b03b09c53097f68e4456a87529efb48637fae579",
+  "released": "2026-12-19",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "POSTGRES_PASSWORD": "measure-only"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:35:04Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5432
+  ],
+  "end": "running",
+  "minutes": 15
+}

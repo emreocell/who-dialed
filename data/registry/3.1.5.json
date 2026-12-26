@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "image": "registry",
+  "ref": "registry:3",
+  "version": "3.1.5",
+  "digest": "sha256:b16f50434f3fc0f545c4b340b166b0d80f229c027859729bff1407396d006586",
+  "released": "2026-12-22",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:35:46Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5000,
+    5001
+  ],
+  "end": "running",
+  "minutes": 15
+}

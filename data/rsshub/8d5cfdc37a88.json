@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "image": "rsshub",
+  "ref": "diygod/rsshub:latest",
+  "version": "8d5cfdc37a88",
+  "digest": "sha256:8d5cfdc37a884e959c424b63b7c3e74828318a1f39fa55c736581c714792ffff",
+  "released": "2026-12-26",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:01:40Z",
+  "sites": {
+    "npmjs.org": {
+      "registry.npmjs.org": {
+        "first_s": 1,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    1200
+  ],
+  "end": "running",
+  "minutes": 15
+}

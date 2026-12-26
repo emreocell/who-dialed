@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "image": "pigallery2",
+  "ref": "bpatrik/pigallery2:latest",
+  "version": "4.0.0",
+  "digest": "sha256:1fd57f8475f051f9a9c21d5af0ded4b38ac438cdefbbb810b91e2b96015982e5",
+  "released": "2026-12-21",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/app/data/config",
+      "/app/data/db",
+      "/app/data/images",
+      "/app/data/tmp"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T07:16:04Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15
+}

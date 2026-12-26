@@ -1,0 +1,26 @@
+image = "kavita"
+checked = "2026-12-26"
+
+[[site]]
+site = "githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+why = "Downloads customizable email templates from Kavita's email template repository."
+when = "At startup, if the custom template folder is empty. Seen after 17 seconds."
+sent = "Requests for five email template files. They include no email addresses or message content."
+documented = "partly"
+documentation = "https://wiki.kavitareader.com/guides/admin-settings/email/"
+source = "https://github.com/Kareadita/Kavita/blob/v0.9.2/Kavita.Server/ManualMigrations/v0.7.14/MigrateEmailTemplates.cs#L44"
+off = ""
+off_documentation = ""
+
+[[site]]
+site = "github.com"
+hosts = ["api.github.com"]
+why = "Checks for a newer stable Kavita release and fetches release details."
+when = "At startup, seen after 22 seconds. Then every four or five hours, though cached results may be used."
+sent = "A request for Kavita's release list with the User-Agent Kavita. The version comparison happens locally."
+documented = "partly"
+documentation = "https://wiki.kavitareader.com/guides/admin-settings/tasks/"
+source = "https://github.com/Kareadita/Kavita/blob/v0.9.2/Kavita.Services/VersionUpdaterService.cs#L300"
+off = ""
+off_documentation = ""

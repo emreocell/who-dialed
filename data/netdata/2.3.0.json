@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "image": "netdata",
+  "ref": "netdata/netdata:v2.3.0",
+  "version": "2.3.0",
+  "digest": "sha256:48ccf75d70f385afba2418e283b58b620b6b3ca480309cb324e4f22aa19553ca",
+  "released": "2025-03-19",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T11:36:59Z",
+  "sites": {
+    "us-east1-netdata-analytics-bi.cloudfunctions.net": {
+      "us-east1-netdata-analytics-bi.cloudfunctions.net": {
+        "first_s": 11,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 24,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8125,
+    19999
+  ],
+  "end": "running",
+  "minutes": 15
+}

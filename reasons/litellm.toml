@@ -1,0 +1,16 @@
+image = "litellm"
+checked = "2026-12-26"
+
+[[site]]
+site = "raw.githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+why = "Downloads the current list of model prices and context sizes from LiteLLM's GitHub repository."
+when = "At every start of the proxy. It repeats while running only if an administrator sets up a reload schedule."
+sent = "A download request for one public JSON file. The code read shows no prompts, keys or usage data in it."
+documented = "yes"
+documentation = "https://docs.litellm.ai/docs/proxy/keep_prices_up_to_date"
+source = "https://github.com/BerriAI/litellm/blob/v1.115.0/litellm/__init__.py#L595"
+off = "Set LITELLM_LOCAL_MODEL_COST_MAP to True. LiteLLM then uses the price list in the image. LITELLM_OFFLINE_MODE=true also stops this and other requests LiteLLM makes on its own."
+off_documentation = "https://docs.litellm.ai/docs/proxy/config_settings"
+off_env = { LITELLM_LOCAL_MODEL_COST_MAP = "True" }
+off_recorded = "77a5829661ef"

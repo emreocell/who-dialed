@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "image": "karakeep",
+  "ref": "ghcr.io/karakeep-app/karakeep:release",
+  "version": "b6edd18580d4",
+  "digest": "sha256:b6edd18580d4db13093fcddc6cd1fafc9787524a265c4060352f34c91ca8c9d2",
+  "released": "2026-12-06",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "DATA_DIR": "/data",
+      "NEXTAUTH_SECRET": "measure-onlymeasure-onlymeasure-only",
+      "NEXTAUTH_URL": "http://localhost:3000"
+    },
+    "volumes": [
+      "/data"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T09:40:41Z",
+  "sites": {
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 4,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 72,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3000,
+    36351
+  ],
+  "end": "running",
+  "minutes": 15
+}

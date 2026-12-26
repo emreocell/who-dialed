@@ -1,0 +1,16 @@
+image = "authentik"
+checked = "2026-12-26"
+
+[[site]]
+site = "goauthentik.io"
+hosts = ["goauthentik.io", "version.goauthentik.io"]
+why = "Sends anonymous start-up statistics and checks for a newer authentik release."
+when = "Analytics go out each time the web server starts. The update check runs soon after first setup, then every hour."
+sent = "Analytics send the authentik version, the environment type and a shortened hash of the installation ID. The update check sends a plain request with the authentik version in the User-Agent."
+documented = "yes"
+documentation = "https://docs.goauthentik.io/install-config/air-gapped/"
+source = "https://github.com/goauthentik/authentik/blob/version/2026.11.1/lifecycle/gunicorn.conf.py#L172"
+off = "Set AUTHENTIK_DISABLE_STARTUP_ANALYTICS=true to stop the analytics. Set AUTHENTIK_DISABLE_UPDATE_CHECK=true to stop the update check. Set both before the first start."
+off_documentation = "https://docs.goauthentik.io/install-config/air-gapped/"
+off_env = { AUTHENTIK_DISABLE_STARTUP_ANALYTICS = "true", AUTHENTIK_DISABLE_UPDATE_CHECK = "true" }
+off_recorded = "2026.11.1"

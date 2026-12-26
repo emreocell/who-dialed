@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "memcached",
+  "ref": "memcached:latest",
+  "version": "1.6.47",
+  "digest": "sha256:7556bda7586467eb8af585e31bb15d105885ca3aab93e4f60c05178e3ca733ea",
+  "released": "2026-12-19",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:14:17Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    11211
+  ],
+  "end": "running",
+  "minutes": 15
+}

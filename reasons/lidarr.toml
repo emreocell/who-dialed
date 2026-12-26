@@ -1,0 +1,14 @@
+image = "lidarr"
+checked = "2026-12-26"
+
+[[site]]
+site = "servarr.com"
+hosts = ["lidarr.servarr.com"]
+why = "Runs health checks that fetch project notices, compare the clock and look for updates."
+when = "At every start and again every 6 hours. The update check also has its own 6 hour schedule."
+sent = "Lidarr version, operating system, processor type, runtime and release branch. Update checks can add the runtime version, database type and whether the installation was active in the last month."
+documented = "partly"
+documentation = "https://wiki.servarr.com/lidarr/system"
+source = "https://github.com/Lidarr/Lidarr/blob/v3.1.6.5079/src/NzbDrone.Core/HealthCheck/ServerSideNotificationService.cs#L49"
+off = ""
+off_documentation = ""

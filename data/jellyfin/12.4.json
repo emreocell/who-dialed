@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "image": "jellyfin",
+  "ref": "jellyfin/jellyfin:latest",
+  "version": "12.4",
+  "digest": "sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771",
+  "released": "2026-10-26",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T08:31:25Z",
+  "sites": {
+    "jellyfin.org": {
+      "repo.jellyfin.org": {
+        "first_s": 13,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      },
+      "ams1.mirror.jellyfin.org": {
+        "first_s": 14,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8096
+  ],
+  "end": "running",
+  "minutes": 15
+}

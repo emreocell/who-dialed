@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "image": "photoprism",
+  "ref": "photoprism/photoprism:251130",
+  "version": "251130",
+  "digest": "sha256:db16ee6b1ba3e5bc5ad787a3141a082532d1b30932c8b1396fa609394374b83f",
+  "released": "2025-11-30",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "PHOTOPRISM_ADMIN_PASSWORD": "measure-only",
+      "PHOTOPRISM_DATABASE_DRIVER": "sqlite"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T10:02:14Z",
+  "sites": {
+    "photoprism.app": {
+      "my.photoprism.app": {
+        "first_s": 10,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    2342
+  ],
+  "end": "running",
+  "minutes": 15
+}

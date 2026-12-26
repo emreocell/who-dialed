@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "mealie",
+  "ref": "ghcr.io/mealie-recipes/mealie:latest",
+  "version": "v3.33.0",
+  "digest": "sha256:43e341f29ce3929e90ba3492e6f72046793bb18833d81138b0b0149903882392",
+  "released": "2026-12-12",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T06:14:18Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    9000
+  ],
+  "end": "running",
+  "minutes": 15
+}

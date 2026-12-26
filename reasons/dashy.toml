@@ -1,0 +1,15 @@
+image = "dashy"
+checked = "2026-12-26"
+
+[[site]]
+site = "raw.githubusercontent.com"
+hosts = ["raw.githubusercontent.com"]
+why = "Checks for a newer Dashy version on GitHub."
+when = "Once at every start of the server."
+sent = "A plain request for Dashy's public package.json. The code does not send the installed version, it compares the versions itself."
+documented = "partly"
+documentation = "https://dashy.to/docs/privacy"
+source = "https://github.com/Lissy93/dashy/blob/4.10.0/services/utils/update-checker.js#L40"
+off = ""
+off_note = "The documented setting appConfig.disableUpdateChecks is for the check in the browser. The code of the server does not read it."
+off_documentation = ""

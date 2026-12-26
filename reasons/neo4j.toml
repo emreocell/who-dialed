@@ -1,0 +1,16 @@
+image = "neo4j"
+checked = "2026-12-26"
+
+[[site]]
+site = "neo4j.com"
+hosts = ["udc.neo4j.com"]
+why = "Sends a usage data report to Neo4j."
+when = "First about 10 minutes after the database starts, then once every 24 hours while it runs."
+sent = "Version, edition, packaging, a database ID, creation time, a report counter, processors, memory, store size and formats, query rate, and counts of databases, nodes, relationships, labels, indexes and constraints."
+documented = "yes"
+documentation = "https://neo4j.com/docs/usage-data"
+source = "https://github.com/neo4j/neo4j/blob/2026.11.0/community/udc/src/main/java/org/neo4j/udc/UserDataCollector.java#L75"
+off = "Set the environment variable NEO4J_dbms_usage__report_enabled to false. Outside Docker, set dbms.usage_report.enabled=false in neo4j.conf."
+off_documentation = "https://neo4j.com/docs/operations-manual/current/docker/ref-settings/"
+off_env = { NEO4J_dbms_usage__report_enabled = "false" }
+off_recorded = "2026.11.0-community-trixie"

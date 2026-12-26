@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "chroma",
+  "ref": "chromadb/chroma:latest",
+  "version": "1e0b73a187a2",
+  "digest": "sha256:1e0b73a187a28757c572acba508c46f48c9e8b0acaf5c20e6d95cdedce1acdf6",
+  "released": "2026-05-05",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/data"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-26T05:49:53Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8000
+  ],
+  "end": "running",
+  "minutes": 15
+}
