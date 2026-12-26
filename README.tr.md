@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://emreocel.com/who-dialed/"><img src="docs/images/banner.webp" alt="who-dialed. Sen başlattın. O kimi aradı?" width="100%"></a>
+  <a href="https://who-dialed.emreocel.com/"><img src="docs/images/banner.webp" alt="who-dialed. Sen başlattın. O kimi aradı?" width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,14 +8,14 @@
 
 <p align="center">
   <a href="https://github.com/emreocell/who-dialed/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/emreocell/who-dialed/test.yml?branch=main&label=tests&style=flat-square&labelColor=0b0e14&color=0b7a4e" alt="Testler"></a>
-  <a href="https://emreocel.com/who-dialed/"><img src="https://img.shields.io/badge/website-open-0b7a4e?style=flat-square&labelColor=0b0e14" alt="Site"></a>
-  <a href="https://emreocel.com/who-dialed/feed.xml"><img src="https://img.shields.io/badge/changes-Atom_feed-0b7a4e?style=flat-square&labelColor=0b0e14&logo=rss&logoColor=white" alt="Değişikliklerin Atom akışı"></a>
+  <a href="https://who-dialed.emreocel.com/"><img src="https://img.shields.io/badge/website-open-0b7a4e?style=flat-square&labelColor=0b0e14" alt="Site"></a>
+  <a href="https://who-dialed.emreocel.com/feed.xml"><img src="https://img.shields.io/badge/changes-Atom_feed-0b7a4e?style=flat-square&labelColor=0b0e14&logo=rss&logoColor=white" alt="Değişikliklerin Atom akışı"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.11+,_no_dependencies-0b7a4e?style=flat-square&labelColor=0b0e14&logo=python&logoColor=white" alt="Python 3.11 ve üstü, bağımlılık yok"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b7a4e?style=flat-square&labelColor=0b0e14" alt="Lisans: MIT"></a>
 </p>
 
 <p align="center">
-  <a href="https://emreocel.com/who-dialed/">Site</a> ·
+  <a href="https://who-dialed.emreocel.com/">Site</a> ·
   <a href="#hızlı-başlangıç">Hızlı başlangıç</a> ·
   <a href="#özellikler">Özellikler</a> ·
   <a href="#ne-bulduk">Ne bulduk</a> ·
@@ -30,7 +30,7 @@ Sunucunda bir konteyner başlattın. Henüz kimse açmadı. İlk 15 dakikada kim
 
 ## Hızlı başlangıç
 
-**Kendi kurulumuna bak.** `docker-compose.yml` dosyanı [bu sayfaya](https://emreocel.com/who-dialed/stack.html) yapıştır. İmajlarının kime bağlandığını ve bunu kapatan satırları gösterir. Dosya tarayıcından çıkmaz.
+**Kendi kurulumuna bak.** `docker-compose.yml` dosyanı [bu sayfaya](https://who-dialed.emreocel.com/stack.html) yapıştır. İmajlarının kime bağlandığını ve bunu kapatan satırları gösterir. Dosya tarayıcından çıkmaz.
 
 **Ya da bir imajı kendin kaydet.** Docker ve Python 3.11 ya da üstü yeter:
 
@@ -87,9 +87,9 @@ Unchanged (0)
 | **Sürüm sürüm** | Değişiklik iki kayıttan hesaplanır, elle yazılmaz. |
 | **Açıklamalı** | Bir adrese neden bağlanıldığı ve belgelerle kaynak kodun söylediği kadarıyla ne gönderildiği, ikisine de bağlantıyla. |
 | **Denenmiş ayarlar** | Mümkün olan yerde imajı o ayarla yeniden başlattık ve bağlantının kesilip kesilmediğini yazdık. |
-| **Akış** | Başlayan ve biten her bağlantı, [Atom akışı](https://emreocel.com/who-dialed/feed.xml) olarak. |
-| **Kütüphaneye göre** | Birden çok imajın içinde bağlantı kuran [kütüphaneler](https://emreocel.com/who-dialed/libraries.html) ve her imajın ayarı. |
-| **Açık veri** | [`data/`](data) içinde her sürüm için bir JSON dosyası, hepsi bir arada [tek dosyada](https://emreocel.com/who-dialed/api/index.json). |
+| **Akış** | Başlayan ve biten her bağlantı, [Atom akışı](https://who-dialed.emreocel.com/feed.xml) olarak. |
+| **Kütüphaneye göre** | Birden çok imajın içinde bağlantı kuran [kütüphaneler](https://who-dialed.emreocel.com/libraries.html) ve her imajın ayarı. |
+| **Açık veri** | [`data/`](data) içinde her sürüm için bir JSON dosyası, hepsi bir arada [tek dosyada](https://who-dialed.emreocel.com/api/index.json). |
 
 ## Ne bulduk
 
@@ -122,7 +122,7 @@ Unchanged (0)
 | Metabase | Liquibase | liquibase.com | 0.55.10, Temmuz 2025 | 0.61.9, 0.62.5.2, 0.63.1.3 |
 | Traccar | Liquibase | liquibase.com | 6.9.0, Ağustos 2025 | 6.10.0 |
 
-Her değişikliğin iki yanından sürüm kaydettik: biri bu şirkete bağlanıyor, diğeri bağlanmıyor. Her imajın ayarı [kütüphane listesinde](https://emreocel.com/who-dialed/libraries.html).
+Her değişikliğin iki yanından sürüm kaydettik: biri bu şirkete bağlanıyor, diğeri bağlanmıyor. Her imajın ayarı [kütüphane listesinde](https://who-dialed.emreocel.com/libraries.html).
 
 </details>
 

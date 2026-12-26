@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://emreocel.com/who-dialed/"><img src="docs/images/banner.webp" alt="who-dialed. You started it. Who did it call?" width="100%"></a>
+  <a href="https://who-dialed.emreocel.com/"><img src="docs/images/banner.webp" alt="who-dialed. You started it. Who did it call?" width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,14 +8,14 @@
 
 <p align="center">
   <a href="https://github.com/emreocell/who-dialed/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/emreocell/who-dialed/test.yml?branch=main&label=tests&style=flat-square&labelColor=0b0e14&color=0b7a4e" alt="Tests"></a>
-  <a href="https://emreocel.com/who-dialed/"><img src="https://img.shields.io/badge/website-open-0b7a4e?style=flat-square&labelColor=0b0e14" alt="Website"></a>
-  <a href="https://emreocel.com/who-dialed/feed.xml"><img src="https://img.shields.io/badge/changes-Atom_feed-0b7a4e?style=flat-square&labelColor=0b0e14&logo=rss&logoColor=white" alt="Atom feed of changes"></a>
+  <a href="https://who-dialed.emreocel.com/"><img src="https://img.shields.io/badge/website-open-0b7a4e?style=flat-square&labelColor=0b0e14" alt="Website"></a>
+  <a href="https://who-dialed.emreocel.com/feed.xml"><img src="https://img.shields.io/badge/changes-Atom_feed-0b7a4e?style=flat-square&labelColor=0b0e14&logo=rss&logoColor=white" alt="Atom feed of changes"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.11+,_no_dependencies-0b7a4e?style=flat-square&labelColor=0b0e14&logo=python&logoColor=white" alt="Python 3.11 or newer, no dependencies"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b7a4e?style=flat-square&labelColor=0b0e14" alt="License: MIT"></a>
 </p>
 
 <p align="center">
-  <a href="https://emreocel.com/who-dialed/">Website</a> ·
+  <a href="https://who-dialed.emreocel.com/">Website</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#features">Features</a> ·
   <a href="#what-we-found">What we found</a> ·
@@ -30,7 +30,7 @@ You start a container on your server. Nobody has opened it yet. Whom does it con
 
 ## Quick start
 
-**Check your own stack.** Paste your `docker-compose.yml` into [this page](https://emreocel.com/who-dialed/stack.html). It lists whom your images contact and the lines that turn it off. The file stays in your browser.
+**Check your own stack.** Paste your `docker-compose.yml` into [this page](https://who-dialed.emreocel.com/stack.html). It lists whom your images contact and the lines that turn it off. The file stays in your browser.
 
 **Or record an image yourself**, with Docker and Python 3.11 or newer:
 
@@ -87,9 +87,9 @@ Settings the image needs go in with `-e NAME=value` and `--volume /path`. To try
 | **Release by release** | A change is computed from two recordings. Nobody writes it by hand. |
 | **Explained** | Why a host is contacted and what is sent, as far as documentation and source code say, with links to both. |
 | **Opt-outs, tried** | Where we could, we started the image again with the setting and say whether the contact was gone. |
-| **A feed** | Every contact that began or stopped, as an [Atom feed](https://emreocel.com/who-dialed/feed.xml). |
-| **By library** | [Libraries](https://emreocel.com/who-dialed/libraries.html) that make the contact inside several images, with the setting for each. |
-| **Open data** | One JSON file per release in [`data/`](data), and [everything in one file](https://emreocel.com/who-dialed/api/index.json). |
+| **A feed** | Every contact that began or stopped, as an [Atom feed](https://who-dialed.emreocel.com/feed.xml). |
+| **By library** | [Libraries](https://who-dialed.emreocel.com/libraries.html) that make the contact inside several images, with the setting for each. |
+| **Open data** | One JSON file per release in [`data/`](data), and [everything in one file](https://who-dialed.emreocel.com/api/index.json). |
 
 ## What we found
 
@@ -122,7 +122,7 @@ Settings the image needs go in with `-e NAME=value` and `--volume /path`. To try
 | Metabase | Liquibase | liquibase.com | 0.55.10, July 2025 | 0.61.9, 0.62.5.2, 0.63.1.3 |
 | Traccar | Liquibase | liquibase.com | 6.9.0, August 2025 | 6.10.0 |
 
-We recorded releases on both sides of each change: one contacts this company, the other does not. The [list by library](https://emreocel.com/who-dialed/libraries.html) has the setting for each image.
+We recorded releases on both sides of each change: one contacts this company, the other does not. The [list by library](https://who-dialed.emreocel.com/libraries.html) has the setting for each image.
 
 </details>
 
