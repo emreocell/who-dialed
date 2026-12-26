@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "image": "wiki-js",
+  "ref": "ghcr.io/requarks/wiki:2",
+  "version": "2-46ac4884805b",
+  "digest": "sha256:46ac4884805b0ebb2101659024890f9a280a9d65bc35767585f859698a5f01ad",
+  "released": "2026-12-26",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "DB_FILEPATH": "/tmp/wiki.sqlite",
+      "DB_TYPE": "sqlite"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-26T14:14:35Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3000
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
