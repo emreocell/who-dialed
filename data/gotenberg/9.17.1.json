@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "gotenberg",
+  "ref": "gotenberg/gotenberg:9",
+  "version": "9.17.1",
+  "digest": "sha256:8772395cc48750c25e42b6b7bc0285bc0b10778a559f55b20d8590c33c6c9277",
+  "released": "2026-12-27",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-27T10:22:34Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3000
+  ],
+  "end": "running",
+  "minutes": 15.0
+}

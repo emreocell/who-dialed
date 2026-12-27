@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "adminer",
+  "ref": "adminer:latest",
+  "version": "6.3.4",
+  "digest": "sha256:2a6a3a87ce0676808d8eab1558aab09bc4603fb0dbd764be25d5a957b6663296",
+  "released": "2026-12-26",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-27T10:22:18Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
