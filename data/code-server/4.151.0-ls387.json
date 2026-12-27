@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "code-server",
+  "ref": "lscr.io/linuxserver/code-server:latest",
+  "version": "4.151.0-ls387",
+  "digest": "sha256:a7793de717dd29d06c4bc15f99ff0a2bd304954592534ae9694f1b87f1b7a1b3",
+  "released": "2026-12-26",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-27T00:54:39Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8443
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
