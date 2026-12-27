@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "image": "heimdall",
+  "ref": "lscr.io/linuxserver/heimdall:latest",
+  "version": "v2.8.9-ls379",
+  "digest": "sha256:0f00529a3cc34bcf5f05b0f2d6908e91af61d05239e49b9825c9bb74ae78c032",
+  "released": "2026-12-27",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/config"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-27T19:51:33Z",
+  "sites": {
+    "heimdall.site": {
+      "appslist.heimdall.site": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 15,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80,
+    443,
+    9000
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
