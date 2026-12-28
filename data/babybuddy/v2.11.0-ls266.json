@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "image": "babybuddy",
+  "ref": "lscr.io/linuxserver/babybuddy:latest",
+  "version": "v2.11.0-ls266",
+  "digest": "sha256:0797c5d21e353813c3dbfad0c26ac9ceac38684b5c4e35e732205fb20b7f3418",
+  "released": "2026-12-28",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "CSRF_TRUSTED_ORIGINS": "http://127.0.0.1:8000"
+    },
+    "volumes": [
+      "/config"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-28T11:37:30Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80,
+    443,
+    3000,
+    8000
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
