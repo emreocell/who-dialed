@@ -43,6 +43,10 @@ change = "https://github.com/LibreTranslate/LibreTranslate/issues/1035"
 release_notes = "no"
 off_env = { ORT_DISABLE_TELEMETRY = "1" }
 off_recorded = "c8c79a3cb672"
+stopped_in = "5c6668ebcb06"
+stopped_on = "2026-12-26"
+stopped_by = "https://github.com/LibreTranslate/LibreTranslate/pull/1054"
+stopped_note = "LibreTranslate now turns this telemetry off by default. The change came after v1.11.0."
 
 [[site]]
 site = "github.com"
