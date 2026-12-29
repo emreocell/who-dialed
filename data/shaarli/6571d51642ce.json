@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "image": "shaarli",
+  "ref": "ghcr.io/shaarli/shaarli:latest",
+  "version": "6571d51642ce",
+  "digest": "sha256:6571d51642ce48525a900c8492a21754acf3047a77a32f3f3572e4c10006ad78",
+  "released": "2026-12-28",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/var/www/shaarli/data",
+      "/var/www/shaarli/cache"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-29T00:14:48Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
