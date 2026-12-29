@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "image": "esphome",
+  "ref": "ghcr.io/esphome/esphome:latest",
+  "version": "2026.12.3",
+  "digest": "sha256:ea612bdd139049795a2198cf11535867a393342de2e4c131d3d776be808cfa22",
+  "released": "2026-12-29",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-29T11:03:58Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {
+    "224.0.0.0/4": 16
+  },
+  "listening": [
+    6052,
+    6055
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
