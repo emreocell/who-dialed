@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "uptime-kuma",
+  "ref": "louislam/uptime-kuma:2",
+  "version": "2.5.14",
+  "digest": "sha256:fd09f16a2ba7e7f46e41938c3bdd3c9be29838b5123f9c5699658316d6a96e8a",
+  "released": "2026-12-30",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-30T21:29:20Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3001
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
