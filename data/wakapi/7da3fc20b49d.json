@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "image": "wakapi",
+  "ref": "ghcr.io/muety/wakapi:latest",
+  "version": "7da3fc20b49d",
+  "digest": "sha256:7da3fc20b49d87fb1c56e1f71651f3d5c735204e43585e69476ac01b08e72869",
+  "released": "2026-12-29",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "WAKAPI_PASSWORD_SALT": "measure-onlymeasure-onlymeasure-"
+    },
+    "volumes": [
+      "/data"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-30T10:49:36Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3000
+  ],
+  "end": "running",
+  "minutes": 15.0
+}

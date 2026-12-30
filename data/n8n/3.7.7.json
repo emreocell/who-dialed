@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "image": "n8n",
+  "ref": "n8nio/n8n:latest",
+  "version": "3.7.7",
+  "digest": "sha256:c4fbd417238ab9a44c29ef191a1ff09334db120ab5c3315db6983f274a6427c9",
+  "released": "2026-12-30",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-30T10:49:59Z",
+  "sites": {
+    "n8n.io": {
+      "ph.n8n.io": {
+        "first_s": 11,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 12,
+        "requests": []
+      },
+      "telemetry.n8n.io": {
+        "first_s": 12,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 11,
+        "requests": []
+      },
+      "api.n8n.io": {
+        "first_s": 15,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 16,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5678,
+    5679
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
