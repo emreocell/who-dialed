@@ -58,7 +58,7 @@ pip install pytest ruff
 python -m pytest -q
 ruff check .
 python -m unittest discover -s site/tests
-node --test site/tests/compose.test.js
+node --test site/tests/compose.test.js site/tests/server.test.js
 ```
 
 The tests need neither Docker nor a network. The tool and the page have no dependencies, and we would like to keep it

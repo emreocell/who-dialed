@@ -22,7 +22,7 @@ jobs:
       - run: python -m pytest -q
       - run: ruff check .
       - run: python -m unittest discover -s site/tests
-      - run: node --test site/tests/compose.test.js
+      - run: node --test site/tests/compose.test.js site/tests/server.test.js
       - run: python site/build.py data reasons images.toml public
 
   # The whole way with a real Docker, on a case whose result is known.

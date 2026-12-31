@@ -34,3 +34,20 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v5
+
+  # The finished pages as a branch with a single commit. The copy in Google AI Studio reads it (server.cjs).
+  branch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 site/build.py data reasons images.toml public --repo "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --force public
+          tree=$(git write-tree --prefix=public/)
+          commit=$(git commit-tree -m "Pages of $GITHUB_SHA" "$tree")
+          git push --force origin "$commit:refs/heads/pages"

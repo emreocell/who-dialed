@@ -6,6 +6,7 @@ from math import sqrt
 NAMED_BY = {"dns": "DNS answer", "tls": "TLS greeting", "http": "HTTP request"}
 ANSWERED = {True: "answered", False: "no answer", None: "not known"}
 UNSEEN = "Contacts that need a set-up application, a user or more time are not seen."
+PROJECT = "https://emreocel.com/en/projects/who-dialed/"
 PAGES = (("images.html", "Images"), ("changes.html", "Changes"), ("libraries.html", "Libraries"), ("about.html", "Method"))
 
 
@@ -77,8 +78,8 @@ def band(title, text, picture, more=""):
 """
 
 
-def page(title, current, body, up="", scripts=(), top="", repo=""):
-    """top: finished HTML over the full width, above the body."""
+def page(title, current, body, up="", scripts=(), top="", repo="", address=""):
+    """top: finished HTML over the full width, above the body. address: of a page that is not in the menu, from its folder."""
     links = PAGES + (((repo, "GitHub"),) if repo else ())
     menu = "".join(f'<a href="{url if url == repo else up + url}"{" aria-current=page" if url == current else ""}>{text}</a>' for url, text in links)
     code = "".join(f'<script src="{up}{name}" defer></script>\n' for name in scripts)
@@ -92,6 +93,7 @@ def page(title, current, body, up="", scripts=(), top="", repo=""):
 <meta name="color-scheme" content="light dark">
 <meta name="referrer" content="no-referrer">
 <title>{esc(title)}</title>
+<link rel="canonical" href="{address or current or "./"}">
 <link rel="icon" href="{up}mark.svg">
 <link rel="stylesheet" href="{up}style.css">
 <link rel="alternate" type="application/atom+xml" title="Changes" href="{up}feed.xml">
@@ -99,7 +101,7 @@ def page(title, current, body, up="", scripts=(), top="", repo=""):
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 <header class="bar">
-<a class="name" href="{up}index.html">who-dialed</a>
+<a class="name" href="{up or "./"}">who-dialed</a>
 <nav aria-label="Pages">{menu}</nav>
 <a class="go" href="{up}stack.html"{here}>Check my stack</a>
 <button type="button" class="more" popovertarget="menu">Menu</button>
@@ -111,7 +113,7 @@ def page(title, current, body, up="", scripts=(), top="", repo=""):
 </div>
 </main>
 <footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="{up}about.html">How it is measured</a></p>
-<p><a href="{up}feed.xml">Atom feed</a> <a href="{up}api/index.json">All data as JSON</a></p></footer>
+<p><a href="{PROJECT}">About the project on emreocel.com</a> <a href="{up}feed.xml">Atom feed</a> <a href="{up}api/index.json">All data as JSON</a></p></footer>
 </body>
 </html>
 """

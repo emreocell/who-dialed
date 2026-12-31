@@ -282,7 +282,7 @@ ol.changes { margin: 0 0 2rem; padding: 0; list-style: none; }
 
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; padding-block: 2rem 2.4rem; font-size: 0.94rem; color: var(--faint); }
 footer p { margin: 0.3rem 0; }
-footer p a + a { margin-left: 1.2rem; }
+footer p:last-child { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 
 /* tables: an itemised phone bill */
 .bill {

@@ -1,0 +1,16 @@
+{
+  "name": "who-dialed-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Serves the who-dialed site from Google AI Studio. The recorder itself is the Python package next to this file.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node server.cjs",
+    "build": "node server.cjs build",
+    "start": "node dist/server.cjs",
+    "lint": "node --check server.cjs"
+  }
+}

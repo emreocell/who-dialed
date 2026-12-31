@@ -7,6 +7,7 @@ import unittest
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin
 
 SITE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(SITE))
@@ -397,9 +398,30 @@ class Pages(Case):
                     continue
                 name, _, anchor = target.partition("#")
                 file = (path.parent / name) if name else path
+                if name.endswith("/"):
+                    file /= "index.html"
                 self.assertTrue(file.is_file(), f"{path.name}: {target}")
                 if anchor:
                     self.assertIn(f'id="{anchor}"', file.read_text(encoding="utf-8"))
+
+    def test_canonical_is_right_on_every_address_that_serves_the_page(self):
+        self.record("app", "1")
+        self.build()
+        for name, own in (("index.html", ""), ("images.html", "images.html"), ("stack.html", "stack.html"), ("image/app.html", "image/app.html")):
+            page = Links(self.page(name))
+            found = [a["href"] for tag, a in page.tags if tag == "link" and a.get("rel") == "canonical"]
+            self.assertEqual(len(found), 1, name)
+            for home in ("https://a.example/", "https://b.example/sub/"):
+                self.assertEqual(urljoin(home + name, found[0]), home + own)
+            self.assertFalse([target for target in page.links if target.endswith("index.html")], name)
+
+    def test_every_page_leads_to_the_page_about_the_project(self):
+        self.record("app", "1")
+        self.build()
+        for path in self.out.rglob("*.html"):
+            links = [a for tag, a in Links(path.read_text(encoding="utf-8")).tags if tag == "a" and a["href"] == "https://emreocel.com/en/projects/who-dialed/"]
+            self.assertEqual(len(links), 1, path.name)
+            self.assertNotIn("rel", links[0])
 
     def test_font_and_mark_come_from_the_page_itself(self):
         self.record("app", "1")

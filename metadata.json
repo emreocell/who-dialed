@@ -1,0 +1,5 @@
+{
+  "name": "who-dialed",
+  "description": "What container images contact on their own, why, and how to turn it off.",
+  "requestFramePermissions": []
+}

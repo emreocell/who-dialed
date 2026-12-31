@@ -55,6 +55,9 @@ A scheduled GitHub Actions run asks the registries for new versions of the liste
 the new ones. A recording that says what the one before it said is committed to main at once (`site/settled.py`). The others
 wait in one pull request with the computed changes, which a person merges. Pages are built from the data.
 
+The finished pages also go to the branch `pages`. Google AI Studio runs Node and has no Python, so there `server.cjs` serves
+that branch and reads it again every hour.
+
 ## Left out
 
 Home monitoring, blocking, accounts, scoring or grading of projects, severity colours.

@@ -236,7 +236,7 @@ class Site:
 <p>Image <code>{esc(record["ref"])}</code><br>Digest <code>{esc(record["digest"])}</code></p>
 <p>Repeat it on your own machine:</p>
 <pre data-copy>who-dialed record {esc(record["ref"])}</pre>"""
-        return self.page(f"{name} {version} contacts | who-dialed", "", body, up="../", top=top, scripts=["site.js"])
+        return self.page(f"{name} {version} contacts | who-dialed", "", body, up="../", top=top, scripts=["site.js"], address=f"{quote(name)}.html")
 
     def sentence(self, change):
         hosts = ", ".join(change["hosts"])
