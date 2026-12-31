@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "image": "dashy",
+  "ref": "lissy93/dashy:latest",
+  "version": "4.11.0",
+  "digest": "sha256:aa0fbcc63a3158f9a0ed52e312691e98f224d819312fe85637c1456a42c33100",
+  "released": "2026-12-31",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-31T21:27:28Z",
+  "sites": {
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 1,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080
+  ],
+  "end": "running",
+  "minutes": 15.0
+}

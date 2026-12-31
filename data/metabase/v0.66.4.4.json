@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "image": "metabase",
+  "ref": "metabase/metabase:latest",
+  "version": "v0.66.4.4",
+  "digest": "sha256:97350943853afaf78042508a81efc292bb25e9bc86ce2c7c8c91557bbcd1cd95",
+  "released": "2026-12-31",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "JAVA_OPTS": "-Xmx900m"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-31T21:27:30Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3000
+  ],
+  "end": "running",
+  "minutes": 15.0
+}

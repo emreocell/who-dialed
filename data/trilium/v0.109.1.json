@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "trilium",
+  "ref": "triliumnext/trilium:latest",
+  "version": "v0.109.1",
+  "digest": "sha256:83b16f3812faafed2989b801c7716e2c3746f6eaff51dc37cf0f6bfad5aa1ddc",
+  "released": "2026-12-31",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-31T21:27:27Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8080
+  ],
+  "end": "running",
+  "minutes": 15.0
+}

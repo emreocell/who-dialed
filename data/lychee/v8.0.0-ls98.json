@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "image": "lychee",
+  "ref": "lscr.io/linuxserver/lychee:latest",
+  "version": "v8.0.0-ls98",
+  "digest": "sha256:4e08bbd92e9d8d027edd25062caa47ccb0418361e83842c42d8676de9607c6f8",
+  "released": "2026-12-31",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "DB_CONNECTION": "sqlite"
+    },
+    "volumes": [
+      "/config",
+      "/pictures"
+    ],
+    "command": []
+  },
+  "recorded": "2026-12-31T21:27:25Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80,
+    443,
+    9000
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
