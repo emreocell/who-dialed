@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "alist",
+  "ref": "xhofe/alist:latest",
+  "version": "v3.71.0",
+  "digest": "sha256:e207f30dee35008df26223905b52f11e1e361c4b2b8e24a370dbef62a45aadd8",
+  "released": "2026-12-31",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2026-12-31T11:02:20Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5244
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
