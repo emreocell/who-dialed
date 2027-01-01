@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "image": "joplin",
+  "ref": "joplin/server:latest",
+  "version": "3.8.2",
+  "digest": "sha256:a21329a92a88818c7e0d8c73da205c800690ce991164c3d2fdc0284be770b5d2",
+  "released": "2027-01-01",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2027-01-01T21:44:53Z",
+  "sites": {
+    "ntp.org": {
+      "pool.ntp.org": {
+        "first_s": 4,
+        "ports": [
+          "udp/123"
+        ],
+        "named_by": [
+          "dns"
+        ],
+        "answered": null,
+        "packets": 1,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    22300
+  ],
+  "end": "running",
+  "minutes": 15.0
+}

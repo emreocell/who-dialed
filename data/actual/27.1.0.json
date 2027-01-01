@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "image": "actual",
+  "ref": "actualbudget/actual-server:latest",
+  "version": "27.1.0",
+  "digest": "sha256:aba87f6e8ab3461654e1b634806fc46ff45358d39b27e00af8ba9a06c086ae89",
+  "released": "2027-01-01",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2027-01-01T21:45:01Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    5006
+  ],
+  "end": "running",
+  "minutes": 15.0
+}

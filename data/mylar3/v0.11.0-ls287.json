@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "image": "mylar3",
+  "ref": "lscr.io/linuxserver/mylar3:latest",
+  "version": "v0.11.0-ls287",
+  "digest": "sha256:b1328cd2d2d1f20fcf3387162c1e5581916a06b3112227ad72c727a3b134a031",
+  "released": "2027-01-01",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/config",
+      "/comics",
+      "/downloads"
+    ],
+    "command": []
+  },
+  "recorded": "2027-01-01T21:44:55Z",
+  "sites": {
+    "github.com": {
+      "api.github.com": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    },
+    "notaninja.party": {
+      "talkhard.notaninja.party": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 8,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8090
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
