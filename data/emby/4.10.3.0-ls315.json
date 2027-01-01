@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "image": "emby",
+  "ref": "lscr.io/linuxserver/emby:latest",
+  "version": "4.10.3.0-ls315",
+  "digest": "sha256:5d2f672af8fff8b5cae0d8671f51c17cef53b9df0960c29561aca75a413e7a1e",
+  "released": "2027-01-01",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/config",
+      "/data/tvshows",
+      "/data/movies"
+    ],
+    "command": []
+  },
+  "recorded": "2027-01-01T11:11:52Z",
+  "sites": {
+    "github.com": {
+      "api.github.com": {
+        "first_s": 5,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    },
+    "embydata.com": {
+      "embydata.com": {
+        "first_s": 5,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 12,
+        "requests": []
+      }
+    },
+    "mb3admin.com": {
+      "www.mb3admin.com": {
+        "first_s": 5,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    },
+    "ipify.org": {
+      "api.ipify.org": {
+        "first_s": 7,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 4,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {
+    "224.0.0.0/4": 677
+  },
+  "listening": [
+    8096
+  ],
+  "end": "running",
+  "minutes": 15.0
+}

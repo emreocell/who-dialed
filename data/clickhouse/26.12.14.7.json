@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "image": "clickhouse",
+  "ref": "clickhouse/clickhouse-server:latest",
+  "version": "26.12.14.7",
+  "digest": "sha256:a26299cbd773b278125b46f692609c7472f1f49cb4713d4b6a2e649b9f0a66fa",
+  "released": "2027-01-01",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2027-01-01T11:11:57Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    8123,
+    9000,
+    9004,
+    9005,
+    9009
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
