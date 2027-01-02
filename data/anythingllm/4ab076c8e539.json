@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "image": "anythingllm",
+  "ref": "mintplexlabs/anythingllm:latest",
+  "version": "4ab076c8e539",
+  "digest": "sha256:4ab076c8e539907c2e8d90d02e99a7033ce4bf0dd75d896b56d4233c027effd9",
+  "released": "2027-01-02",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "STORAGE_DIR": "/app/server/storage"
+    },
+    "volumes": [
+      "/app/server/storage"
+    ],
+    "command": []
+  },
+  "recorded": "2027-01-02T10:29:35Z",
+  "sites": {
+    "models.dev": {
+      "models.dev": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3,
+        "requests": []
+      }
+    },
+    "raw.githubusercontent.com": {
+      "raw.githubusercontent.com": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3,
+        "requests": []
+      }
+    },
+    "posthog.com": {
+      "app.posthog.com": {
+        "first_s": 12,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3001,
+    8888
+  ],
+  "end": "running",
+  "minutes": 15.0
+}

@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "image": "phpmyadmin",
+  "ref": "lscr.io/linuxserver/phpmyadmin:latest",
+  "version": "5.2.3-ls268",
+  "digest": "sha256:f7391cc16d533df564ed0156161790a7dd03ba782e97d40786c6e48888be7c83",
+  "released": "2027-01-02",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [
+      "/config"
+    ],
+    "command": []
+  },
+  "recorded": "2027-01-02T10:28:52Z",
+  "sites": {},
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    80,
+    443,
+    9000
+  ],
+  "end": "running",
+  "minutes": 15.0
+}

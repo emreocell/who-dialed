@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "image": "umami",
+  "ref": "ghcr.io/umami-software/umami:latest",
+  "version": "6c97d5c762d5",
+  "digest": "sha256:6c97d5c762d554d881027383a507fe1de3817be51d918b8247beac4ad64c6eb6",
+  "released": "2027-01-01",
+  "arch": "amd64",
+  "settings": {
+    "env": {
+      "APP_SECRET": "measure-only",
+      "DATABASE_URL": "postgresql://umami:measure-only@127.0.0.1:5432/umami"
+    },
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2027-01-02T10:29:04Z",
+  "sites": {
+    "prisma.io": {
+      "checkpoint.prisma.io": {
+        "first_s": 2,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 3,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {},
+  "listening": [
+    3000
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
