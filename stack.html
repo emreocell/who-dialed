@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Check my stack | who-dialed</title>
+<link rel="canonical" href="stack.html">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="feed.xml">
+<script src="stack-data.js" defer></script>
+<script src="compose.js" defer></script>
+<script src="site.js" defer></script>
+<script src="stack.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="./">who-dialed</a>
+<nav aria-label="Pages"><a href="images.html">Images</a><a href="changes.html">Changes</a><a href="libraries.html">Libraries</a><a href="about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="stack.html" aria-current=page>Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="images.html">Images</a><a href="changes.html">Changes</a><a href="libraries.html">Libraries</a><a href="about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>Check my stack</h1>
+<p>Paste a docker-compose.yml to see what its images contact on their own. It is read in this page. Nothing leaves your browser.</p>
+</div></div>
+<div class="in">
+<noscript><p><strong>This page needs JavaScript.</strong> The <a href="images.html">table of images</a> works without it.</p></noscript>
+<form id="stack" hidden>
+<label for="compose-file">docker-compose.yml</label>
+<textarea id="compose-file" rows="14" spellcheck="false" autocomplete="off" autocapitalize="off" wrap="off"></textarea>
+<button type="submit">Check</button>
+</form>
+<p id="summary" role="status"></p>
+<div id="result"></div>
+<h2>What this can and cannot tell</h2>
+<p>The answer comes from recordings of about 15 minutes without a user, started with the default settings. Your settings may change what an image contacts. Contacts that need a set-up application, a user or more time are not seen. Variables are read with their default values, because your .env file is not here. Files named by include, extends or env_file are not read.</p>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="feed.xml">Atom feed</a> <a href="api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

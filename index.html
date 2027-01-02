@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>who-dialed: what container images contact on their own</title>
+<link rel="canonical" href="./">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="feed.xml">
+<script src="site.js" defer></script>
+<script src="front.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="./">who-dialed</a>
+<nav aria-label="Pages"><a href="images.html">Images</a><a href="changes.html">Changes</a><a href="libraries.html">Libraries</a><a href="about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="images.html">Images</a><a href="changes.html">Changes</a><a href="libraries.html">Libraries</a><a href="about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<section class="scene room" id="scene">
+<div class="plate"><i class="led"></i><i class="handset"></i></div>
+<div class="in"><h1>You started it.<br>Who did it call?</h1>
+<p>who-dialed starts popular container images, leaves them alone for 15 minutes and writes down whom they contact, why, and how to turn it off.</p>
+<p class="do"><a class="button" href="stack.html">Check my stack</a> <a class="button clear" href="#directory">Find an image</a></p>
+</div>
+<div class="wire"><ol class="ticker">
+<li><time>0:02</time> <span><a href="image/anythingllm.html">anythingllm</a> contacted <em>models.dev</em></span></li>
+<li><time>0:03</time> <span><a href="image/changedetection.html">changedetection</a> contacted <em>changedetection.io</em></span></li>
+<li><time>0:05</time> <span><a href="image/emby.html">emby</a> contacted <em>api.github.com</em></span></li>
+<li><time>0:04</time> <span><a href="image/homarr.html">homarr</a> contacted <em>hog.homarr.dev</em></span></li>
+<li><time>0:02</time> <span><a href="image/influxdb.html">influxdb</a> contacted <em>telemetry.influxdata.com</em></span></li>
+<li><time>0:04</time> <span><a href="image/karakeep.html">karakeep</a> contacted <em>raw.githubusercontent.com</em></span></li>
+<li><time>0:03</time> <span><a href="image/lidarr.html">lidarr</a> contacted <em>lidarr.servarr.com</em></span></li>
+<li><time>0:01</time> <span><a href="image/meilisearch.html">meilisearch</a> contacted <em>telemetry.meilisearch.com</em></span></li>
+<li><time>10:26</time> <span><a href="image/neo4j.html">neo4j</a> contacted <em>udc.neo4j.com</em></span></li>
+<li><time>0:42</time> <span><a href="image/openhab.html">openhab</a> contacted <em>community.openhab.org</em></span></li>
+<li><time>0:04</time> <span><a href="image/portainer.html">portainer</a> contacted <em>portainer-io-assets.sfo2.digitaloceanspaces.com</em></span></li>
+<li><time>0:00</time> <span><a href="image/rsshub.html">rsshub</a> contacted <em>registry.npmjs.org</em></span></li>
+<li><time>0:43</time> <span><a href="image/siyuan.html">siyuan</a> contacted <em>siyuan-sync.b3logfile.com</em></span></li>
+<li><time>0:02</time> <span><a href="image/thelounge.html">thelounge</a> contacted <em>api.github.com</em></span></li>
+</ol><button type="button" id="still" hidden>Pause</button></div>
+</section>
+<section class="dark" id="bill">
+<div class="in"><div class="say"><h2>Fifteen minutes.<br>Nobody at the keyboard.</h2>
+<p>These are real recordings. Each line is the first time that the image contacted a host, why it did, and what turns it off.</p></div>
+<fieldset class="printer"><legend>Choose a recording</legend>
+<div class="pick"><input type="radio" name="bill" id="bill-0" checked><label for="bill-0">localai</label>
+<div class="sheet"><p><a href="image/localai.html">localai</a> <span>v5.3.1</span></p>
+<ol>
+<li style="--n:0"><time>0:03</time><em>github.com</em>
+<span>Downloads the official list of LocalAI add-ons.</span><i>environment</i></li>
+<li style="--n:1"><time>0:04</time><em>raw.githubusercontent.com</em>
+<span>Downloads the official LocalAI lists of backends, models and plugins.</span><i>environment</i></li>
+<li style="--n:2"><time>0:04</time><em>release-assets.githubusercontent.com</em>
+<span>Downloads the official list of LocalAI add-ons.</span><i>environment</i></li>
+<li style="--n:3"><time>0:12</time><em>huggingface.co</em>
+<span>Reads the sizes and headers of model files in its list to estimate how much memory they need.</span><i>environment</i></li>
+<li style="--n:4"><time>0:12</time><em>us.aws.cdn.hf.co</em>
+<span>Reads the sizes and headers of model files in its list to estimate how much memory they need.</span><i>environment</i></li>
+<li style="--n:5"><time>1:42</time><em>cdn-lfs-us-1.hf.co</em>
+<span>Reads the sizes and headers of model files in its list to estimate how much memory they need.</span><i>environment</i></li>
+</ol>
+<p><strong>6 hosts contacted</strong> <span>15 minutes, recorded 2026-12-26</span></p></div></div>
+<div class="pick"><input type="radio" name="bill" id="bill-1"><label for="bill-1">home-assistant</label>
+<div class="sheet"><p><a href="image/home-assistant.html">home-assistant</a> <span>2026.12.4</span></p>
+<ol>
+<li style="--n:0"><time>0:07</time><em>alerts.home-assistant.io</em>
+<span>Fetches Home Assistant integration alerts and creates Repairs issues for relevant ones.</span><i>by hand</i></li>
+<li style="--n:1"><time>0:07</time><em>data-v2.hacs.xyz</em>
+<span>Downloads the Marketplace catalog of community repositories, including removed and critical repository lists.</span><i>by hand</i></li>
+</ol>
+<p><strong>2 hosts contacted</strong> <span>15 minutes, recorded 2026-12-29</span></p></div></div>
+<div class="pick"><input type="radio" name="bill" id="bill-2"><label for="bill-2">n8n</label>
+<div class="sheet"><p><a href="image/n8n.html">n8n</a> <span>3.7.9</span></p>
+<ol>
+<li style="--n:0"><time>0:11</time><em>ph.n8n.io</em>
+<span>Checks feature flags with PostHog and can send product analytics.</span><i>environment</i></li>
+<li style="--n:1"><time>0:12</time><em>telemetry.n8n.io</em>
+<span>Sends n8n diagnostic and usage telemetry through RudderStack, including instance starts.</span><i>environment</i></li>
+<li style="--n:2"><time>0:14</time><em>api.n8n.io</em>
+<span>Fetches the MCP server list, workflow templates, version information and verified community node catalogs.</span><i>environment</i></li>
+</ol>
+<p><strong>3 hosts contacted</strong> <span>15 minutes, recorded 2026-12-31</span></p></div></div>
+<div class="pick"><input type="radio" name="bill" id="bill-3"><label for="bill-3">libretranslate</label>
+<div class="sheet"><p><a href="image/libretranslate.html">libretranslate</a> <span>image of 2026-12-26</span></p>
+<ol>
+<li style="--n:0"><time>0:02</time><em>argos-net.com</em>
+<span>Downloads the translation models for the languages you enabled.</span><i>by hand</i></li>
+<li style="--n:1"><time>0:02</time><em>raw.githubusercontent.com</em>
+<span>Downloads the Argos package index, which lists the available translation models.</span><i>by hand</i></li>
+<li style="--n:2"><time>0:06</time><em>github.com</em>
+<span>Downloads the MiniSBD models that split text into sentences.</span><i>by hand</i></li>
+<li style="--n:3"><time>0:06</time><em>release-assets.githubusercontent.com</em>
+<span>Downloads the MiniSBD models that split text into sentences.</span><i>by hand</i></li>
+</ol>
+<p><strong>4 hosts contacted</strong> <span>15 minutes, recorded 2026-12-28</span></p></div></div>
+<div class="pick"><input type="radio" name="bill" id="bill-4"><label for="bill-4">jellyfin</label>
+<div class="sheet"><p><a href="image/jellyfin.html">jellyfin</a> <span>12.4</span></p>
+<ol>
+<li style="--n:0"><time>0:13</time><em>repo.jellyfin.org</em>
+<span>Checks the official plugin catalog for updates to installed plugins.</span><i>by hand</i></li>
+<li style="--n:1"><time>0:14</time><em>ams1.mirror.jellyfin.org</em>
+<span>Downloads the official plugin catalog from a Jellyfin mirror to check for updates.</span><i>by hand</i></li>
+</ol>
+<p><strong>2 hosts contacted</strong> <span>15 minutes, recorded 2026-12-26</span></p></div></div>
+<div class="pick"><input type="radio" name="bill" id="bill-5"><label for="bill-5">postgres</label>
+<div class="sheet"><p><a href="image/postgres.html">postgres</a> <span>18.7</span></p>
+<ol>
+<li class="none" style="--n:0"><em>nobody</em></li></ol>
+<p><strong>Nobody contacted</strong> <span>15 minutes, recorded 2026-12-26</span></p></div></div>
+<div class="machine"></div>
+</fieldset></div>
+</section>
+<section class="in" id="libraries">
+<div class="say"><h2>The release before did not do that.</h2>
+<p>Between the recorded releases 15 contacts began and 17 stopped. These 5 images have one thing in common: a library inside them makes the contact. <a href="libraries.html">All libraries</a></p></div>
+<div class="chart"><p class="key"><span><i class="on"></i>recorded release that contacts it</span> <span><i class="off"></i>recorded release that does not</span></p>
+<h3>ONNX Runtime <span>contacts microsoft.com</span></h3>
+<ul>
+<li><a href="image/immich-machine-learning.html">Immich machine learning</a><div class="lane"><div class="span" style="--at:72.46%;--to:76.84%"></div><i class="off" style="--at:71.05%" title="v3.2.4, 2026-09-28"></i><i class="on" style="--at:72.46%" title="v3.3.0, 2026-10-07"></i><i class="on" style="--at:74.65%" title="v3.3.5, 2026-10-21"></i><i class="off" style="--at:76.84%" title="v3.3.6, 2026-11-04"></i><i class="off" style="--at:84.19%" title="v4.0.1, 2026-12-21"></i><span class="left" style="--at:72.46%">since 3.3.0, gone in 3.3.6</span></div></li>
+<li><a href="image/libretranslate.html">LibreTranslate</a><div class="lane"><div class="span" style="--at:79.97%;--to:84.98%"></div><i class="off" style="--at:24.41%" title="v1.8.3, 2025-12-04"></i><i class="off" style="--at:51.49%" title="v1.9.6, 2026-05-26"></i><i class="on" style="--at:79.97%" title="v1.10.0, 2026-11-24"></i><i class="on" style="--at:84.35%" title="c8c79a3cb672, 2026-12-22"></i><i class="off" style="--at:84.98%" title="5c6668ebcb06, 2026-12-26"></i><span class="left" style="--at:79.97%">since 1.10.0, gone in 5c6668ebcb06</span></div></li>
+</ul>
+<h3>Liquibase <span>contacts liquibase.com</span></h3>
+<ul>
+<li><a href="image/keycloak.html">Keycloak</a><div class="lane"><div class="span still" style="--at:14.24%;--to:100%"></div><i class="off" style="--at:13.46%" title="26.3.5, 2025-09-25"></i><i class="on" style="--at:14.24%" title="26.4.0, 2025-09-30"></i><i class="on" style="--at:84.51%" title="26.8.4, 2026-12-23"></i><span class="" style="--at:14.24%">since 26.4.0</span></div></li>
+<li><a href="image/metabase.html">Metabase</a><div class="lane"><div class="span" style="--at:4.38%;--to:60.25%"></div><i class="off" style="--at:3.29%" title="v0.55.9, 2025-07-22"></i><i class="on" style="--at:4.38%" title="v0.55.10, 2025-07-29"></i><i class="on" style="--at:26.29%" title="v0.57.7, 2025-12-16"></i><i class="on" style="--at:59.62%" title="v0.63.1.2, 2026-07-17"></i><i class="off" style="--at:60.25%" title="v0.63.1.3, 2026-07-21"></i><i class="off" style="--at:84.82%" title="v0.66.3.4, 2026-12-25"></i><i class="off" style="--at:85.29%" title="v0.66.3.5, 2026-12-28"></i><i class="off" style="--at:85.45%" title="v0.66.4.1, 2026-12-29"></i><i class="off" style="--at:85.6%" title="v0.66.4.2, 2026-12-30"></i><i class="off" style="--at:85.6%" title="v0.66.4.3, 2026-12-30"></i><i class="off" style="--at:85.76%" title="v0.66.4.4, 2026-12-31"></i><i class="off" style="--at:85.92%" title="v0.66.4.5, 2027-01-01"></i><span class="" style="--at:4.38%">since 0.55.10</span><span class="soft" style="--at:60.25%">gone in 0.63.1.3</span></div></li>
+<li><a href="image/traccar.html">Traccar</a><div class="lane"><div class="span" style="--at:7.67%;--to:12.68%"></div><i class="off" style="--at:0.94%" title="6.8.1, 2025-07-07"></i><i class="on" style="--at:8.14%" title="6.9.1, 2025-08-22"></i><i class="off" style="--at:12.68%" title="6.10.0, 2025-09-20"></i><i class="off" style="--at:81.38%" title="6.18.1, 2026-12-03"></i><span class="" style="--at:7.67%">since 6.9.0, gone in 6.10.0</span></div></li>
+</ul>
+<div class="axis" aria-hidden="true"><div class="lane"><span style="--at:0.0%">Jul 2025</span><span style="--at:14.4%">Oct</span><span style="--at:28.79%">Jan 2026</span><span style="--at:42.88%">Apr</span><span style="--at:57.12%">Jul</span><span style="--at:71.52%">Oct</span><span style="--at:85.92%">Jan 2027</span></div></div></div>
+</section>
+<section class="dark" id="board">
+<div class="in"><div class="say"><h2>57 images on the switchboard.</h2>
+<p>Choose a line to see which images contact it. The other 45 sites are each contacted by one image. <a href="images.html">See every contact</a></p></div></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Switchboard"><fieldset class="switchboard"><legend>Choose a contacted site</legend>
+<svg class="seats" viewBox="0 0 1672 941"><defs>
+<linearGradient id="brass"><stop stop-color="#5b4214"/><stop offset=".28" stop-color="#e9cf8a"/><stop offset=".5" stop-color="#b48a3a"/><stop offset="1" stop-color="#3f2c0b"/></linearGradient>
+<g id="plug"><ellipse cx="7" cy="16" rx="19" ry="26" fill="#000" opacity=".45"/><rect x="-13" y="-16" width="26" height="34" rx="6" fill="url(#brass)"/><rect x="-9" y="16" width="18" height="24" rx="4" fill="url(#brass)"/><path d="M-13-4h26M-13 3h26" stroke="#4a350f" stroke-width="1.5"/></g>
+</defs><a href="image/anythingllm.html"><rect x="90" y="198" width="97" height="20" rx="2"/><text><tspan x="138" y="212">anythingllm</tspan></text></a>
+<a href="image/authelia.html"><rect x="229" y="198" width="73" height="20" rx="2"/><text><tspan x="266" y="212">authelia</tspan></text></a>
+<a href="image/authentik.html"><rect x="353" y="198" width="81" height="20" rx="2"/><text><tspan x="394" y="212">authentik</tspan></text></a>
+<a href="image/bazarr.html"><rect x="493" y="198" width="57" height="20" rx="2"/><text><tspan x="522" y="212">bazarr</tspan></text></a>
+<a href="image/changedetection.html"><rect x="585" y="198" width="128" height="20" rx="2"/><text><tspan x="649" y="212">changedetection</tspan></text></a>
+<a href="image/dashy.html"><rect x="752" y="198" width="50" height="20" rx="2"/><text><tspan x="777" y="212">dashy</tspan></text></a>
+<a href="image/directus.html"><rect x="868" y="198" width="73" height="20" rx="2"/><text><tspan x="905" y="212">directus</tspan></text></a>
+<a href="image/duplicati.html"><rect x="992" y="198" width="81" height="20" rx="2"/><text><tspan x="1033" y="212">duplicati</tspan></text></a>
+<a href="image/emby.html"><rect x="1140" y="198" width="42" height="20" rx="2"/><text><tspan x="1161" y="212">emby</tspan></text></a>
+<a href="image/ghost.html"><rect x="1264" y="198" width="50" height="20" rx="2"/><text><tspan x="1288" y="212">ghost</tspan></text></a>
+<a href="image/grafana.html"><rect x="1384" y="198" width="65" height="20" rx="2"/><text><tspan x="1416" y="212">grafana</tspan></text></a>
+<a href="image/heimdall.html"><rect x="1507" y="198" width="73" height="20" rx="2"/><text><tspan x="1544" y="212">heimdall</tspan></text></a>
+<a href="image/homarr.html"><rect x="109" y="298" width="57" height="20" rx="2"/><text><tspan x="138" y="312">homarr</tspan></text></a>
+<a href="image/home-assistant.html"><rect x="206" y="298" width="121" height="20" rx="2"/><text><tspan x="266" y="312">home-assistant</tspan></text></a>
+<a href="image/homebox.html"><rect x="361" y="298" width="65" height="20" rx="2"/><text><tspan x="394" y="312">homebox</tspan></text></a>
+<a href="image/homebridge.html"><rect x="477" y="298" width="89" height="20" rx="2"/><text><tspan x="522" y="312">homebridge</tspan></text></a>
+<a href="image/influxdb.html"><rect x="613" y="298" width="73" height="20" rx="2"/><text><tspan x="649" y="312">influxdb</tspan></text></a>
+<a href="image/jellyfin.html"><rect x="741" y="298" width="73" height="20" rx="2"/><text><tspan x="777" y="312">jellyfin</tspan></text></a>
+<a href="image/jenkins.html"><rect x="872" y="298" width="65" height="20" rx="2"/><text><tspan x="905" y="312">jenkins</tspan></text></a>
+<a href="image/joplin.html"><rect x="1004" y="298" width="57" height="20" rx="2"/><text><tspan x="1033" y="312">joplin</tspan></text></a>
+<a href="image/karakeep.html"><rect x="1124" y="298" width="73" height="20" rx="2"/><text><tspan x="1161" y="312">karakeep</tspan></text></a>
+<a href="image/kavita.html"><rect x="1260" y="298" width="57" height="20" rx="2"/><text><tspan x="1288" y="312">kavita</tspan></text></a>
+<a href="image/keycloak.html"><rect x="1380" y="298" width="73" height="20" rx="2"/><text><tspan x="1416" y="312">keycloak</tspan></text></a>
+<a href="image/libretranslate.html"><rect x="1484" y="298" width="121" height="20" rx="2"/><text><tspan x="1544" y="312">libretranslate</tspan></text></a>
+<a href="image/lidarr.html"><rect x="109" y="398" width="57" height="20" rx="2"/><text><tspan x="138" y="412">lidarr</tspan></text></a>
+<a href="image/litellm.html"><rect x="233" y="398" width="65" height="20" rx="2"/><text><tspan x="266" y="412">litellm</tspan></text></a>
+<a href="image/localai.html"><rect x="361" y="398" width="65" height="20" rx="2"/><text><tspan x="394" y="412">localai</tspan></text></a>
+<a href="image/mattermost.html"><rect x="477" y="398" width="89" height="20" rx="2"/><text><tspan x="522" y="412">mattermost</tspan></text></a>
+<a href="image/meilisearch.html"><rect x="601" y="398" width="97" height="20" rx="2"/><text><tspan x="649" y="412">meilisearch</tspan></text></a>
+<a href="image/mylar3.html"><rect x="748" y="398" width="57" height="20" rx="2"/><text><tspan x="777" y="412">mylar3</tspan></text></a>
+<a href="image/n8n.html"><rect x="888" y="398" width="34" height="20" rx="2"/><text><tspan x="905" y="412">n8n</tspan></text></a>
+<a href="image/navidrome.html"><rect x="992" y="398" width="81" height="20" rx="2"/><text><tspan x="1033" y="412">navidrome</tspan></text></a>
+<a href="image/neo4j.html"><rect x="1136" y="398" width="50" height="20" rx="2"/><text><tspan x="1161" y="412">neo4j</tspan></text></a>
+<a href="image/netdata.html"><rect x="1256" y="398" width="65" height="20" rx="2"/><text><tspan x="1288" y="412">netdata</tspan></text></a>
+<a href="image/nginx-proxy-manager.html"><rect x="1364" y="398" width="105" height="35" rx="2"/><text><tspan x="1416" y="412">nginx-proxy-</tspan><tspan x="1416" y="427">manager</tspan></text></a>
+<a href="image/nocodb.html"><rect x="1515" y="398" width="57" height="20" rx="2"/><text><tspan x="1544" y="412">nocodb</tspan></text></a>
+<a href="image/openhab.html"><rect x="106" y="498" width="65" height="20" rx="2"/><text><tspan x="138" y="512">openhab</tspan></text></a>
+<a href="image/photoprism.html"><rect x="222" y="498" width="89" height="20" rx="2"/><text><tspan x="266" y="512">photoprism</tspan></text></a>
+<a href="image/pihole.html"><rect x="365" y="498" width="57" height="20" rx="2"/><text><tspan x="394" y="512">pihole</tspan></text></a>
+<a href="image/pocket-id.html"><rect x="481" y="498" width="81" height="20" rx="2"/><text><tspan x="522" y="512">pocket-id</tspan></text></a>
+<a href="image/portainer.html"><rect x="609" y="498" width="81" height="20" rx="2"/><text><tspan x="649" y="512">portainer</tspan></text></a>
+<a href="image/prowlarr.html"><rect x="741" y="498" width="73" height="20" rx="2"/><text><tspan x="777" y="512">prowlarr</tspan></text></a>
+<a href="image/qdrant.html"><rect x="876" y="498" width="57" height="20" rx="2"/><text><tspan x="905" y="512">qdrant</tspan></text></a>
+<a href="image/radarr.html"><rect x="1004" y="498" width="57" height="20" rx="2"/><text><tspan x="1033" y="512">radarr</tspan></text></a>
+<a href="image/rsshub.html"><rect x="1132" y="498" width="57" height="20" rx="2"/><text><tspan x="1161" y="512">rsshub</tspan></text></a>
+<a href="image/rustfs.html"><rect x="1260" y="498" width="57" height="20" rx="2"/><text><tspan x="1288" y="512">rustfs</tspan></text></a>
+<a href="image/searxng.html"><rect x="1384" y="498" width="65" height="20" rx="2"/><text><tspan x="1416" y="512">searxng</tspan></text></a>
+<a href="image/seerr.html"><rect x="1519" y="498" width="50" height="20" rx="2"/><text><tspan x="1544" y="512">seerr</tspan></text></a>
+<a href="image/siyuan.html"><rect x="109" y="598" width="57" height="20" rx="2"/><text><tspan x="138" y="612">siyuan</tspan></text></a>
+<a href="image/sonarr.html"><rect x="237" y="598" width="57" height="20" rx="2"/><text><tspan x="266" y="612">sonarr</tspan></text></a>
+<a href="image/tandoor.html"><rect x="361" y="598" width="65" height="20" rx="2"/><text><tspan x="394" y="612">tandoor</tspan></text></a>
+<a href="image/tautulli.html"><rect x="485" y="598" width="73" height="20" rx="2"/><text><tspan x="522" y="612">tautulli</tspan></text></a>
+<a href="image/thelounge.html"><rect x="609" y="598" width="81" height="20" rx="2"/><text><tspan x="649" y="612">thelounge</tspan></text></a>
+<a href="image/traefik.html"><rect x="745" y="598" width="65" height="20" rx="2"/><text><tspan x="777" y="612">traefik</tspan></text></a>
+<a href="image/umami.html"><rect x="880" y="598" width="50" height="20" rx="2"/><text><tspan x="905" y="612">umami</tspan></text></a>
+<a href="image/wyoming-piper.html"><rect x="976" y="598" width="113" height="20" rx="2"/><text><tspan x="1033" y="612">wyoming-piper</tspan></text></a>
+<a href="image/wyoming-whisper.html"><rect x="1096" y="598" width="128" height="20" rx="2"/><text><tspan x="1161" y="612">wyoming-whisper</tspan></text></a>
+</svg>
+<div class="pick"><input type="radio" name="line" id="line-0" checked><label for="line-0" style="--n:0;--of:9"><em>github.<wbr>com</em> 12 images</label>
+<svg viewBox="0 0 1672 941" aria-hidden="true"><path class="shade" pathLength="1" d="M522 194C522 572 93 700 93 948"/><path class="cord" pathLength="1" d="M522 194C522 572 93 700 93 948"/><path class="gloss" pathLength="1" d="M522 194C522 572 93 700 93 948"/><path class="braid" d="M522 194C522 572 93 700 93 948"/><use href="#plug" x="521.6" y="160.5"/><g class="lit"><rect x="493" y="198" width="57" height="20" rx="2"/><text><tspan x="522" y="212">bazarr</tspan></text></g>
+<path class="shade" pathLength="1" d="M1161 194C1161 572 93 700 93 948"/><path class="cord" pathLength="1" d="M1161 194C1161 572 93 700 93 948"/><path class="gloss" pathLength="1" d="M1161 194C1161 572 93 700 93 948"/><path class="braid" d="M1161 194C1161 572 93 700 93 948"/><use href="#plug" x="1160.6" y="160.5"/><g class="lit"><rect x="1140" y="198" width="42" height="20" rx="2"/><text><tspan x="1161" y="212">emby</tspan></text></g>
+<path class="shade" pathLength="1" d="M138 294C138 627 93 700 93 948"/><path class="cord" pathLength="1" d="M138 294C138 627 93 700 93 948"/><path class="gloss" pathLength="1" d="M138 294C138 627 93 700 93 948"/><path class="braid" d="M138 294C138 627 93 700 93 948"/><use href="#plug" x="138.2" y="260.3"/><g class="lit"><rect x="109" y="298" width="57" height="20" rx="2"/><text><tspan x="138" y="312">homarr</tspan></text></g>
+<path class="shade" pathLength="1" d="M394 294C394 627 93 700 93 948"/><path class="cord" pathLength="1" d="M394 294C394 627 93 700 93 948"/><path class="gloss" pathLength="1" d="M394 294C394 627 93 700 93 948"/><path class="braid" d="M394 294C394 627 93 700 93 948"/><use href="#plug" x="393.8" y="260.3"/><g class="lit"><rect x="361" y="298" width="65" height="20" rx="2"/><text><tspan x="394" y="312">homebox</tspan></text></g>
+<path class="shade" pathLength="1" d="M1288 294C1288 627 93 700 93 948"/><path class="cord" pathLength="1" d="M1288 294C1288 627 93 700 93 948"/><path class="gloss" pathLength="1" d="M1288 294C1288 627 93 700 93 948"/><path class="braid" d="M1288 294C1288 627 93 700 93 948"/><use href="#plug" x="1288.4" y="260.3"/><g class="lit"><rect x="1260" y="298" width="57" height="20" rx="2"/><text><tspan x="1288" y="312">kavita</tspan></text></g>
+<path class="shade" pathLength="1" d="M1544 294C1544 627 93 700 93 948"/><path class="cord" pathLength="1" d="M1544 294C1544 627 93 700 93 948"/><path class="gloss" pathLength="1" d="M1544 294C1544 627 93 700 93 948"/><path class="braid" d="M1544 294C1544 627 93 700 93 948"/><use href="#plug" x="1544.0" y="260.3"/><g class="lit"><rect x="1484" y="298" width="121" height="20" rx="2"/><text><tspan x="1544" y="312">libretranslate</tspan></text></g>
+<path class="shade" pathLength="1" d="M394 394C394 682 93 700 93 948"/><path class="cord" pathLength="1" d="M394 394C394 682 93 700 93 948"/><path class="gloss" pathLength="1" d="M394 394C394 682 93 700 93 948"/><path class="braid" d="M394 394C394 682 93 700 93 948"/><use href="#plug" x="393.8" y="360.1"/><g class="lit"><rect x="361" y="398" width="65" height="20" rx="2"/><text><tspan x="394" y="412">localai</tspan></text></g>
+<path class="shade" pathLength="1" d="M777 394C777 682 93 700 93 948"/><path class="cord" pathLength="1" d="M777 394C777 682 93 700 93 948"/><path class="gloss" pathLength="1" d="M777 394C777 682 93 700 93 948"/><path class="braid" d="M777 394C777 682 93 700 93 948"/><use href="#plug" x="777.2" y="360.1"/><g class="lit"><rect x="748" y="398" width="57" height="20" rx="2"/><text><tspan x="777" y="412">mylar3</tspan></text></g>
+<path class="shade" pathLength="1" d="M394 494C394 737 93 700 93 948"/><path class="cord" pathLength="1" d="M394 494C394 737 93 700 93 948"/><path class="gloss" pathLength="1" d="M394 494C394 737 93 700 93 948"/><path class="braid" d="M394 494C394 737 93 700 93 948"/><use href="#plug" x="393.8" y="459.9"/><g class="lit"><rect x="365" y="498" width="57" height="20" rx="2"/><text><tspan x="394" y="512">pihole</tspan></text></g>
+<path class="shade" pathLength="1" d="M522 594C522 792 93 700 93 948"/><path class="cord" pathLength="1" d="M522 594C522 792 93 700 93 948"/><path class="gloss" pathLength="1" d="M522 594C522 792 93 700 93 948"/><path class="braid" d="M522 594C522 792 93 700 93 948"/><use href="#plug" x="521.6" y="559.7"/><g class="lit"><rect x="485" y="598" width="73" height="20" rx="2"/><text><tspan x="522" y="612">tautulli</tspan></text></g>
+<path class="shade" pathLength="1" d="M649 594C649 792 93 700 93 948"/><path class="cord" pathLength="1" d="M649 594C649 792 93 700 93 948"/><path class="gloss" pathLength="1" d="M649 594C649 792 93 700 93 948"/><path class="braid" d="M649 594C649 792 93 700 93 948"/><use href="#plug" x="649.4" y="559.7"/><g class="lit"><rect x="609" y="598" width="81" height="20" rx="2"/><text><tspan x="649" y="612">thelounge</tspan></text></g>
+<path class="shade" pathLength="1" d="M777 594C777 792 93 700 93 948"/><path class="cord" pathLength="1" d="M777 594C777 792 93 700 93 948"/><path class="gloss" pathLength="1" d="M777 594C777 792 93 700 93 948"/><path class="braid" d="M777 594C777 792 93 700 93 948"/><use href="#plug" x="777.2" y="559.7"/><g class="lit"><rect x="745" y="598" width="65" height="20" rx="2"/><text><tspan x="777" y="612">traefik</tspan></text></g>
+</svg></div>
+<div class="pick"><input type="radio" name="line" id="line-1"><label for="line-1" style="--n:1;--of:9"><em>raw.<wbr>githubusercontent.<wbr>com</em> 10 images</label>
+<svg viewBox="0 0 1672 941" aria-hidden="true"><path class="shade" pathLength="1" d="M138 194C138 572 279 700 279 948"/><path class="cord" pathLength="1" d="M138 194C138 572 279 700 279 948"/><path class="gloss" pathLength="1" d="M138 194C138 572 279 700 279 948"/><path class="braid" d="M138 194C138 572 279 700 279 948"/><use href="#plug" x="138.2" y="160.5"/><g class="lit"><rect x="90" y="198" width="97" height="20" rx="2"/><text><tspan x="138" y="212">anythingllm</tspan></text></g>
+<path class="shade" pathLength="1" d="M777 194C777 572 279 700 279 948"/><path class="cord" pathLength="1" d="M777 194C777 572 279 700 279 948"/><path class="gloss" pathLength="1" d="M777 194C777 572 279 700 279 948"/><path class="braid" d="M777 194C777 572 279 700 279 948"/><use href="#plug" x="777.2" y="160.5"/><g class="lit"><rect x="752" y="198" width="50" height="20" rx="2"/><text><tspan x="777" y="212">dashy</tspan></text></g>
+<path class="shade" pathLength="1" d="M522 294C522 627 279 700 279 948"/><path class="cord" pathLength="1" d="M522 294C522 627 279 700 279 948"/><path class="gloss" pathLength="1" d="M522 294C522 627 279 700 279 948"/><path class="braid" d="M522 294C522 627 279 700 279 948"/><use href="#plug" x="521.6" y="260.3"/><g class="lit"><rect x="477" y="298" width="89" height="20" rx="2"/><text><tspan x="522" y="312">homebridge</tspan></text></g>
+<path class="shade" pathLength="1" d="M1161 294C1161 627 279 700 279 948"/><path class="cord" pathLength="1" d="M1161 294C1161 627 279 700 279 948"/><path class="gloss" pathLength="1" d="M1161 294C1161 627 279 700 279 948"/><path class="braid" d="M1161 294C1161 627 279 700 279 948"/><use href="#plug" x="1160.6" y="260.3"/><g class="lit"><rect x="1124" y="298" width="73" height="20" rx="2"/><text><tspan x="1161" y="312">karakeep</tspan></text></g>
+<path class="shade" pathLength="1" d="M1288 294C1288 627 279 700 279 948"/><path class="cord" pathLength="1" d="M1288 294C1288 627 279 700 279 948"/><path class="gloss" pathLength="1" d="M1288 294C1288 627 279 700 279 948"/><path class="braid" d="M1288 294C1288 627 279 700 279 948"/><use href="#plug" x="1288.4" y="260.3"/><g class="lit"><rect x="1260" y="298" width="57" height="20" rx="2"/><text><tspan x="1288" y="312">kavita</tspan></text></g>
+<path class="shade" pathLength="1" d="M1544 294C1544 627 279 700 279 948"/><path class="cord" pathLength="1" d="M1544 294C1544 627 279 700 279 948"/><path class="gloss" pathLength="1" d="M1544 294C1544 627 279 700 279 948"/><path class="braid" d="M1544 294C1544 627 279 700 279 948"/><use href="#plug" x="1544.0" y="260.3"/><g class="lit"><rect x="1484" y="298" width="121" height="20" rx="2"/><text><tspan x="1544" y="312">libretranslate</tspan></text></g>
+<path class="shade" pathLength="1" d="M266 394C266 682 279 700 279 948"/><path class="cord" pathLength="1" d="M266 394C266 682 279 700 279 948"/><path class="gloss" pathLength="1" d="M266 394C266 682 279 700 279 948"/><path class="braid" d="M266 394C266 682 279 700 279 948"/><use href="#plug" x="266.0" y="360.1"/><g class="lit"><rect x="233" y="398" width="65" height="20" rx="2"/><text><tspan x="266" y="412">litellm</tspan></text></g>
+<path class="shade" pathLength="1" d="M394 394C394 682 279 700 279 948"/><path class="cord" pathLength="1" d="M394 394C394 682 279 700 279 948"/><path class="gloss" pathLength="1" d="M394 394C394 682 279 700 279 948"/><path class="braid" d="M394 394C394 682 279 700 279 948"/><use href="#plug" x="393.8" y="360.1"/><g class="lit"><rect x="361" y="398" width="65" height="20" rx="2"/><text><tspan x="394" y="412">localai</tspan></text></g>
+<path class="shade" pathLength="1" d="M394 494C394 737 279 700 279 948"/><path class="cord" pathLength="1" d="M394 494C394 737 279 700 279 948"/><path class="gloss" pathLength="1" d="M394 494C394 737 279 700 279 948"/><path class="braid" d="M394 494C394 737 279 700 279 948"/><use href="#plug" x="393.8" y="459.9"/><g class="lit"><rect x="365" y="498" width="57" height="20" rx="2"/><text><tspan x="394" y="512">pihole</tspan></text></g>
+<path class="shade" pathLength="1" d="M394 594C394 792 279 700 279 948"/><path class="cord" pathLength="1" d="M394 594C394 792 279 700 279 948"/><path class="gloss" pathLength="1" d="M394 594C394 792 279 700 279 948"/><path class="braid" d="M394 594C394 792 279 700 279 948"/><use href="#plug" x="393.8" y="559.7"/><g class="lit"><rect x="361" y="598" width="65" height="20" rx="2"/><text><tspan x="394" y="612">tandoor</tspan></text></g>
+</svg></div>
+<div class="pick"><input type="radio" name="line" id="line-2"><label for="line-2" style="--n:2;--of:9"><em>npmjs.<wbr>org</em> 4 images</label>
+<svg viewBox="0 0 1672 941" aria-hidden="true"><path class="shade" pathLength="1" d="M905 194C905 572 464 700 464 948"/><path class="cord" pathLength="1" d="M905 194C905 572 464 700 464 948"/><path class="gloss" pathLength="1" d="M905 194C905 572 464 700 464 948"/><path class="braid" d="M905 194C905 572 464 700 464 948"/><use href="#plug" x="905.0" y="160.5"/><g class="lit"><rect x="868" y="198" width="73" height="20" rx="2"/><text><tspan x="905" y="212">directus</tspan></text></g>
+<path class="shade" pathLength="1" d="M522 294C522 627 464 700 464 948"/><path class="cord" pathLength="1" d="M522 294C522 627 464 700 464 948"/><path class="gloss" pathLength="1" d="M522 294C522 627 464 700 464 948"/><path class="braid" d="M522 294C522 627 464 700 464 948"/><use href="#plug" x="521.6" y="260.3"/><g class="lit"><rect x="477" y="298" width="89" height="20" rx="2"/><text><tspan x="522" y="312">homebridge</tspan></text></g>
+<path class="shade" pathLength="1" d="M1161 494C1161 737 464 700 464 948"/><path class="cord" pathLength="1" d="M1161 494C1161 737 464 700 464 948"/><path class="gloss" pathLength="1" d="M1161 494C1161 737 464 700 464 948"/><path class="braid" d="M1161 494C1161 737 464 700 464 948"/><use href="#plug" x="1160.6" y="459.9"/><g class="lit"><rect x="1132" y="498" width="57" height="20" rx="2"/><text><tspan x="1161" y="512">rsshub</tspan></text></g>
+<path class="shade" pathLength="1" d="M1544 494C1544 737 464 700 464 948"/><path class="cord" pathLength="1" d="M1544 494C1544 737 464 700 464 948"/><path class="gloss" pathLength="1" d="M1544 494C1544 737 464 700 464 948"/><path class="braid" d="M1544 494C1544 737 464 700 464 948"/><use href="#plug" x="1544.0" y="459.9"/><g class="lit"><rect x="1519" y="498" width="50" height="20" rx="2"/><text><tspan x="1544" y="512">seerr</tspan></text></g>
+</svg></div>
+<div class="pick"><input type="radio" name="line" id="line-3"><label for="line-3" style="--n:3;--of:9"><em>servarr.<wbr>com</em> 3 images</label>
+<svg viewBox="0 0 1672 941" aria-hidden="true"><path class="shade" pathLength="1" d="M138 394C138 682 650 700 650 948"/><path class="cord" pathLength="1" d="M138 394C138 682 650 700 650 948"/><path class="gloss" pathLength="1" d="M138 394C138 682 650 700 650 948"/><path class="braid" d="M138 394C138 682 650 700 650 948"/><use href="#plug" x="138.2" y="360.1"/><g class="lit"><rect x="109" y="398" width="57" height="20" rx="2"/><text><tspan x="138" y="412">lidarr</tspan></text></g>
+<path class="shade" pathLength="1" d="M777 494C777 737 650 700 650 948"/><path class="cord" pathLength="1" d="M777 494C777 737 650 700 650 948"/><path class="gloss" pathLength="1" d="M777 494C777 737 650 700 650 948"/><path class="braid" d="M777 494C777 737 650 700 650 948"/><use href="#plug" x="777.2" y="459.9"/><g class="lit"><rect x="741" y="498" width="73" height="20" rx="2"/><text><tspan x="777" y="512">prowlarr</tspan></text></g>
+<path class="shade" pathLength="1" d="M1033 494C1033 737 650 700 650 948"/><path class="cord" pathLength="1" d="M1033 494C1033 737 650 700 650 948"/><path class="gloss" pathLength="1" d="M1033 494C1033 737 650 700 650 948"/><path class="braid" d="M1033 494C1033 737 650 700 650 948"/><use href="#plug" x="1032.8" y="459.9"/><g class="lit"><rect x="1004" y="498" width="57" height="20" rx="2"/><text><tspan x="1033" y="512">radarr</tspan></text></g>
+</svg></div>
+<div class="pick"><input type="radio" name="line" id="line-4"><label for="line-4" style="--n:4;--of:9"><em>huggingface.<wbr>co</em> 3 images</label>
+<svg viewBox="0 0 1672 941" aria-hidden="true"><path class="shade" pathLength="1" d="M394 394C394 682 836 700 836 948"/><path class="cord" pathLength="1" d="M394 394C394 682 836 700 836 948"/><path class="gloss" pathLength="1" d="M394 394C394 682 836 700 836 948"/><path class="braid" d="M394 394C394 682 836 700 836 948"/><use href="#plug" x="393.8" y="360.1"/><g class="lit"><rect x="361" y="398" width="65" height="20" rx="2"/><text><tspan x="394" y="412">localai</tspan></text></g>
+<path class="shade" pathLength="1" d="M1033 594C1033 792 836 700 836 948"/><path class="cord" pathLength="1" d="M1033 594C1033 792 836 700 836 948"/><path class="gloss" pathLength="1" d="M1033 594C1033 792 836 700 836 948"/><path class="braid" d="M1033 594C1033 792 836 700 836 948"/><use href="#plug" x="1032.8" y="559.7"/><g class="lit"><rect x="976" y="598" width="113" height="20" rx="2"/><text><tspan x="1033" y="612">wyoming-piper</tspan></text></g>
+<path class="shade" pathLength="1" d="M1161 594C1161 792 836 700 836 948"/><path class="cord" pathLength="1" d="M1161 594C1161 792 836 700 836 948"/><path class="gloss" pathLength="1" d="M1161 594C1161 792 836 700 836 948"/><path class="braid" d="M1161 594C1161 792 836 700 836 948"/><use href="#plug" x="1160.6" y="559.7"/><g class="lit"><rect x="1096" y="598" width="128" height="20" rx="2"/><text><tspan x="1161" y="612">wyoming-whisper</tspan></text></g>
+</svg></div>
+<div class="pick"><input type="radio" name="line" id="line-5"><label for="line-5" style="--n:5;--of:9"><em>hf.<wbr>co</em> 3 images</label>
+<svg viewBox="0 0 1672 941" aria-hidden="true"><path class="shade" pathLength="1" d="M394 394C394 682 1022 700 1022 948"/><path class="cord" pathLength="1" d="M394 394C394 682 1022 700 1022 948"/><path class="gloss" pathLength="1" d="M394 394C394 682 1022 700 1022 948"/><path class="braid" d="M394 394C394 682 1022 700 1022 948"/><use href="#plug" x="393.8" y="360.1"/><g class="lit"><rect x="361" y="398" width="65" height="20" rx="2"/><text><tspan x="394" y="412">localai</tspan></text></g>
+<path class="shade" pathLength="1" d="M1033 594C1033 792 1022 700 1022 948"/><path class="cord" pathLength="1" d="M1033 594C1033 792 1022 700 1022 948"/><path class="gloss" pathLength="1" d="M1033 594C1033 792 1022 700 1022 948"/><path class="braid" d="M1033 594C1033 792 1022 700 1022 948"/><use href="#plug" x="1032.8" y="559.7"/><g class="lit"><rect x="976" y="598" width="113" height="20" rx="2"/><text><tspan x="1033" y="612">wyoming-piper</tspan></text></g>
+<path class="shade" pathLength="1" d="M1161 594C1161 792 1022 700 1022 948"/><path class="cord" pathLength="1" d="M1161 594C1161 792 1022 700 1022 948"/><path class="gloss" pathLength="1" d="M1161 594C1161 792 1022 700 1022 948"/><path class="braid" d="M1161 594C1161 792 1022 700 1022 948"/><use href="#plug" x="1160.6" y="559.7"/><g class="lit"><rect x="1096" y="598" width="128" height="20" rx="2"/><text><tspan x="1161" y="612">wyoming-whisper</tspan></text></g>
+</svg></div>
+<div class="pick"><input type="radio" name="line" id="line-6"><label for="line-6" style="--n:6;--of:9"><em>cloudflare.<wbr>com</em> 2 images</label>
+<svg viewBox="0 0 1672 941" aria-hidden="true"><path class="shade" pathLength="1" d="M266 194C266 572 1208 700 1208 948"/><path class="cord" pathLength="1" d="M266 194C266 572 1208 700 1208 948"/><path class="gloss" pathLength="1" d="M266 194C266 572 1208 700 1208 948"/><path class="braid" d="M266 194C266 572 1208 700 1208 948"/><use href="#plug" x="266.0" y="160.5"/><g class="lit"><rect x="229" y="198" width="73" height="20" rx="2"/><text><tspan x="266" y="212">authelia</tspan></text></g>
+<path class="shade" pathLength="1" d="M1416 394C1416 682 1208 700 1208 948"/><path class="cord" pathLength="1" d="M1416 394C1416 682 1208 700 1208 948"/><path class="gloss" pathLength="1" d="M1416 394C1416 682 1208 700 1208 948"/><path class="braid" d="M1416 394C1416 682 1208 700 1208 948"/><use href="#plug" x="1416.2" y="360.1"/><g class="lit"><rect x="1364" y="398" width="105" height="35" rx="2"/><text><tspan x="1416" y="412">nginx-proxy-</tspan><tspan x="1416" y="427">manager</tspan></text></g>
+</svg></div>
+<div class="pick"><input type="radio" name="line" id="line-7"><label for="line-7" style="--n:7;--of:9"><em>jsdelivr.<wbr>net</em> 2 images</label>
+<svg viewBox="0 0 1672 941" aria-hidden="true"><path class="shade" pathLength="1" d="M522 194C522 572 1393 700 1393 948"/><path class="cord" pathLength="1" d="M522 194C522 572 1393 700 1393 948"/><path class="gloss" pathLength="1" d="M522 194C522 572 1393 700 1393 948"/><path class="braid" d="M522 194C522 572 1393 700 1393 948"/><use href="#plug" x="521.6" y="160.5"/><g class="lit"><rect x="493" y="198" width="57" height="20" rx="2"/><text><tspan x="522" y="212">bazarr</tspan></text></g>
+<path class="shade" pathLength="1" d="M1416 494C1416 737 1393 700 1393 948"/><path class="cord" pathLength="1" d="M1416 494C1416 737 1393 700 1393 948"/><path class="gloss" pathLength="1" d="M1416 494C1416 737 1393 700 1393 948"/><path class="braid" d="M1416 494C1416 737 1393 700 1393 948"/><use href="#plug" x="1416.2" y="459.9"/><g class="lit"><rect x="1384" y="498" width="65" height="20" rx="2"/><text><tspan x="1416" y="512">searxng</tspan></text></g>
+</svg></div>
+<div class="pick"><input type="radio" name="line" id="line-8"><label for="line-8" style="--n:8;--of:9"><em>release-assets.<wbr>githubusercontent.<wbr>com</em> 2 images</label>
+<svg viewBox="0 0 1672 941" aria-hidden="true"><path class="shade" pathLength="1" d="M1544 294C1544 627 1579 700 1579 948"/><path class="cord" pathLength="1" d="M1544 294C1544 627 1579 700 1579 948"/><path class="gloss" pathLength="1" d="M1544 294C1544 627 1579 700 1579 948"/><path class="braid" d="M1544 294C1544 627 1579 700 1579 948"/><use href="#plug" x="1544.0" y="260.3"/><g class="lit"><rect x="1484" y="298" width="121" height="20" rx="2"/><text><tspan x="1544" y="312">libretranslate</tspan></text></g>
+<path class="shade" pathLength="1" d="M394 394C394 682 1579 700 1579 948"/><path class="cord" pathLength="1" d="M394 394C394 682 1579 700 1579 948"/><path class="gloss" pathLength="1" d="M394 394C394 682 1579 700 1579 948"/><path class="braid" d="M394 394C394 682 1579 700 1579 948"/><use href="#plug" x="393.8" y="360.1"/><g class="lit"><rect x="361" y="398" width="65" height="20" rx="2"/><text><tspan x="394" y="412">localai</tspan></text></g>
+</svg></div>
+</fieldset></div>
+</section>
+<section class="in" id="use">
+<div class="cards">
+<div class="card green"><div><h2>Paste your compose file.</h2>
+<p>See which of your images contact somebody and which lines turn it off. The page reads the file itself, nothing leaves your browser.</p>
+<a class="button" href="stack.html">Check my stack</a></div>
+<pre aria-label="Example of a compose file with the line to add">services:
+  photos-ml:
+    image: immich-machine-learning:v3.3.5
+<mark>    environment:</mark>
+<mark>      ORT_DISABLE_TELEMETRY: "1"</mark></pre></div>
+<div class="card"><h2>Hear about the next one.</h2>
+<p>Popular images are recorded again when a release appears. Every contact that begins or stops goes into the <a href="feed.xml">feed</a>.</p>
+<ul><li><time>2026-12-26</time> <a href="image/libretranslate.html">libretranslate</a> no longer contacts microsoft.com</li>
+<li><time>2026-11-24</time> <a href="image/libretranslate.html">libretranslate</a> contacts microsoft.com</li>
+<li><time>2026-11-04</time> <a href="image/home-assistant.html">home-assistant</a> contacts hacs.xyz</li>
+<li><time>2026-11-04</time> <a href="image/immich-machine-learning.html">immich-machine-learning</a> no longer contacts microsoft.com</li>
+</ul>
+<a class="link" href="changes.html">All changes</a></div>
+<div class="card night"><h2>Catch it before you publish.</h2>
+<p>If you build an image, let your workflow compare the new build with the release. It fails when a new contact appears.</p>
+<pre>- uses: emreocell/who-dialed@v1
+  with:
+    old: ghcr.io/me/app:latest
+    new: app:${{ github.sha }}</pre></div>
+</div>
+</section>
+<section class="scene jar" id="method"><div class="in">
+<h2>Recorded under glass.</h2>
+<ol>
+<li><em>Alone</em> Each image starts with its default settings in a network of its own. Your private network and mail ports are blocked.</li>
+<li><em>Untouched</em> Nobody opens the application. What is recorded is what it does by itself.</li>
+<li><em>Compared</em> After 15 minutes the recording is held against the one of the release before.</li>
+<li><em>Explained</em> Documentation and source code say why, and each explanation links to them.</li>
+</ol>
+<a class="button clear" href="about.html">Method and limits</a>
+</div></section>
+<section class="in" id="directory">
+<div class="say"><h2>The directory.</h2>
+<p>All 149 images. The number says how many hosts the newest recorded release contacted on its own.</p></div>
+<form id="filter" class="filter" hidden>
+<label>Search <input type="search" id="words" autocomplete="off" placeholder="an image or a host"></label>
+<label>Show <select id="kind"><option value="">all images</option><option value="somebody">contacts somebody</option><option value="nobody">contacts nobody</option></select></label>
+<output id="count" for="words kind"></output>
+</form>
+<ul class="directory">
+<li class="letter" aria-hidden="true">A</li>
+<li data-kind="nobody" data-words="actual"><a href="image/actual.html">actual</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="adguard-home"><a href="image/adguard-home.html">adguard-home</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="adminer"><a href="image/adminer.html">adminer</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="airsonic-advanced"><a href="image/airsonic-advanced.html">airsonic-advanced</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="alertmanager"><a href="image/alertmanager.html">alertmanager</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="alist"><a href="image/alist.html">alist</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="answer"><a href="image/answer.html">answer</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="anythingllm models.dev raw.githubusercontent.com app.posthog.com"><a href="image/anythingllm.html">anythingllm</a><span></span><em>3</em></li>
+<li data-kind="nobody" data-words="artemis"><a href="image/artemis.html">artemis</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="audiobookshelf"><a href="image/audiobookshelf.html">audiobookshelf</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="authelia time.cloudflare.com"><a href="image/authelia.html">authelia</a><span></span><em>1</em></li>
+<li data-kind="somebody" data-words="authentik goauthentik.io version.goauthentik.io"><a href="image/authentik.html">authentik</a><span></span><em>2</em></li>
+<li class="letter" aria-hidden="true">B</li>
+<li data-kind="nobody" data-words="babybuddy"><a href="image/babybuddy.html">babybuddy</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="bazarr api.github.com cdn.jsdelivr.net"><a href="image/bazarr.html">bazarr</a><span></span><em>2</em></li>
+<li class="letter" aria-hidden="true">C</li>
+<li data-kind="nobody" data-words="caddy"><a href="image/caddy.html">caddy</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="calibre-web"><a href="image/calibre-web.html">calibre-web</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="changedetection changedetection.io news.ycombinator.com"><a href="image/changedetection.html">changedetection</a><span></span><em>2</em></li>
+<li data-kind="nobody" data-words="chroma"><a href="image/chroma.html">chroma</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="clickhouse"><a href="image/clickhouse.html">clickhouse</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="code-server"><a href="image/code-server.html">code-server</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="couchdb"><a href="image/couchdb.html">couchdb</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">D</li>
+<li data-kind="somebody" data-words="dashy raw.githubusercontent.com"><a href="image/dashy.html">dashy</a><span></span><em>1</em></li>
+<li data-kind="somebody" data-words="directus registry.npmjs.org telemetry.directus.com"><a href="image/directus.html">directus</a><span></span><em>2</em></li>
+<li data-kind="nobody" data-words="dokuwiki"><a href="image/dokuwiki.html">dokuwiki</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="domoticz"><a href="image/domoticz.html">domoticz</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="drawio"><a href="image/drawio.html">drawio</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="drupal"><a href="image/drupal.html">drupal</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="duplicati updates.duplicati.com usage-reporter.duplicati.com"><a href="image/duplicati.html">duplicati</a><span></span><em>2</em></li>
+<li class="letter" aria-hidden="true">E</li>
+<li data-kind="somebody" data-words="emby api.github.com embydata.com www.mb3admin.com api.ipify.org"><a href="image/emby.html">emby</a><span></span><em>4</em></li>
+<li data-kind="nobody" data-words="esphome"><a href="image/esphome.html">esphome</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">F</li>
+<li data-kind="nobody" data-words="filebrowser"><a href="image/filebrowser.html">filebrowser</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="firefly-iii"><a href="image/firefly-iii.html">firefly-iii</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="forgejo"><a href="image/forgejo.html">forgejo</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="freshrss"><a href="image/freshrss.html">freshrss</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">G</li>
+<li data-kind="somebody" data-words="ghost www.gravatar.com"><a href="image/ghost.html">ghost</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="gitea"><a href="image/gitea.html">gitea</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="glances"><a href="image/glances.html">glances</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="gogs"><a href="image/gogs.html">gogs</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="gotenberg"><a href="image/gotenberg.html">gotenberg</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="gotify"><a href="image/gotify.html">gotify</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="grafana grafana.com storage.googleapis.com"><a href="image/grafana.html">grafana</a><span></span><em>2</em></li>
+<li class="letter" aria-hidden="true">H</li>
+<li data-kind="somebody" data-words="heimdall appslist.heimdall.site"><a href="image/heimdall.html">heimdall</a><span></span><em>1</em></li>
+<li data-kind="somebody" data-words="homarr hog.homarr.dev api.github.com data.jsdelivr.com"><a href="image/homarr.html">homarr</a><span></span><em>3</em></li>
+<li data-kind="somebody" data-words="home-assistant alerts.home-assistant.io data-v2.hacs.xyz"><a href="image/home-assistant.html">home-assistant</a><span></span><em>2</em></li>
+<li data-kind="somebody" data-words="homebox api.github.com"><a href="image/homebox.html">homebox</a><span></span><em>1</em></li>
+<li data-kind="somebody" data-words="homebridge registry.npmjs.org raw.githubusercontent.com"><a href="image/homebridge.html">homebridge</a><span></span><em>2</em></li>
+<li data-kind="nobody" data-words="homepage"><a href="image/homepage.html">homepage</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="homer"><a href="image/homer.html">homer</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">I</li>
+<li data-kind="nobody" data-words="immich-machine-learning"><a href="image/immich-machine-learning.html">immich-machine-learning</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="influxdb telemetry.influxdata.com"><a href="image/influxdb.html">influxdb</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="it-tools"><a href="image/it-tools.html">it-tools</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">J</li>
+<li data-kind="somebody" data-words="jellyfin repo.jellyfin.org ams1.mirror.jellyfin.org"><a href="image/jellyfin.html">jellyfin</a><span></span><em>2</em></li>
+<li data-kind="nobody" data-words="jellyseerr"><a href="image/jellyseerr.html">jellyseerr</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="jenkins updates.jenkins.io mirrors.updates.jenkins.io westeurope.cloudflare.jenkins.io"><a href="image/jenkins.html">jenkins</a><span></span><em>3</em></li>
+<li data-kind="somebody" data-words="joplin pool.ntp.org"><a href="image/joplin.html">joplin</a><span></span><em>1</em></li>
+<li class="letter" aria-hidden="true">K</li>
+<li data-kind="nobody" data-words="kafka"><a href="image/kafka.html">kafka</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="kanboard"><a href="image/kanboard.html">kanboard</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="karakeep raw.githubusercontent.com"><a href="image/karakeep.html">karakeep</a><span></span><em>1</em></li>
+<li data-kind="somebody" data-words="kavita raw.githubusercontent.com api.github.com"><a href="image/kavita.html">kavita</a><span></span><em>2</em></li>
+<li data-kind="somebody" data-words="keycloak config-endpoint.liquibase.com config.liquibase.com"><a href="image/keycloak.html">keycloak</a><span></span><em>2</em></li>
+<li data-kind="nobody" data-words="komga"><a href="image/komga.html">komga</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">L</li>
+<li data-kind="nobody" data-words="langfuse"><a href="image/langfuse.html">langfuse</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="librespeed"><a href="image/librespeed.html">librespeed</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="libretranslate argos-net.com raw.githubusercontent.com github.com release-assets.githubusercontent.com"><a href="image/libretranslate.html">libretranslate</a><span></span><em>4</em></li>
+<li data-kind="somebody" data-words="lidarr lidarr.servarr.com"><a href="image/lidarr.html">lidarr</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="linkding"><a href="image/linkding.html">linkding</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="litellm raw.githubusercontent.com"><a href="image/litellm.html">litellm</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="lldap"><a href="image/lldap.html">lldap</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="localai github.com raw.githubusercontent.com release-assets.githubusercontent.com huggingface.co us.aws.cdn.hf.co cdn-lfs-us-1.hf.co"><a href="image/localai.html">localai</a><span></span><em>6</em></li>
+<li data-kind="nobody" data-words="loki"><a href="image/loki.html">loki</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="lychee"><a href="image/lychee.html">lychee</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">M</li>
+<li data-kind="nobody" data-words="mariadb"><a href="image/mariadb.html">mariadb</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="matomo"><a href="image/matomo.html">matomo</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="mattermost notices.mattermost.com securityupdatecheck.mattermost.com stun.global.calls.mattermost.com"><a href="image/mattermost.html">mattermost</a><span></span><em>3</em></li>
+<li data-kind="nobody" data-words="mealie"><a href="image/mealie.html">mealie</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="meilisearch telemetry.meilisearch.com"><a href="image/meilisearch.html">meilisearch</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="memcached"><a href="image/memcached.html">memcached</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="memos"><a href="image/memos.html">memos</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="metabase"><a href="image/metabase.html">metabase</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="miniflux"><a href="image/miniflux.html">miniflux</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="mongo"><a href="image/mongo.html">mongo</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="mosquitto"><a href="image/mosquitto.html">mosquitto</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="mylar3 api.github.com talkhard.notaninja.party"><a href="image/mylar3.html">mylar3</a><span></span><em>2</em></li>
+<li data-kind="nobody" data-words="mysql"><a href="image/mysql.html">mysql</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">N</li>
+<li data-kind="somebody" data-words="n8n ph.n8n.io telemetry.n8n.io api.n8n.io"><a href="image/n8n.html">n8n</a><span></span><em>3</em></li>
+<li data-kind="nobody" data-words="nats"><a href="image/nats.html">nats</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="navidrome www.navidrome.org"><a href="image/navidrome.html">navidrome</a><span></span><em>1</em></li>
+<li data-kind="somebody" data-words="neo4j udc.neo4j.com"><a href="image/neo4j.html">neo4j</a><span></span><em>1</em></li>
+<li data-kind="somebody" data-words="netdata agent-events.netdata.cloud"><a href="image/netdata.html">netdata</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="nextcloud"><a href="image/nextcloud.html">nextcloud</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="nginx"><a href="image/nginx.html">nginx</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="nginx-proxy-manager ip-ranges.amazonaws.com www.cloudflare.com"><a href="image/nginx-proxy-manager.html">nginx-proxy-manager</a><span></span><em>2</em></li>
+<li data-kind="somebody" data-words="nocodb telemetry.nocodb.com"><a href="image/nocodb.html">nocodb</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="node-red"><a href="image/node-red.html">node-red</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="ntfy"><a href="image/ntfy.html">ntfy</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">O</li>
+<li data-kind="somebody" data-words="openhab community.openhab.org"><a href="image/openhab.html">openhab</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="opensearch"><a href="image/opensearch.html">opensearch</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">P</li>
+<li data-kind="nobody" data-words="paperless-ngx"><a href="image/paperless-ngx.html">paperless-ngx</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="passbolt"><a href="image/passbolt.html">passbolt</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="pgadmin"><a href="image/pgadmin.html">pgadmin</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="photoprism my.photoprism.app"><a href="image/photoprism.html">photoprism</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="phpmyadmin"><a href="image/phpmyadmin.html">phpmyadmin</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="pigallery2"><a href="image/pigallery2.html">pigallery2</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="pihole raw.githubusercontent.com api.github.com github.com"><a href="image/pihole.html">pihole</a><span></span><em>3</em></li>
+<li data-kind="nobody" data-words="piwigo"><a href="image/piwigo.html">piwigo</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="plantuml"><a href="image/plantuml.html">plantuml</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="pocket-id analytics.pocket-id.org c-mds.fidoalliance.org"><a href="image/pocket-id.html">pocket-id</a><span></span><em>2</em></li>
+<li data-kind="somebody" data-words="portainer portainer-io-assets.sfo2.digitaloceanspaces.com"><a href="image/portainer.html">portainer</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="postgres"><a href="image/postgres.html">postgres</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="privatebin"><a href="image/privatebin.html">privatebin</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="prometheus"><a href="image/prometheus.html">prometheus</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="prowlarr indexers.prowlarr.com prowlarr.servarr.com"><a href="image/prowlarr.html">prowlarr</a><span></span><em>2</em></li>
+<li class="letter" aria-hidden="true">Q</li>
+<li data-kind="somebody" data-words="qdrant telemetry.qdrant.io"><a href="image/qdrant.html">qdrant</a><span></span><em>1</em></li>
+<li class="letter" aria-hidden="true">R</li>
+<li data-kind="nobody" data-words="rabbitmq"><a href="image/rabbitmq.html">rabbitmq</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="radarr radarr.servarr.com"><a href="image/radarr.html">radarr</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="redis"><a href="image/redis.html">redis</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="registry"><a href="image/registry.html">registry</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="rsshub registry.npmjs.org"><a href="image/rsshub.html">rsshub</a><span></span><em>1</em></li>
+<li data-kind="somebody" data-words="rustfs version.rustfs.com"><a href="image/rustfs.html">rustfs</a><span></span><em>1</em></li>
+<li class="letter" aria-hidden="true">S</li>
+<li data-kind="somebody" data-words="searxng cdn.jsdelivr.net"><a href="image/searxng.html">searxng</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="seaweedfs"><a href="image/seaweedfs.html">seaweedfs</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="seerr registry.npmjs.org"><a href="image/seerr.html">seerr</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="shaarli"><a href="image/shaarli.html">shaarli</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="siyuan siyuan-sync.b3logfile.com"><a href="image/siyuan.html">siyuan</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="solr"><a href="image/solr.html">solr</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="sonarr services.sonarr.tv"><a href="image/sonarr.html">sonarr</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="stirling-pdf"><a href="image/stirling-pdf.html">stirling-pdf</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="surrealdb"><a href="image/surrealdb.html">surrealdb</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">T</li>
+<li data-kind="somebody" data-words="tandoor raw.githubusercontent.com"><a href="image/tandoor.html">tandoor</a><span></span><em>1</em></li>
+<li data-kind="somebody" data-words="tautulli api.github.com"><a href="image/tautulli.html">tautulli</a><span></span><em>1</em></li>
+<li data-kind="somebody" data-words="thelounge api.github.com"><a href="image/thelounge.html">thelounge</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="tika"><a href="image/tika.html">tika</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="traccar"><a href="image/traccar.html">traccar</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="traefik update.traefik.io api.github.com"><a href="image/traefik.html">traefik</a><span></span><em>2</em></li>
+<li data-kind="nobody" data-words="trilium"><a href="image/trilium.html">trilium</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">U</li>
+<li data-kind="somebody" data-words="umami checkpoint.prisma.io"><a href="image/umami.html">umami</a><span></span><em>1</em></li>
+<li data-kind="nobody" data-words="uptime-kuma"><a href="image/uptime-kuma.html">uptime-kuma</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">V</li>
+<li data-kind="nobody" data-words="valkey"><a href="image/valkey.html">valkey</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="vaultwarden"><a href="image/vaultwarden.html">vaultwarden</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="verdaccio"><a href="image/verdaccio.html">verdaccio</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="victoriametrics"><a href="image/victoriametrics.html">victoriametrics</a><span></span><em>nobody</em></li>
+<li class="letter" aria-hidden="true">W</li>
+<li data-kind="nobody" data-words="wakapi"><a href="image/wakapi.html">wakapi</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="wallabag"><a href="image/wallabag.html">wallabag</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="wiki-js"><a href="image/wiki-js.html">wiki-js</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="wordpress"><a href="image/wordpress.html">wordpress</a><span></span><em>nobody</em></li>
+<li data-kind="nobody" data-words="wyoming-openwakeword"><a href="image/wyoming-openwakeword.html">wyoming-openwakeword</a><span></span><em>nobody</em></li>
+<li data-kind="somebody" data-words="wyoming-piper huggingface.co us.aws.cdn.hf.co"><a href="image/wyoming-piper.html">wyoming-piper</a><span></span><em>2</em></li>
+<li data-kind="somebody" data-words="wyoming-whisper huggingface.co cas-server.xethub.hf.co us.aws.cdn.hf.co"><a href="image/wyoming-whisper.html">wyoming-whisper</a><span></span><em>3</em></li>
+<li class="letter" aria-hidden="true">Z</li>
+<li data-kind="nobody" data-words="zitadel"><a href="image/zitadel.html">zitadel</a><span></span><em>nobody</em></li>
+</ul>
+</section>
+<section class="scene wires" id="record">
+<div class="plate"><svg viewBox="0 0 1672 941" aria-hidden="true"><circle r="4"/><circle r="4"/><circle r="4"/></svg></div>
+<div class="in"><h2>Listen to one yourself.</h2>
+<p>One command, with Docker and Python. No account, and the recording stays on your machine.</p>
+<pre data-copy>uvx --from git+https://github.com/emreocell/who-dialed who-dialed record redis:8</pre>
+<a class="button clear" href="https://github.com/emreocell/who-dialed">Source and data on GitHub</a></div></section>
+<div class="in">
+
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="feed.xml">Atom feed</a> <a href="api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

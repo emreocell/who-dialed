@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Changes | who-dialed</title>
+<link rel="canonical" href="changes.html">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="./">who-dialed</a>
+<nav aria-label="Pages"><a href="images.html">Images</a><a href="changes.html" aria-current=page>Changes</a><a href="libraries.html">Libraries</a><a href="about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="images.html">Images</a><a href="changes.html" aria-current=page>Changes</a><a href="libraries.html">Libraries</a><a href="about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band paper"><div class="in">
+<h1>Changes between recorded releases</h1>
+<p>Each release was recorded for 15 minutes without a user. Newest first, by release date, or by the day of the recording when the release date is not known. Also as an <a href="feed.xml">Atom feed</a>.</p>
+</div></div>
+<div class="in">
+<ol class="changes">
+<li class="gone"><time>2026-12-26</time>
+<div><h2><a href="image/libretranslate.html">libretranslate</a> <strong>gone</strong></h2>
+<p>5c6668ebcb06 no longer contacts microsoft.com (mobile.events.data.microsoft.com). c8c79a3cb672 did.</p>
+<p class="why">LibreTranslate now turns this telemetry off by default. The change came after v1.11.0.</p></div></li>
+<li class="new"><time>2026-11-24</time>
+<div><h2><a href="image/libretranslate.html">libretranslate</a> <strong>new</strong></h2>
+<p>v1.10.0 contacts microsoft.com (mobile.events.data.microsoft.com). v1.9.6 did not.</p>
+<p class="why">Sends usage telemetry from the bundled ONNX Runtime library to Microsoft.</p></div></li>
+<li class="new"><time>2026-11-04</time>
+<div><h2><a href="image/home-assistant.html">home-assistant</a> <strong>new</strong></h2>
+<p>2026.11.0 contacts hacs.xyz (data-v2.hacs.xyz). 2026.10.4 did not.</p>
+<p class="why">Downloads the Marketplace catalog of community repositories, including removed and critical repository lists.</p></div></li>
+<li class="gone"><time>2026-11-04</time>
+<div><h2><a href="image/immich-machine-learning.html">immich-machine-learning</a> <strong>gone</strong></h2>
+<p>v3.3.6 no longer contacts microsoft.com (mobile.events.data.microsoft.com). v3.3.5 did.</p>
+<p class="why">The release notes explain it: ONNX Runtime had enabled telemetry by default in a recent release.</p></div></li>
+<li class="new"><time>2026-10-27</time>
+<div><h2><a href="image/directus.html">directus</a> <strong>new</strong></h2>
+<p>12.6.0 contacts directus.com (telemetry.directus.com). 12.5.1 did not.</p>
+<p class="why">Reports Directus installation details and aggregate usage statistics.</p></div></li>
+<li class="gone"><time>2026-10-27</time>
+<div><h2><a href="image/directus.html">directus</a> <strong>gone</strong></h2>
+<p>12.6.0 no longer contacts directus.io (telemetry.directus.io). 12.5.1 did.</p>
+<p class="why">Directus changed the default telemetry address from telemetry.directus.io to telemetry.directus.com. The reports continue.</p></div></li>
+<li class="new"><time>2026-10-07</time>
+<div><h2><a href="image/immich-machine-learning.html">immich-machine-learning</a> <strong>new</strong></h2>
+<p>v3.3.0 contacts microsoft.com (mobile.events.data.microsoft.com). v3.2.4 did not.</p>
+<p class="why">Sends telemetry to Microsoft from the bundled ONNX Runtime machine learning library.</p></div></li>
+<li class="new"><time>2026-09-01</time>
+<div><h2><a href="image/searxng.html">searxng</a> <strong>new</strong></h2>
+<p>2026.9.1-18af21159 contacts jsdelivr.net (cdn.jsdelivr.net). 2026.9.1-248e37991 did not.</p>
+<p class="why">Downloads ClearURLs rules that remove tracking parameters from search result links.</p></div></li>
+<li class="gone"><time>2026-09-01</time>
+<div><h2><a href="image/searxng.html">searxng</a> <strong>gone</strong></h2>
+<p>2026.9.1-18af21159 no longer contacts clearurls.xyz (rules1.clearurls.xyz). 2026.9.1-248e37991 did.</p>
+<p class="why">SearXNG now tries cdn.jsdelivr.net first. The rules1.clearurls.xyz address remains as the last fallback.</p></div></li>
+<li class="gone"><time>2026-09-01</time>
+<div><h2><a href="image/searxng.html">searxng</a> <strong>gone</strong></h2>
+<p>2026.9.1-248e37991 no longer contacts wikidata.org (query.wikidata.org). 2025.12.25-da45859f3 did.</p>
+<p class="why">SearXNG now ships the Wikidata property names in its own data files, so the query at start is gone.</p></div></li>
+<li class="gone"><time>2026-08-25</time>
+<div><h2><a href="image/tautulli.html">tautulli</a> <strong>gone</strong></h2>
+<p>v2.18.0 no longer contacts google-analytics.com (www.google-analytics.com). v2.17.2 did.</p>
+<p class="why">Tautulli sends analytics only after the setup wizard. The wizard and the settings page have a switch for it.</p></div></li>
+<li class="gone"><time>2026-08-25</time>
+<div><h2><a href="image/tautulli.html">tautulli</a> <strong>gone</strong></h2>
+<p>v2.18.0 no longer contacts plex.tv. v2.17.2 did.</p>
+<p class="why">Tautulli sends analytics, including this lookup, only after the user completes the setup wizard.</p></div></li>
+<li class="gone"><time>2026-07-21</time>
+<div><h2><a href="image/metabase.html">metabase</a> <strong>gone</strong></h2>
+<p>v0.63.1.3 no longer contacts liquibase.com (config-endpoint.liquibase.com, config.liquibase.com). v0.63.1.2 did.</p>
+<p class="why">Metabase now turns off Liquibase usage analytics in its own code. The fix also went into v0.62.5.2 and v0.61.9.</p></div></li>
+<li class="new"><time>2026-05-26</time>
+<div><h2><a href="image/libretranslate.html">libretranslate</a> <strong>new</strong></h2>
+<p>v1.9.6 contacts github.com. v1.8.3 did not.</p>
+<p class="why">Downloads the MiniSBD models that split text into sentences.</p></div></li>
+<li class="new"><time>2026-05-26</time>
+<div><h2><a href="image/libretranslate.html">libretranslate</a> <strong>new</strong></h2>
+<p>v1.9.6 contacts release-assets.githubusercontent.com. v1.8.3 did not.</p>
+<p class="why">Downloads the MiniSBD models that split text into sentences.</p></div></li>
+<li class="new"><time>2026-04-29</time>
+<div><h2><a href="image/portainer.html">portainer</a> <strong>new</strong></h2>
+<p>2.41.0 contacts portainer-io-assets.sfo2.digitaloceanspaces.com. 2.40.0 did not.</p>
+<p class="why">Downloads the message of the day that Portainer shows in its interface.</p></div></li>
+<li class="gone"><time>2026-04-21</time>
+<div><h2><a href="image/n8n.html">n8n</a> <strong>gone</strong></h2>
+<p>2.18.0 no longer contacts posthog.com (us.i.posthog.com). 2.17.3 did.</p>
+<p class="why">n8n changed its default PostHog address from us.i.posthog.com to ph.n8n.io.</p></div></li>
+<li class="gone"><time>2026-02-04</time>
+<div><h2><a href="image/home-assistant.html">home-assistant</a> <strong>gone</strong></h2>
+<p>2026.2.0 no longer contacts raw.githubusercontent.com. 2026.1.3 did.</p>
+<p class="why">The cloud integration moved to hass-nabucasa 1.12.0 and OpenAI data classes. It no longer imports LiteLLM.</p></div></li>
+<li class="new"><time>2026-02-01</time>
+<div><h2><a href="image/bazarr.html">bazarr</a> <strong>new</strong></h2>
+<p>v1.5.5-ls335 contacts jsdelivr.net (cdn.jsdelivr.net). v1.5.4-ls334 did not.</p>
+<p class="why">Downloads Bazarr&#x27;s announcements feed to show in the application.</p></div></li>
+<li class="gone"><time>2026-02-01</time>
+<div><h2><a href="image/bazarr.html">bazarr</a> <strong>gone</strong></h2>
+<p>v1.5.5-ls335 no longer contacts statically.io (cdn.statically.io). v1.5.4-ls334 did.</p>
+<p class="why">Bazarr now downloads the same announcements file from cdn.jsdelivr.net. The release notes give improved reliability as the reason.</p></div></li>
+<li class="new"><time>2026-01-27</time>
+<div><h2><a href="image/bazarr.html">bazarr</a> <strong>new</strong></h2>
+<p>v1.5.4-ls334 contacts statically.io (cdn.statically.io). v1.5.3-ls329 did not.</p>
+<p class="why">Downloads the announcements that Bazarr shows on its System page.</p></div></li>
+<li class="gone"><time>2026-01-27</time>
+<div><h2><a href="image/bazarr.html">bazarr</a> <strong>gone</strong></h2>
+<p>v1.5.4-ls334 no longer contacts raw.githubusercontent.com. v1.5.3-ls329 did.</p>
+<p class="why">Bazarr now loads announcements through a CDN. It contacts GitHub directly only if the CDN request fails.</p></div></li>
+<li class="new"><time>2025-12-25</time>
+<div><h2><a href="image/searxng.html">searxng</a> <strong>new</strong></h2>
+<p>2025.12.25-da45859f3 contacts clearurls.xyz (rules1.clearurls.xyz). 2025.4.6-8c8aba8cf did not.</p>
+<p class="why">Downloads the ClearURLs rules that remove tracking parameters from result links.</p></div></li>
+<li class="gone"><time>2025-12-25</time>
+<div><h2><a href="image/searxng.html">searxng</a> <strong>gone</strong></h2>
+<p>2025.12.25-da45859f3 no longer contacts sndcdn.com (a-v2.sndcdn.com). 2025.4.6-8c8aba8cf did.</p>
+<p class="why">SearXNG now fetches the client ID on the first SoundCloud search and keeps it in a cache. Startup only prepares the cache.</p></div></li>
+<li class="gone"><time>2025-12-25</time>
+<div><h2><a href="image/searxng.html">searxng</a> <strong>gone</strong></h2>
+<p>2025.12.25-da45859f3 no longer contacts soundcloud.com. 2025.4.6-8c8aba8cf did.</p>
+<p class="why">SearXNG now fetches the client ID on the first SoundCloud search and keeps it in a cache. Startup only prepares the cache.</p></div></li>
+<li class="gone"><time>2025-12-25</time>
+<div><h2><a href="image/searxng.html">searxng</a> <strong>gone</strong></h2>
+<p>2025.12.25-da45859f3 no longer contacts wolframalpha.com (www.wolframalpha.com). 2025.4.6-8c8aba8cf did.</p>
+<p class="why">SearXNG now fetches the token only when someone runs a Wolfram Alpha search. Startup only prepares a cache.</p></div></li>
+<li class="gone"><time>2025-12-17</time>
+<div><h2><a href="image/netdata.html">netdata</a> <strong>gone</strong></h2>
+<p>2.8.4 no longer contacts us-east1-netdata-analytics-bi.cloudfunctions.net. 2.3.1 did.</p>
+<p class="why">Netdata stopped sending the old analytics and uses its newer agent events system instead.</p></div></li>
+<li class="new"><time>2025-09-30</time>
+<div><h2><a href="image/keycloak.html">keycloak</a> <strong>new</strong></h2>
+<p>26.4.0 contacts liquibase.com (config.liquibase.com, config-endpoint.liquibase.com). 26.3.5 did not.</p>
+<p class="why">Fetches the usage analytics settings of Liquibase, the library Keycloak uses to create and update its database.</p></div></li>
+<li class="gone"><time>2025-09-20</time>
+<div><h2><a href="image/traccar.html">traccar</a> <strong>gone</strong></h2>
+<p>6.10.0 no longer contacts liquibase.com (config.liquibase.com, config-endpoint.liquibase.com). 6.9.1 did.</p>
+<p class="why">Traccar turns off Liquibase usage analytics in its own code.</p></div></li>
+<li class="new"><time>2025-08-22</time>
+<div><h2><a href="image/traccar.html">traccar</a> <strong>new</strong></h2>
+<p>6.9.1 contacts liquibase.com (config.liquibase.com, config-endpoint.liquibase.com). 6.8.1 did not.</p>
+<p class="why">Fetched the usage analytics settings of Liquibase, the library Traccar uses to create and update its database.</p></div></li>
+<li class="new"><time>2025-07-29</time>
+<div><h2><a href="image/metabase.html">metabase</a> <strong>new</strong></h2>
+<p>v0.55.10 contacts liquibase.com (config.liquibase.com, config-endpoint.liquibase.com). v0.55.9 did not.</p>
+<p class="why">Fetches the usage analytics settings of Liquibase, the library Metabase uses for database migrations.</p></div></li>
+<li class="new"><time>2025-03-24</time>
+<div><h2><a href="image/netdata.html">netdata</a> <strong>new</strong></h2>
+<p>2.3.1 contacts netdata.cloud (agent-events.netdata.cloud). 2.3.0 did not.</p>
+<p class="why">Reports Netdata Agent starts, previous shutdowns and crashes to Netdata.</p></div></li>
+</ol>
+<p>Two releases are compared by site. If releases in between were not recorded, the change may have come with one of them. A recording can miss a contact that happens only sometimes.</p>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="feed.xml">Atom feed</a> <a href="api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

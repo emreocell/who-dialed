@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Images | who-dialed</title>
+<link rel="canonical" href="images.html">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="feed.xml">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="./">who-dialed</a>
+<nav aria-label="Pages"><a href="images.html" aria-current=page>Images</a><a href="changes.html">Changes</a><a href="libraries.html">Libraries</a><a href="about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="images.html" aria-current=page>Images</a><a href="changes.html">Changes</a><a href="libraries.html">Libraries</a><a href="about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band board"><div class="in">
+<h1>Every image and whom it contacts</h1>
+<p>57 of 149 images contacted somebody while recorded for 15 minutes without a user. 92 contacted nobody. Time is minutes and seconds after the start.</p>
+</div></div>
+<div class="in">
+<form id="filter" class="filter" hidden>
+<label>Search <input type="search" id="words" autocomplete="off"></label>
+<label>Show <select id="kind"><option value="">all images</option><option value="somebody">contacts somebody</option><option value="nobody">contacts nobody</option></select></label>
+<output id="count" for="words kind"></output>
+</form>
+<table role="table" class="bill index">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Image and release</th><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Why</th><th role="columnheader" scope="col">Since</th><th role="columnheader" scope="col">Turn off</th></tr></thead>
+<tbody role="rowgroup" data-kind="somebody" data-words="anythingllm mintplexlabs/anythingllm:latest models.dev raw.githubusercontent.com app.posthog.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="3"><a href="image/anythingllm.html">anythingllm</a> <span class="release">image of 2027-01-02</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">models.dev</td><td role="cell" data-label="Why" class="prose">Downloads a public list of AI model prices and reasoning options.</td><td role="cell" data-label="Since">image of 2026-12-24 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Downloads a public list of AI model context window sizes from the LiteLLM project.</td><td role="cell" data-label="Since">image of 2026-12-24 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:12</td><td role="cell" data-label="Contacts" class="host">app.posthog.com</td><td role="cell" data-label="Why" class="prose">Sends anonymous usage statistics to PostHog, an analytics service.</td><td role="cell" data-label="Since">image of 2026-12-24 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="authelia authelia/authelia:latest time.cloudflare.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/authelia.html">authelia</a> <span class="release">4.39.28</span></th><td role="cell" data-label="Time" class="num">0:01</td><td role="cell" data-label="Contacts" class="host">time.cloudflare.com</td><td role="cell" data-label="Why" class="prose">Checks that the system clock is correct, using a Cloudflare time server.</td><td role="cell" data-label="Since">4.39.28 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="authentik ghcr.io/goauthentik/server:2026.11 goauthentik.io version.goauthentik.io">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/authentik.html">authentik</a> <span class="release">2026.11.1</span></th><td role="cell" data-label="Time" class="num">2:16</td><td role="cell" data-label="Contacts" class="host">goauthentik.io</td><td role="cell" data-label="Why" class="prose">Sends anonymous start-up statistics and checks for a newer authentik release.</td><td role="cell" data-label="Since">2026.11.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">2:28</td><td role="cell" data-label="Contacts" class="host">version.goauthentik.io</td><td role="cell" data-label="Why" class="prose">Sends anonymous start-up statistics and checks for a newer authentik release.</td><td role="cell" data-label="Since">2026.11.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="bazarr lscr.io/linuxserver/bazarr:latest api.github.com cdn.jsdelivr.net">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/bazarr.html">bazarr</a> <span class="release">v1.6.3-ls380</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">api.github.com</td><td role="cell" data-label="Why" class="prose">Fetches Bazarr&#x27;s release list for its release history and update information.</td><td role="cell" data-label="Since">v1.5.3-ls329 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Contacts" class="host">cdn.jsdelivr.net</td><td role="cell" data-label="Why" class="prose">Downloads Bazarr&#x27;s announcements feed to show in the application.</td><td role="cell" data-label="Since">v1.5.5</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="changedetection dgtlmoon/changedetection.io:latest changedetection.io news.ycombinator.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/changedetection.html">changedetection</a> <span class="release">0.71.5</span></th><td role="cell" data-label="Time" class="num">0:03</td><td role="cell" data-label="Contacts" class="host">changedetection.io</td><td role="cell" data-label="Why" class="prose">Checks for new versions, sends anonymous statistics and watches the changelog by default.</td><td role="cell" data-label="Since">0.51.4 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:03</td><td role="cell" data-label="Contacts" class="host">news.ycombinator.com</td><td role="cell" data-label="Why" class="prose">Checks Hacker News for changes because a default example watch monitors it.</td><td role="cell" data-label="Since">0.51.4 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="dashy lissy93/dashy:latest raw.githubusercontent.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/dashy.html">dashy</a> <span class="release">4.11.0</span></th><td role="cell" data-label="Time" class="num">0:01</td><td role="cell" data-label="Contacts" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Checks for a newer Dashy version on GitHub.</td><td role="cell" data-label="Since">4.10.10 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="directus directus/directus:latest registry.npmjs.org telemetry.directus.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/directus.html">directus</a> <span class="release">12.8.0</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">registry.npmjs.org</td><td role="cell" data-label="Why" class="prose">Checks the npm registry for a newer Directus release.</td><td role="cell" data-label="Since">11.14.0 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:21</td><td role="cell" data-label="Contacts" class="host">telemetry.directus.com</td><td role="cell" data-label="Why" class="prose">Reports Directus installation details and aggregate usage statistics.</td><td role="cell" data-label="Since">12.6.0</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="duplicati duplicati/duplicati:latest updates.duplicati.com usage-reporter.duplicati.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/duplicati.html">duplicati</a> <span class="release">2.4.1.2</span></th><td role="cell" data-label="Time" class="num">1:06</td><td role="cell" data-label="Contacts" class="host">updates.duplicati.com</td><td role="cell" data-label="Why" class="prose">Checks for a newer Duplicati release.</td><td role="cell" data-label="Since">2.2.0.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">5:24</td><td role="cell" data-label="Contacts" class="host">usage-reporter.duplicati.com</td><td role="cell" data-label="Why" class="prose">Sends anonymous usage statistics to the Duplicati project.</td><td role="cell" data-label="Since">2.2.0.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="emby lscr.io/linuxserver/emby:latest api.github.com embydata.com www.mb3admin.com api.ipify.org">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="4"><a href="image/emby.html">emby</a> <span class="release">4.10.3.0-ls315</span></th><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Contacts" class="host">api.github.com</td><td role="cell" data-label="Why" class="prose">Checks the Emby release list on GitHub for a newer server version.</td><td role="cell" data-label="Since">4.10.3.0-ls314 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Contacts" class="host">embydata.com</td><td role="cell" data-label="Why" class="prose">Probably downloads plugin updates.</td><td role="cell" data-label="Since">4.10.3.0-ls314 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Contacts" class="host">www.mb3admin.com</td><td role="cell" data-label="Why" class="prose">Fetches the Emby plugin catalog to check installed plugins for updates.</td><td role="cell" data-label="Since">4.10.3.0-ls314 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:07</td><td role="cell" data-label="Contacts" class="host">api.ipify.org</td><td role="cell" data-label="Why" class="prose">Looks up the public IP address of the server so Emby apps can connect remotely.</td><td role="cell" data-label="Since">4.10.3.0-ls314 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="ghost ghost:6 www.gravatar.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/ghost.html">ghost</a> <span class="release">6.85.2-bookworm</span></th><td role="cell" data-label="Time" class="num">0:01</td><td role="cell" data-label="Contacts" class="host">www.gravatar.com</td><td role="cell" data-label="Why" class="prose">Checks whether a staff user&#x27;s email address has a Gravatar profile picture.</td><td role="cell" data-label="Since">6.10.3-bookworm or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="grafana grafana/grafana:latest grafana.com storage.googleapis.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/grafana.html">grafana</a> <span class="release">13.4.1</span></th><td role="cell" data-label="Time" class="num">0:30</td><td role="cell" data-label="Contacts" class="host">grafana.com</td><td role="cell" data-label="Why" class="prose">Checks for Grafana and plugin updates, fetches signing keys and finds default plugins.</td><td role="cell" data-label="Since">12.3.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:32</td><td role="cell" data-label="Contacts" class="host">storage.googleapis.com</td><td role="cell" data-label="Why" class="prose">Downloads plugin files for Grafana&#x27;s automatic plugin installs and updates.</td><td role="cell" data-label="Since">12.3.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="heimdall lscr.io/linuxserver/heimdall:latest appslist.heimdall.site">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/heimdall.html">heimdall</a> <span class="release">v2.8.10-ls380</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">appslist.heimdall.site</td><td role="cell" data-label="Why" class="prose">Downloads the list of supported apps that Heimdall offers when you add a tile.</td><td role="cell" data-label="Since">v2.8.8-ls379 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="homarr ghcr.io/homarr-labs/homarr:latest hog.homarr.dev api.github.com data.jsdelivr.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="3"><a href="image/homarr.html">homarr</a> <span class="release">image of 2026-12-19</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">hog.homarr.dev</td><td role="cell" data-label="Why" class="prose">Sends anonymous usage statistics to the PostHog server of Homarr.</td><td role="cell" data-label="Since">image of 2026-12-19 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Contacts" class="host">api.github.com</td><td role="cell" data-label="Why" class="prose">Downloads lists of available icons for the icon picker.</td><td role="cell" data-label="Since">image of 2026-12-19 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Contacts" class="host">data.jsdelivr.com</td><td role="cell" data-label="Why" class="prose">Downloads lists of Papirus and Homelab SVG icons for the icon picker.</td><td role="cell" data-label="Since">image of 2026-12-19 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="home-assistant ghcr.io/home-assistant/home-assistant:stable alerts.home-assistant.io data-v2.hacs.xyz">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/home-assistant.html">home-assistant</a> <span class="release">2026.12.4</span></th><td role="cell" data-label="Time" class="num">0:07</td><td role="cell" data-label="Contacts" class="host">alerts.home-assistant.io</td><td role="cell" data-label="Why" class="prose">Fetches Home Assistant integration alerts and creates Repairs issues for relevant ones.</td><td role="cell" data-label="Since">2025.12.4 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:07</td><td role="cell" data-label="Contacts" class="host">data-v2.hacs.xyz</td><td role="cell" data-label="Why" class="prose">Downloads the Marketplace catalog of community repositories, including removed and critical repository lists.</td><td role="cell" data-label="Since">2026.11.0</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="homebox ghcr.io/sysadminsmedia/homebox:latest api.github.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/homebox.html">homebox</a> <span class="release">0.27.1</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">api.github.com</td><td role="cell" data-label="Why" class="prose">Checks for a newer Homebox release.</td><td role="cell" data-label="Since">0.27.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="homebridge homebridge/homebridge:latest registry.npmjs.org raw.githubusercontent.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/homebridge.html">homebridge</a> <span class="release">2027-01-02</span></th><td role="cell" data-label="Time" class="num">0:01</td><td role="cell" data-label="Contacts" class="host">registry.npmjs.org</td><td role="cell" data-label="Why" class="prose">Installs Homebridge and the plugins you listed from the npm registry.</td><td role="cell" data-label="Since">2026-12-22 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:12</td><td role="cell" data-label="Contacts" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Downloads the list of Homebridge plugins with their icons.</td><td role="cell" data-label="Since">2026-12-22 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="influxdb influxdb:2 telemetry.influxdata.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/influxdb.html">influxdb</a> <span class="release">2.10.3</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">telemetry.influxdata.com</td><td role="cell" data-label="Why" class="prose">Reports InfluxDB usage and operational metrics to InfluxData.</td><td role="cell" data-label="Since">2.8.0 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="jellyfin jellyfin/jellyfin:latest repo.jellyfin.org ams1.mirror.jellyfin.org">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/jellyfin.html">jellyfin</a> <span class="release">12.4</span></th><td role="cell" data-label="Time" class="num">0:13</td><td role="cell" data-label="Contacts" class="host">repo.jellyfin.org</td><td role="cell" data-label="Why" class="prose">Checks the official plugin catalog for updates to installed plugins.</td><td role="cell" data-label="Since">10.11.5 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:14</td><td role="cell" data-label="Contacts" class="host">ams1.mirror.jellyfin.org</td><td role="cell" data-label="Why" class="prose">Downloads the official plugin catalog from a Jellyfin mirror to check for updates.</td><td role="cell" data-label="Since">10.11.5 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="jenkins jenkins/jenkins:lts-jdk21 updates.jenkins.io mirrors.updates.jenkins.io westeurope.cloudflare.jenkins.io">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="3"><a href="image/jenkins.html">jenkins</a> <span class="release">2.580.3</span></th><td role="cell" data-label="Time" class="num">0:11</td><td role="cell" data-label="Contacts" class="host">updates.jenkins.io</td><td role="cell" data-label="Why" class="prose">Downloads the list of available plugins and Jenkins versions from the Jenkins Update Center.</td><td role="cell" data-label="Since">2.580.3 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:12</td><td role="cell" data-label="Contacts" class="host">mirrors.updates.jenkins.io</td><td role="cell" data-label="Why" class="prose">Downloads the list of available plugins and Jenkins versions from the Jenkins Update Center.</td><td role="cell" data-label="Since">2.580.3 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:13</td><td role="cell" data-label="Contacts" class="host">westeurope.cloudflare.jenkins.io</td><td role="cell" data-label="Why" class="prose">Downloads the list of available plugins and Jenkins versions from the Jenkins Update Center.</td><td role="cell" data-label="Since">2.580.3 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="joplin joplin/server:latest pool.ntp.org">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/joplin.html">joplin</a> <span class="release">3.8.2</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">pool.ntp.org</td><td role="cell" data-label="Why" class="prose">Checks the server clock against an internet time server.</td><td role="cell" data-label="Since">3.8.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="karakeep ghcr.io/karakeep-app/karakeep:release raw.githubusercontent.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/karakeep.html">karakeep</a> <span class="release">image of 2026-12-06</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Downloads ad blocking filter lists for the built in page crawler.</td><td role="cell" data-label="Since">image of 2026-12-06 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="kavita jvmilazz0/kavita:latest raw.githubusercontent.com api.github.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/kavita.html">kavita</a> <span class="release">0.9.2.0</span></th><td role="cell" data-label="Time" class="num">1:23</td><td role="cell" data-label="Contacts" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Downloads customizable email templates from Kavita&#x27;s email template repository.</td><td role="cell" data-label="Since">0.8.8 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">1:39</td><td role="cell" data-label="Contacts" class="host">api.github.com</td><td role="cell" data-label="Why" class="prose">Checks for a newer stable Kavita release and fetches release details.</td><td role="cell" data-label="Since">0.8.8 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="keycloak quay.io/keycloak/keycloak:latest config-endpoint.liquibase.com config.liquibase.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/keycloak.html">keycloak</a> <span class="release">26.8.4</span></th><td role="cell" data-label="Time" class="num">0:48</td><td role="cell" data-label="Contacts" class="host">config-endpoint.liquibase.com</td><td role="cell" data-label="Why" class="prose">Fetches the usage analytics settings of Liquibase, the library Keycloak uses to create and update its database.</td><td role="cell" data-label="Since">26.4.0</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:48</td><td role="cell" data-label="Contacts" class="host">config.liquibase.com</td><td role="cell" data-label="Why" class="prose">Fetches the usage analytics settings of Liquibase, the library Keycloak uses to create and update its database.</td><td role="cell" data-label="Since">26.4.0</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="libretranslate libretranslate/libretranslate:latest argos-net.com raw.githubusercontent.com github.com release-assets.githubusercontent.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="4"><a href="image/libretranslate.html">libretranslate</a> <span class="release">image of 2026-12-26</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">argos-net.com</td><td role="cell" data-label="Why" class="prose">Downloads the translation models for the languages you enabled.</td><td role="cell" data-label="Since">v1.8.3 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Downloads the Argos package index, which lists the available translation models.</td><td role="cell" data-label="Since">v1.8.3 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:06</td><td role="cell" data-label="Contacts" class="host">github.com</td><td role="cell" data-label="Why" class="prose">Downloads the MiniSBD models that split text into sentences.</td><td role="cell" data-label="Since">v1.9.5</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:06</td><td role="cell" data-label="Contacts" class="host">release-assets.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Downloads the MiniSBD models that split text into sentences.</td><td role="cell" data-label="Since">v1.9.5</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="lidarr lscr.io/linuxserver/lidarr:latest lidarr.servarr.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/lidarr.html">lidarr</a> <span class="release">3.1.6.5079-ls55</span></th><td role="cell" data-label="Time" class="num">0:03</td><td role="cell" data-label="Contacts" class="host">lidarr.servarr.com</td><td role="cell" data-label="Why" class="prose">Runs health checks that fetch project notices, compare the clock and look for updates.</td><td role="cell" data-label="Since">3.1.6.5079-ls54 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="litellm ghcr.io/berriai/litellm:main-stable raw.githubusercontent.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/litellm.html">litellm</a> <span class="release">image of 2026-12-29</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Downloads the current list of model prices and context sizes from LiteLLM&#x27;s GitHub repository.</td><td role="cell" data-label="Since">image of 2026-12-25 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="localai localai/localai:latest github.com raw.githubusercontent.com release-assets.githubusercontent.com huggingface.co us.aws.cdn.hf.co cdn-lfs-us-1.hf.co">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="6"><a href="image/localai.html">localai</a> <span class="release">v5.3.1</span></th><td role="cell" data-label="Time" class="num">0:03</td><td role="cell" data-label="Contacts" class="host">github.com</td><td role="cell" data-label="Why" class="prose">Downloads the official list of LocalAI add-ons.</td><td role="cell" data-label="Since">v5.3.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Downloads the official LocalAI lists of backends, models and plugins.</td><td role="cell" data-label="Since">v5.3.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">release-assets.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Downloads the official list of LocalAI add-ons.</td><td role="cell" data-label="Since">v5.3.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:12</td><td role="cell" data-label="Contacts" class="host">huggingface.co</td><td role="cell" data-label="Why" class="prose">Reads the sizes and headers of model files in its list to estimate how much memory they need.</td><td role="cell" data-label="Since">v5.3.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:12</td><td role="cell" data-label="Contacts" class="host">us.aws.cdn.hf.co</td><td role="cell" data-label="Why" class="prose">Reads the sizes and headers of model files in its list to estimate how much memory they need.</td><td role="cell" data-label="Since">v5.3.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">1:42</td><td role="cell" data-label="Contacts" class="host">cdn-lfs-us-1.hf.co</td><td role="cell" data-label="Why" class="prose">Reads the sizes and headers of model files in its list to estimate how much memory they need.</td><td role="cell" data-label="Since">v5.3.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="mattermost mattermost/mattermost-team-edition:latest notices.mattermost.com securityupdatecheck.mattermost.com stun.global.calls.mattermost.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="3"><a href="image/mattermost.html">mattermost</a> <span class="release">12.2.1</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">notices.mattermost.com</td><td role="cell" data-label="Why" class="prose">Fetches product notices, checks for security bulletins, and finds the server&#x27;s public address for calls.</td><td role="cell" data-label="Since">12.2.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">securityupdatecheck.mattermost.com</td><td role="cell" data-label="Why" class="prose">Fetches product notices, checks for security bulletins, and finds the server&#x27;s public address for calls.</td><td role="cell" data-label="Since">12.2.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:31</td><td role="cell" data-label="Contacts" class="host">stun.global.calls.mattermost.com</td><td role="cell" data-label="Why" class="prose">Fetches product notices, checks for security bulletins, and finds the server&#x27;s public address for calls.</td><td role="cell" data-label="Since">12.2.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="meilisearch getmeili/meilisearch:latest telemetry.meilisearch.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/meilisearch.html">meilisearch</a> <span class="release">v1.60.2</span></th><td role="cell" data-label="Time" class="num">0:01</td><td role="cell" data-label="Contacts" class="host">telemetry.meilisearch.com</td><td role="cell" data-label="Why" class="prose">Reports first launches and regular usage, system and performance statistics to Meilisearch.</td><td role="cell" data-label="Since">v1.31.0 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="mylar3 lscr.io/linuxserver/mylar3:latest api.github.com talkhard.notaninja.party">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/mylar3.html">mylar3</a> <span class="release">v0.11.0-ls287</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">api.github.com</td><td role="cell" data-label="Why" class="prose">Looks up the name of the installed Mylar3 release.</td><td role="cell" data-label="Since">v0.11.0-ls286 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">talkhard.notaninja.party</td><td role="cell" data-label="Why" class="prose">Downloads the weekly list of new comic releases.</td><td role="cell" data-label="Since">v0.11.0-ls286 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="n8n n8nio/n8n:latest ph.n8n.io telemetry.n8n.io api.n8n.io">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="3"><a href="image/n8n.html">n8n</a> <span class="release">3.7.9</span></th><td role="cell" data-label="Time" class="num">0:11</td><td role="cell" data-label="Contacts" class="host">ph.n8n.io</td><td role="cell" data-label="Why" class="prose">Checks feature flags with PostHog and can send product analytics.</td><td role="cell" data-label="Since">2.18.0</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:12</td><td role="cell" data-label="Contacts" class="host">telemetry.n8n.io</td><td role="cell" data-label="Why" class="prose">Sends n8n diagnostic and usage telemetry through RudderStack, including instance starts.</td><td role="cell" data-label="Since">2.2.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:14</td><td role="cell" data-label="Contacts" class="host">api.n8n.io</td><td role="cell" data-label="Why" class="prose">Fetches the MCP server list, workflow templates, version information and verified community node catalogs.</td><td role="cell" data-label="Since">2.22.0</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="navidrome deluan/navidrome:latest www.navidrome.org">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/navidrome.html">navidrome</a> <span class="release">0.66.0</span></th><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Contacts" class="host">www.navidrome.org</td><td role="cell" data-label="Why" class="prose">Downloads the list of background images for the login page.</td><td role="cell" data-label="Since">0.59.0 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="neo4j neo4j:latest udc.neo4j.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/neo4j.html">neo4j</a> <span class="release">2026.11.0-community-trixie</span></th><td role="cell" data-label="Time" class="num">10:26</td><td role="cell" data-label="Contacts" class="host">udc.neo4j.com</td><td role="cell" data-label="Why" class="prose">Sends a usage data report to Neo4j.</td><td role="cell" data-label="Since">2026.11.0-community-trixie or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="netdata netdata/netdata:latest agent-events.netdata.cloud">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/netdata.html">netdata</a> <span class="release">v2.13.0-857-nightly</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">agent-events.netdata.cloud</td><td role="cell" data-label="Why" class="prose">Reports Netdata Agent starts, previous shutdowns and crashes to Netdata.</td><td role="cell" data-label="Since">2.3.1</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="nginx-proxy-manager jc21/nginx-proxy-manager:latest ip-ranges.amazonaws.com www.cloudflare.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/nginx-proxy-manager.html">nginx-proxy-manager</a> <span class="release">2.17.1</span></th><td role="cell" data-label="Time" class="num">0:10</td><td role="cell" data-label="Contacts" class="host">ip-ranges.amazonaws.com</td><td role="cell" data-label="Why" class="prose">Downloads CloudFront IP ranges for Nginx&#x27;s trusted proxy and real IP settings.</td><td role="cell" data-label="Since">2.13.5 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:11</td><td role="cell" data-label="Contacts" class="host">www.cloudflare.com</td><td role="cell" data-label="Why" class="prose">Downloads Cloudflare IP ranges for Nginx&#x27;s trusted proxy and real IP settings.</td><td role="cell" data-label="Since">2.13.5 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="nocodb nocodb/nocodb:latest telemetry.nocodb.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/nocodb.html">nocodb</a> <span class="release">2026.12.0</span></th><td role="cell" data-label="Time" class="num">1:20</td><td role="cell" data-label="Contacts" class="host">telemetry.nocodb.com</td><td role="cell" data-label="Why" class="prose">Sends anonymous usage data to the NocoDB project.</td><td role="cell" data-label="Since">0.265.1 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="openhab openhab/openhab:latest community.openhab.org">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/openhab.html">openhab</a> <span class="release">5.3.0</span></th><td role="cell" data-label="Time" class="num">0:42</td><td role="cell" data-label="Contacts" class="host">community.openhab.org</td><td role="cell" data-label="Why" class="prose">Downloads the list of community add-ons from the openHAB Community Marketplace.</td><td role="cell" data-label="Since">5.3.0 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="photoprism photoprism/photoprism:latest my.photoprism.app">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/photoprism.html">photoprism</a> <span class="release">261223</span></th><td role="cell" data-label="Time" class="num">0:08</td><td role="cell" data-label="Contacts" class="host">my.photoprism.app</td><td role="cell" data-label="Why" class="prose">Requests or renews the PhotoPrism API key used for maps and place names.</td><td role="cell" data-label="Since">251130 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="pihole pihole/pihole:latest raw.githubusercontent.com api.github.com github.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="3"><a href="image/pihole.html">pihole</a> <span class="release">2026.12.0</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Downloads StevenBlack&#x27;s Unified Hosts List, the default Pi-hole blocking list.</td><td role="cell" data-label="Since">2025.11.1 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:09</td><td role="cell" data-label="Contacts" class="host">api.github.com</td><td role="cell" data-label="Why" class="prose">Checks for newer Pi-hole Core, web interface, FTL and Docker releases.</td><td role="cell" data-label="Since">2025.11.1 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:09</td><td role="cell" data-label="Contacts" class="host">github.com</td><td role="cell" data-label="Why" class="prose">Fetches Git reference hashes to compare Pi-hole Core, web and FTL versions.</td><td role="cell" data-label="Since">2025.11.1 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="pocket-id ghcr.io/pocket-id/pocket-id:v3 analytics.pocket-id.org c-mds.fidoalliance.org">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/pocket-id.html">pocket-id</a> <span class="release">3.6.0</span></th><td role="cell" data-label="Time" class="num">0:01</td><td role="cell" data-label="Contacts" class="host">analytics.pocket-id.org</td><td role="cell" data-label="Why" class="prose">Sends an anonymous sign of life, so that the project can count running instances.</td><td role="cell" data-label="Since">3.4.0 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:01</td><td role="cell" data-label="Contacts" class="host">c-mds.fidoalliance.org</td><td role="cell" data-label="Why" class="prose">Downloads names and icons of passkey providers from the FIDO Alliance.</td><td role="cell" data-label="Since">3.4.0 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="portainer portainer/portainer-ce:latest portainer-io-assets.sfo2.digitaloceanspaces.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/portainer.html">portainer</a> <span class="release">2.45.6</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">portainer-io-assets.sfo2.digitaloceanspaces.com</td><td role="cell" data-label="Why" class="prose">Downloads the message of the day that Portainer shows in its interface.</td><td role="cell" data-label="Since">2.41.0</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="prowlarr lscr.io/linuxserver/prowlarr:latest indexers.prowlarr.com prowlarr.servarr.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/prowlarr.html">prowlarr</a> <span class="release">3.2.1.5871-ls175</span></th><td role="cell" data-label="Time" class="num">0:03</td><td role="cell" data-label="Contacts" class="host">indexers.prowlarr.com</td><td role="cell" data-label="Why" class="prose">Downloads Prowlarr&#x27;s official indexer definitions and updates the local copies.</td><td role="cell" data-label="Since">2.3.0.5236-ls134 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:03</td><td role="cell" data-label="Contacts" class="host">prowlarr.servarr.com</td><td role="cell" data-label="Why" class="prose">Fetches health notifications, checks the system clock and may check for Prowlarr updates.</td><td role="cell" data-label="Since">2.3.0.5236-ls134 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="qdrant qdrant/qdrant:latest telemetry.qdrant.io">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/qdrant.html">qdrant</a> <span class="release">v1.21.0</span></th><td role="cell" data-label="Time" class="num">0:01</td><td role="cell" data-label="Contacts" class="host">telemetry.qdrant.io</td><td role="cell" data-label="Why" class="prose">Sends anonymized Qdrant usage statistics to the Qdrant team.</td><td role="cell" data-label="Since">v1.16.3 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="radarr lscr.io/linuxserver/radarr:latest radarr.servarr.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/radarr.html">radarr</a> <span class="release">7.1.2.11103-ls333</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">radarr.servarr.com</td><td role="cell" data-label="Why" class="prose">Fetches health notifications, checks the system clock and may check for Radarr updates.</td><td role="cell" data-label="Since">6.0.4.10291-ls289 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="rsshub diygod/rsshub:latest registry.npmjs.org">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/rsshub.html">rsshub</a> <span class="release">image of 2027-01-02</span></th><td role="cell" data-label="Time" class="num">0:00</td><td role="cell" data-label="Contacts" class="host">registry.npmjs.org</td><td role="cell" data-label="Why" class="prose">Checks for a newer version of npm, the tool that starts RSSHub.</td><td role="cell" data-label="Since">image of 2026-12-26 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="rustfs rustfs/rustfs:latest version.rustfs.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/rustfs.html">rustfs</a> <span class="release">v1.1.0</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">version.rustfs.com</td><td role="cell" data-label="Why" class="prose">Checks for a newer RustFS release.</td><td role="cell" data-label="Since">v1.1.0 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="searxng searxng/searxng:latest cdn.jsdelivr.net">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/searxng.html">searxng</a> <span class="release">2027.1.2-010a6fd67</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">cdn.jsdelivr.net</td><td role="cell" data-label="Why" class="prose">Downloads ClearURLs rules that remove tracking parameters from search result links.</td><td role="cell" data-label="Since">after 2026.9.1-248e37991</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="seerr ghcr.io/seerr-team/seerr:latest registry.npmjs.org">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/seerr.html">seerr</a> <span class="release">v3.5.2</span></th><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Contacts" class="host">registry.npmjs.org</td><td role="cell" data-label="Why" class="prose">Checks for a newer version of npm, the tool that starts Seerr.</td><td role="cell" data-label="Since">v3.0.0</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="siyuan b3log/siyuan:latest siyuan-sync.b3logfile.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/siyuan.html">siyuan</a> <span class="release">v3.9.1</span></th><td role="cell" data-label="Time" class="num">0:43</td><td role="cell" data-label="Contacts" class="host">siyuan-sync.b3logfile.com</td><td role="cell" data-label="Why" class="prose">Asks the SiYuan cloud server for the latest version information.</td><td role="cell" data-label="Since">v3.5.1 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="sonarr lscr.io/linuxserver/sonarr:latest services.sonarr.tv">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/sonarr.html">sonarr</a> <span class="release">4.0.20.3014-ls12</span></th><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">services.sonarr.tv</td><td role="cell" data-label="Why" class="prose">Fetches health notifications, checks the system clock and may check for Sonarr updates.</td><td role="cell" data-label="Since">4.0.16.2944-ls300 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="tandoor vabene1111/recipes:latest raw.githubusercontent.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/tandoor.html">tandoor</a> <span class="release">2.7.12</span></th><td role="cell" data-label="Time" class="num">0:12</td><td role="cell" data-label="Contacts" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Why" class="prose">Downloads a public list of AI model prices for the bundled LiteLLM library.</td><td role="cell" data-label="Since">2.7.12 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="tautulli ghcr.io/tautulli/tautulli:latest api.github.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/tautulli.html">tautulli</a> <span class="release">image of 2026-12-08</span></th><td role="cell" data-label="Time" class="num">0:14</td><td role="cell" data-label="Contacts" class="host">api.github.com</td><td role="cell" data-label="Why" class="prose">Checks GitHub for a newer Tautulli version.</td><td role="cell" data-label="Since">v2.16.0 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="thelounge ghcr.io/thelounge/thelounge:latest api.github.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/thelounge.html">thelounge</a> <span class="release">4.5.2</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">api.github.com</td><td role="cell" data-label="Why" class="prose">Checks for a newer release of The Lounge.</td><td role="cell" data-label="Since">4.5.2 or before</td><td role="cell" data-label="Turn off">no setting found</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="traefik traefik:latest update.traefik.io api.github.com">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/traefik.html">traefik</a> <span class="release">v3.8.3</span></th><td role="cell" data-label="Time" class="num">10:03</td><td role="cell" data-label="Contacts" class="host">update.traefik.io</td><td role="cell" data-label="Why" class="prose">Checks for a newer Traefik release.</td><td role="cell" data-label="Since">v3.6.5 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">10:04</td><td role="cell" data-label="Contacts" class="host">api.github.com</td><td role="cell" data-label="Why" class="prose">Fetches the Traefik release list after update.traefik.io redirects the version check.</td><td role="cell" data-label="Since">v3.6.5 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="umami ghcr.io/umami-software/umami:latest checkpoint.prisma.io">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/umami.html">umami</a> <span class="release">image of 2027-01-01</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">checkpoint.prisma.io</td><td role="cell" data-label="Why" class="prose">Checks for a newer Prisma release and sends Prisma usage data.</td><td role="cell" data-label="Since">image of 2026-12-02 or before</td><td role="cell" data-label="Turn off">environment</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="wyoming-piper rhasspy/wyoming-piper:latest huggingface.co us.aws.cdn.hf.co">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="2"><a href="image/wyoming-piper.html">wyoming-piper</a> <span class="release">2.5.7</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">huggingface.co</td><td role="cell" data-label="Why" class="prose">Downloads the text-to-speech voice chosen with --voice.</td><td role="cell" data-label="Since">2.5.7 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">us.aws.cdn.hf.co</td><td role="cell" data-label="Why" class="prose">Downloads the text-to-speech voice chosen with --voice.</td><td role="cell" data-label="Since">2.5.7 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="somebody" data-words="wyoming-whisper rhasspy/wyoming-whisper:latest huggingface.co cas-server.xethub.hf.co us.aws.cdn.hf.co">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="3"><a href="image/wyoming-whisper.html">wyoming-whisper</a> <span class="release">3.13.0</span></th><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Contacts" class="host">huggingface.co</td><td role="cell" data-label="Why" class="prose">Downloads the speech-to-text model chosen with --model.</td><td role="cell" data-label="Since">3.13.0 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:03</td><td role="cell" data-label="Contacts" class="host">cas-server.xethub.hf.co</td><td role="cell" data-label="Why" class="prose">Downloads the speech-to-text model chosen with --model.</td><td role="cell" data-label="Since">3.13.0 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Contacts" class="host">us.aws.cdn.hf.co</td><td role="cell" data-label="Why" class="prose">Downloads the speech-to-text model chosen with --model.</td><td role="cell" data-label="Since">3.13.0 or before</td><td role="cell" data-label="Turn off">by hand</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="actual actualbudget/actual-server:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/actual.html">actual</a> <span class="release">27.1.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="adguard-home adguard/adguardhome:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/adguard-home.html">adguard-home</a> <span class="release">v1.0.3</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="adminer adminer:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/adminer.html">adminer</a> <span class="release">6.3.4</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="airsonic-advanced lscr.io/linuxserver/airsonic-advanced:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/airsonic-advanced.html">airsonic-advanced</a> <span class="release">11.1.4-ls201</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="alertmanager quay.io/prometheus/alertmanager:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/alertmanager.html">alertmanager</a> <span class="release">v0.35.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="alist xhofe/alist:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/alist.html">alist</a> <span class="release">v3.71.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="answer apache/answer:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/answer.html">answer</a> <span class="release">2.0.4</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="artemis apache/artemis:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/artemis.html">artemis</a> <span class="release">2.58.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="audiobookshelf ghcr.io/advplyr/audiobookshelf:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/audiobookshelf.html">audiobookshelf</a> <span class="release">3.0.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="babybuddy lscr.io/linuxserver/babybuddy:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/babybuddy.html">babybuddy</a> <span class="release">v2.11.0-ls266</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="caddy caddy:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/caddy.html">caddy</a> <span class="release">v2.11.9</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="calibre-web lscr.io/linuxserver/calibre-web:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/calibre-web.html">calibre-web</a> <span class="release">0.6.28-ls417</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="chroma chromadb/chroma:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/chroma.html">chroma</a> <span class="release">image of 2026-05-05</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="clickhouse clickhouse/clickhouse-server:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/clickhouse.html">clickhouse</a> <span class="release">26.12.15.4</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="code-server lscr.io/linuxserver/code-server:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/code-server.html">code-server</a> <span class="release">4.151.0-ls387</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="couchdb couchdb:3">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/couchdb.html">couchdb</a> <span class="release">3.5.4</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3">Looked up in DNS only: localhost.</td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="dokuwiki lscr.io/linuxserver/dokuwiki:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/dokuwiki.html">dokuwiki</a> <span class="release">2026-07-14d-ls343</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="domoticz domoticz/domoticz:stable">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/domoticz.html">domoticz</a> <span class="release">2027.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="drawio jgraph/drawio:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/drawio.html">drawio</a> <span class="release">33.0.9</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="drupal drupal:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/drupal.html">drupal</a> <span class="release">12.0.1-php8.5-apache-trixie</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="esphome ghcr.io/esphome/esphome:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/esphome.html">esphome</a> <span class="release">2026.12.3</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="filebrowser filebrowser/filebrowser:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/filebrowser.html">filebrowser</a> <span class="release">2.63.23</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="firefly-iii fireflyiii/core:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/firefly-iii.html">firefly-iii</a> <span class="release">v6.7.25</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="forgejo codeberg.org/forgejo/forgejo:15">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/forgejo.html">forgejo</a> <span class="release">15.0.15</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="freshrss freshrss/freshrss:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/freshrss.html">freshrss</a> <span class="release">1.31.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="gitea gitea/gitea:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/gitea.html">gitea</a> <span class="release">29.0.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="glances nicolargo/glances:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/glances.html">glances</a> <span class="release">v5.0.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="gogs gogs/gogs:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/gogs.html">gogs</a> <span class="release">0.14.4</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="gotenberg gotenberg/gotenberg:9">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/gotenberg.html">gotenberg</a> <span class="release">9.19.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="gotify gotify/server:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/gotify.html">gotify</a> <span class="release">3.2.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="homepage ghcr.io/gethomepage/homepage:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/homepage.html">homepage</a> <span class="release">v2.11.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="homer b4bz/homer:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/homer.html">homer</a> <span class="release">v26.12.4</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="immich-machine-learning ghcr.io/immich-app/immich-machine-learning:v4.0.1">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/immich-machine-learning.html">immich-machine-learning</a> <span class="release">v4.0.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="it-tools corentinth/it-tools:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/it-tools.html">it-tools</a> <span class="release">2024.10.22-7ca5933</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="jellyseerr fallenbagel/jellyseerr:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/jellyseerr.html">jellyseerr</a> <span class="release">2.7.3-deprecated</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="kafka apache/kafka:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/kafka.html">kafka</a> <span class="release">4.4.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="kanboard kanboard/kanboard:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/kanboard.html">kanboard</a> <span class="release">v1.2.60</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="komga gotson/komga:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/komga.html">komga</a> <span class="release">1.30.3</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="langfuse langfuse/langfuse:2">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/langfuse.html">langfuse</a> <span class="release">2.95.11</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="librespeed lscr.io/linuxserver/librespeed:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/librespeed.html">librespeed</a> <span class="release">v6.3.3-ls310</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="linkding sissbruecker/linkding:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/linkding.html">linkding</a> <span class="release">1.47.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="lldap lldap/lldap:stable">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/lldap.html">lldap</a> <span class="release">v0.6.4-alpine</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="loki grafana/loki:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/loki.html">loki</a> <span class="release">3.7.11</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="lychee lscr.io/linuxserver/lychee:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/lychee.html">lychee</a> <span class="release">v8.0.1-ls99</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="mariadb mariadb:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/mariadb.html">mariadb</a> <span class="release">13.1.2</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="matomo matomo:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/matomo.html">matomo</a> <span class="release">6.0.1-apache</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="mealie ghcr.io/mealie-recipes/mealie:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/mealie.html">mealie</a> <span class="release">v3.33.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="memcached memcached:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/memcached.html">memcached</a> <span class="release">1.6.47</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="memos neosmemo/memos:stable">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/memos.html">memos</a> <span class="release">26.11.3</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="metabase metabase/metabase:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/metabase.html">metabase</a> <span class="release">v0.66.4.5</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="miniflux miniflux/miniflux:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/miniflux.html">miniflux</a> <span class="release">2.3.7</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="mongo mongo:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/mongo.html">mongo</a> <span class="release">9.0.9</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="mosquitto eclipse-mosquitto:2">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/mosquitto.html">mosquitto</a> <span class="release">2.1.4</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="mysql mysql:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/mysql.html">mysql</a> <span class="release">26.10.0.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="nats nats:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/nats.html">nats</a> <span class="release">2.15.4-scratch</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="nextcloud nextcloud:stable">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/nextcloud.html">nextcloud</a> <span class="release">35.0.4-apache</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="nginx lscr.io/linuxserver/nginx:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/nginx.html">nginx</a> <span class="release">1.30.9-r0-ls393</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="node-red nodered/node-red:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/node-red.html">node-red</a> <span class="release">5.0.12</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="ntfy binwiederhier/ntfy:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/ntfy.html">ntfy</a> <span class="release">2.41.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="opensearch opensearchproject/opensearch:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/opensearch.html">opensearch</a> <span class="release">3.10.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="paperless-ngx ghcr.io/paperless-ngx/paperless-ngx:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/paperless-ngx.html">paperless-ngx</a> <span class="release">3.6.3</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="passbolt passbolt/passbolt:latest-ce">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/passbolt.html">passbolt</a> <span class="release">image of 2026-12-17</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="pgadmin dpage/pgadmin4:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/pgadmin.html">pgadmin</a> <span class="release">9.20.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="phpmyadmin lscr.io/linuxserver/phpmyadmin:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/phpmyadmin.html">phpmyadmin</a> <span class="release">5.2.3-ls268</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="pigallery2 bpatrik/pigallery2:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/pigallery2.html">pigallery2</a> <span class="release">4.0.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="piwigo lscr.io/linuxserver/piwigo:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/piwigo.html">piwigo</a> <span class="release">17.0.0-ls375</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="plantuml plantuml/plantuml-server:jetty">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/plantuml.html">plantuml</a> <span class="release">v1.2026.10</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="postgres postgres:18">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/postgres.html">postgres</a> <span class="release">18.7</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="privatebin privatebin/nginx-fpm-alpine:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/privatebin.html">privatebin</a> <span class="release">2.1.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="prometheus prom/prometheus:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/prometheus.html">prometheus</a> <span class="release">v3.17.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="rabbitmq rabbitmq:4-management">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/rabbitmq.html">rabbitmq</a> <span class="release">4.4.2-management</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="redis redis:8">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/redis.html">redis</a> <span class="release">8.12.2</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="registry registry:3">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/registry.html">registry</a> <span class="release">3.1.5</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="seaweedfs chrislusf/seaweedfs:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/seaweedfs.html">seaweedfs</a> <span class="release">4.60</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="shaarli ghcr.io/shaarli/shaarli:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/shaarli.html">shaarli</a> <span class="release">image of 2026-12-31</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="solr solr:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/solr.html">solr</a> <span class="release">10.1.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="stirling-pdf stirlingtools/stirling-pdf:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/stirling-pdf.html">stirling-pdf</a> <span class="release">3.6.3</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="surrealdb surrealdb/surrealdb:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/surrealdb.html">surrealdb</a> <span class="release">v4.1.6</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="tika apache/tika:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/tika.html">tika</a> <span class="release">4.3.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="traccar traccar/traccar:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/traccar.html">traccar</a> <span class="release">6.18.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="trilium triliumnext/trilium:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/trilium.html">trilium</a> <span class="release">v0.109.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="uptime-kuma louislam/uptime-kuma:2">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/uptime-kuma.html">uptime-kuma</a> <span class="release">2.5.14</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="valkey valkey/valkey:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/valkey.html">valkey</a> <span class="release">9.2.2</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="vaultwarden vaultwarden/server:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/vaultwarden.html">vaultwarden</a> <span class="release">1.38.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="verdaccio verdaccio/verdaccio:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/verdaccio.html">verdaccio</a> <span class="release">7.2.1</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="victoriametrics victoriametrics/victoria-metrics:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/victoriametrics.html">victoriametrics</a> <span class="release">v1.159.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="wakapi ghcr.io/muety/wakapi:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/wakapi.html">wakapi</a> <span class="release">image of 2026-12-29</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="wallabag wallabag/wallabag:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/wallabag.html">wallabag</a> <span class="release">2.6.19</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="wiki-js ghcr.io/requarks/wiki:2">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/wiki-js.html">wiki-js</a> <span class="release">2, image of 2026-12-26</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="wordpress wordpress:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/wordpress.html">wordpress</a> <span class="release">7.2.0-apache</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="wyoming-openwakeword rhasspy/wyoming-openwakeword:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/wyoming-openwakeword.html">wyoming-openwakeword</a> <span class="release">2.1.0</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+<tbody role="rowgroup" data-kind="nobody" data-words="zitadel ghcr.io/zitadel/zitadel:latest">
+<tr role="row"><th role="rowheader" scope="rowgroup" rowspan="1"><a href="image/zitadel.html">zitadel</a> <span class="release">image of 2026-12-22</span></th><td role="cell" data-label="Time" class="num"></td><td role="cell" data-label="Contacts" class="nobody">nobody</td><td role="cell" data-label="Note" class="prose" colspan="3"></td></tr>
+</tbody>
+</table>
+<p>Contacts that need a set-up application, a user or more time are not seen.</p>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="feed.xml">Atom feed</a> <a href="api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>grafana 13.4.1 contacts | who-dialed</title>
+<link rel="canonical" href="grafana.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>grafana <span class="release">13.4.1</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+grafana+13.4.1&amp;body=Entry%3A+grafana+13.4.1%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:18.26%"></i><i class="mark" style="--at:18.86%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:30</td><td role="cell" data-label="Host" class="host">grafana.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">12.3.1 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:32</td><td role="cell" data-label="Host" class="host">storage.googleapis.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">12.3.1 or before</td></tr>
+</tbody>
+</table>
+<p>It opened TCP port 3000. Started with its default settings.</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>grafana.com</h3>
+<dl>
+<dt>Why</dt><dd>Checks for Grafana and plugin updates, fetches signing keys and finds default plugins.</dd>
+<dt>When</dt><dd>All start with Grafana. The Grafana version check repeats every 24 hours and the plugin check every 10 minutes.</dd>
+<dt>What is sent</dt><dd>Requests for versions, signing keys and plugin downloads. Plugin checks include plugin IDs and the Grafana version. Installs can include OS, architecture, edition and installation origin.</dd>
+<dt>Turn it off</dt><dd>Set all four: [plugins] preinstall_disabled=true and public_key_retrieval_disabled=true, plus [analytics] check_for_updates=false and check_for_plugin_updates=false. They control separate requests. <a href="https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/">Settings documentation</a><pre data-copy>GF_PLUGINS_PREINSTALL_DISABLED=true
+GF_PLUGINS_PUBLIC_KEY_RETRIEVAL_DISABLED=true
+GF_ANALYTICS_CHECK_FOR_UPDATES=false
+GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES=false</pre> We recorded 13.4.1 with these lines. It did not contact grafana.com.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/">Documentation</a> <a href="https://github.com/grafana/grafana/blob/v13.4.1/pkg/services/updatemanager/plugins.go#L183">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+grafana+13.4.1%2C+grafana.com&amp;body=Entry%3A+grafana+13.4.1%2C+grafana.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>storage.googleapis.com</h3>
+<dl>
+<dt>Why</dt><dd>Downloads plugin files for Grafana&#x27;s automatic plugin installs and updates.</dd>
+<dt>When</dt><dd>At startup, when a preinstalled plugin is missing or an unpinned one has an update. grafana.com redirects the download here.</dd>
+<dt>What is sent</dt><dd>A download request that names the plugin, its version and sometimes the platform. The initial request to Grafana includes compatibility and installation details.</dd>
+<dt>Turn it off</dt><dd>Set [plugins] preinstall_disabled=true or GF_PLUGINS_PREINSTALL_DISABLED=true. To keep preinstallation but stop automatic updates of existing preinstalled plugins, set preinstall_auto_update=false. <a href="https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/">Settings documentation</a><pre data-copy>GF_PLUGINS_PREINSTALL_DISABLED=true</pre> We recorded 13.4.1 with these lines. It did not contact storage.googleapis.com.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://grafana.com/docs/grafana/latest/administration/plugin-management/plugin-install/">Documentation</a> <a href="https://github.com/grafana/grafana/blob/v13.4.1/pkg/plugins/repo/client.go#L242">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+grafana+13.4.1%2C+storage.googleapis.com&amp;body=Entry%3A+grafana+13.4.1%2C+storage.googleapis.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">13.4.1</td><td role="cell" data-label="Released">2026-12-21</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">grafana.com, storage.googleapis.com</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">12.3.1</td><td role="cell" data-label="Released">2025-12-18</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">grafana.com, storage.googleapis.com</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>grafana/grafana:latest</code><br>Digest <code>sha256:5733544633c2af3000acf7cb689848aaa9a87f8562d15e3f27b3f0f1341263a7</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record grafana/grafana:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

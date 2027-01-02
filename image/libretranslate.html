@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>libretranslate 5c6668ebcb06 contacts | who-dialed</title>
+<link rel="canonical" href="libretranslate.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>libretranslate <span class="release">5c6668ebcb06</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-28, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+libretranslate+5c6668ebcb06&amp;body=Entry%3A+libretranslate+5c6668ebcb06%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:4.71%"></i><i class="mark" style="--at:4.71%"></i><i class="mark" style="--at:8.16%"></i><i class="mark" style="--at:8.16%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Host" class="host">argos-net.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">v1.8.3 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Host" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">v1.8.3 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:06</td><td role="cell" data-label="Host" class="host">github.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">v1.9.5</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:06</td><td role="cell" data-label="Host" class="host">release-assets.githubusercontent.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">v1.9.5</td></tr>
+</tbody>
+</table>
+<p>It opened TCP port 5000. Started with: LT_LOAD_ONLY=en,tr</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>argos-net.com</h3>
+<dl>
+<dt>Why</dt><dd>Downloads the translation models for the languages you enabled.</dd>
+<dt>When</dt><dd>At container start, if fewer than two language packages are installed or model updates are switched on.</dd>
+<dt>What is sent</dt><dd>A plain download request for each model file. The address names the language pair and model version. The User-Agent is &quot;ArgosTranslate&quot;.</dd>
+<dt>Turn it off</dt><dd>Keep /home/libretranslate/.local on a volume, so models download only once. Or build the image with --build-arg with_models=true. Leave LT_UPDATE_MODELS unset. <a href="https://docs.libretranslate.com/guides/build_from_sources/">Settings documentation</a></dd>
+<dt>Documented</dt><dd>Yes. <a href="https://docs.libretranslate.com/guides/build_from_sources/">Documentation</a> <a href="https://github.com/LibreTranslate/argos-translate/blob/v1.12.1/argostranslate/package.py#L301">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+libretranslate+5c6668ebcb06%2C+argos-net.com&amp;body=Entry%3A+libretranslate+5c6668ebcb06%2C+argos-net.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>raw.githubusercontent.com</h3>
+<dl>
+<dt>Why</dt><dd>Downloads the Argos package index, which lists the available translation models.</dd>
+<dt>When</dt><dd>At container start, before the model download, if fewer than two language packages are installed or model updates are switched on.</dd>
+<dt>What is sent</dt><dd>A plain download request for the index file. The code adds no user data or custom headers.</dd>
+<dt>Turn it off</dt><dd>Keep /home/libretranslate/.local on a volume, so later starts skip this step. Or build the image with --build-arg with_models=true. Leave LT_UPDATE_MODELS unset. <a href="https://docs.libretranslate.com/guides/build_from_sources/">Settings documentation</a></dd>
+<dt>Documented</dt><dd>Yes. <a href="https://docs.libretranslate.com/guides/faq/">Documentation</a> <a href="https://github.com/LibreTranslate/argos-translate/blob/v1.12.1/argostranslate/package.py#L360">Source code</a></dd>
+<dt>Also contacted by</dt><dd><a href="anythingllm.html">anythingllm</a>, <a href="dashy.html">dashy</a>, <a href="homebridge.html">homebridge</a>, <a href="karakeep.html">karakeep</a>, <a href="kavita.html">kavita</a>, <a href="litellm.html">litellm</a>, <a href="localai.html">localai</a>, <a href="pihole.html">pihole</a>, <a href="tandoor.html">tandoor</a>; earlier releases of <a href="bazarr.html">bazarr</a>, <a href="home-assistant.html">home-assistant</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+libretranslate+5c6668ebcb06%2C+raw.githubusercontent.com&amp;body=Entry%3A+libretranslate+5c6668ebcb06%2C+raw.githubusercontent.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>github.com, release-assets.githubusercontent.com</h3>
+<dl>
+<dt>Why</dt><dd>Downloads the MiniSBD models that split text into sentences.</dd>
+<dt>When</dt><dd>At container start, after the translation models, if fewer than two language packages are installed or model updates are switched on.</dd>
+<dt>What is sent</dt><dd>A plain download request for each model file. The code adds no custom headers or user data.</dd>
+<dt>Turn it off</dt><dd>Keep /home/libretranslate/.local and /home/libretranslate/.cache on volumes, so models download only once. Or build the image with --build-arg with_models=true. Leave LT_UPDATE_MODELS unset. <a href="https://docs.libretranslate.com/guides/build_from_sources/">Settings documentation</a></dd>
+<dt>Started in</dt><dd>v1.9.5 (2026-03-03). <a href="https://github.com/LibreTranslate/LibreTranslate/pull/953">The change</a></dd>
+<dt>Documented</dt><dd>Partly. <a href="https://github.com/LibreTranslate/MiniSBD">Documentation</a> <a href="https://github.com/LibreTranslate/MiniSBD/blob/v0.9.5/minisbd/models.py#L164">Source code</a></dd>
+<dt>Also contacted by</dt><dd><a href="localai.html">localai</a>, <a href="pihole.html">pihole</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+libretranslate+5c6668ebcb06%2C+github.com%2C+release-assets.githubusercontent.com&amp;body=Entry%3A+libretranslate+5c6668ebcb06%2C+github.com%2C+release-assets.githubusercontent.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="earlier">Not contacted by the newest release</h2>
+<p>Contacted by v1.10.0, c8c79a3cb672, not by 5c6668ebcb06.</p>
+<section class="entry"><h3>mobile.events.data.microsoft.com</h3>
+<dl>
+<dt>Why</dt><dd>Sends usage telemetry from the bundled ONNX Runtime library to Microsoft.</dd>
+<dt>When</dt><dd>Starts when the ONNX Runtime library starts. A user issue reports connections a couple of times a minute.</dd>
+<dt>What is sent</dt><dd>Library version, operating system, processor, memory, container details and a hashed device identifier. ONNX Runtime also has session, model, error and performance events.</dd>
+<dt>Turn it off</dt><dd>Set the environment variable ORT_DISABLE_TELEMETRY=1 on the container. <a href="https://raw.githubusercontent.com/microsoft/onnxruntime/v1.31.0/docs/Privacy.md">Settings documentation</a><pre data-copy>ORT_DISABLE_TELEMETRY=1</pre> We recorded c8c79a3cb672 with these lines. It did not contact mobile.events.data.microsoft.com.</dd>
+<dt>Started in</dt><dd>v1.10.0 (2026-11-24). <a href="https://github.com/LibreTranslate/LibreTranslate/issues/1035">The change</a> The release notes do not mention it.</dd>
+<dt>Stopped in</dt><dd>5c6668ebcb06 (2026-12-26). <a href="https://github.com/LibreTranslate/LibreTranslate/pull/1054">The change</a> LibreTranslate now turns this telemetry off by default. The change came after v1.11.0.</dd>
+<dt>Documented</dt><dd>We found no documentation of it (checked 2026-12-26). <a href="https://github.com/microsoft/onnxruntime/blob/v1.31.0/onnxruntime/core/platform/telemetry_1ds.cc#L414">Source code</a></dd>
+<dt>Also contacted by</dt><dd>earlier releases of <a href="immich-machine-learning.html">immich-machine-learning</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+libretranslate+5c6668ebcb06%2C+mobile.events.data.microsoft.com&amp;body=Entry%3A+libretranslate+5c6668ebcb06%2C+mobile.events.data.microsoft.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">5c6668ebcb06</td><td role="cell" data-label="Released">2026-12-26</td><td role="cell" data-label="Recorded">2026-12-28</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">argos-net.com, raw.githubusercontent.com, github.com, release-assets.githubusercontent.com</td><td role="cell" data-label="Change">Gone: microsoft.com.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">c8c79a3cb672</td><td role="cell" data-label="Released">2026-12-22</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">argos-net.com, raw.githubusercontent.com, github.com, microsoft.com, release-assets.githubusercontent.com</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v1.10.0</td><td role="cell" data-label="Released">2026-11-24</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">raw.githubusercontent.com, argos-net.com, microsoft.com, github.com, release-assets.githubusercontent.com</td><td role="cell" data-label="Change">New: microsoft.com.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v1.9.6</td><td role="cell" data-label="Released">2026-05-26</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">argos-net.com, raw.githubusercontent.com, github.com, release-assets.githubusercontent.com</td><td role="cell" data-label="Change">New: github.com. New: release-assets.githubusercontent.com.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v1.8.3</td><td role="cell" data-label="Released">2025-12-04</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">raw.githubusercontent.com, argos-net.com</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>libretranslate/libretranslate:latest</code><br>Digest <code>sha256:5c6668ebcb06f7f9427ce6c0545b33e36e283a971173740ea10f17f84e78c9be</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record libretranslate/libretranslate:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

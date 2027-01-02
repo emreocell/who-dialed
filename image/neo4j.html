@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>neo4j 2026.11.0-community-trixie contacts | who-dialed</title>
+<link rel="canonical" href="neo4j.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>neo4j <span class="release">2026.11.0-community-trixie</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+neo4j+2026.11.0-community-trixie&amp;body=Entry%3A+neo4j+2026.11.0-community-trixie%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:83.40%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">10:26</td><td role="cell" data-label="Host" class="host">udc.neo4j.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2026.11.0-community-trixie or before</td></tr>
+</tbody>
+</table>
+<p>It opened the TCP ports 7474, 7687. Also tried addresses that the recording blocks: 172.16.0.0/12 (28 packets). Started with its default settings.</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>udc.neo4j.com</h3>
+<dl>
+<dt>Why</dt><dd>Sends a usage data report to Neo4j.</dd>
+<dt>When</dt><dd>First about 10 minutes after the database starts, then once every 24 hours while it runs.</dd>
+<dt>What is sent</dt><dd>Version, edition, packaging, a database ID, creation time, a report counter, processors, memory, store size and formats, query rate, and counts of databases, nodes, relationships, labels, indexes and constraints.</dd>
+<dt>Turn it off</dt><dd>Set the environment variable NEO4J_dbms_usage__report_enabled to false. Outside Docker, set dbms.usage_report.enabled=false in neo4j.conf. <a href="https://neo4j.com/docs/operations-manual/current/docker/ref-settings/">Settings documentation</a><pre data-copy>NEO4J_dbms_usage__report_enabled=false</pre> We recorded 2026.11.0-community-trixie with these lines. It did not contact udc.neo4j.com.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://neo4j.com/docs/usage-data">Documentation</a> <a href="https://github.com/neo4j/neo4j/blob/2026.11.0/community/udc/src/main/java/org/neo4j/udc/UserDataCollector.java#L75">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+neo4j+2026.11.0-community-trixie%2C+udc.neo4j.com&amp;body=Entry%3A+neo4j+2026.11.0-community-trixie%2C+udc.neo4j.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">2026.11.0-community-trixie</td><td role="cell" data-label="Released">2026-12-19</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">neo4j.com</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>neo4j:latest</code><br>Digest <code>sha256:cc4a557fe6ca37e102b27f2955cacc761d5eb7429d1c7d44da85f3cf28f80fea</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record neo4j:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

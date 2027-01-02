@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>pihole 2026.12.0 contacts | who-dialed</title>
+<link rel="canonical" href="pihole.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>pihole <span class="release">2026.12.0</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+pihole+2026.12.0&amp;body=Entry%3A+pihole+2026.12.0%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:6.67%"></i><i class="mark" style="--at:10.00%"></i><i class="mark" style="--at:10.00%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Host" class="host">raw.githubusercontent.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2025.11.1 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:09</td><td role="cell" data-label="Host" class="host">api.github.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2025.11.1 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:09</td><td role="cell" data-label="Host" class="host">github.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2025.11.1 or before</td></tr>
+</tbody>
+</table>
+<p>It opened the TCP ports 53, 80, 443. Started with its default settings.</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>raw.githubusercontent.com</h3>
+<dl>
+<dt>Why</dt><dd>Downloads StevenBlack&#x27;s Unified Hosts List, the default Pi-hole blocking list.</dd>
+<dt>When</dt><dd>On first startup without a Gravity database, seen after one second. Scheduled Gravity updates download it again.</dd>
+<dt>What is sent</dt><dd>A request for the blocking list. Later requests can include cache headers. Gravity also looks up this hostname to check that DNS works.</dd>
+<dt>Turn it off</dt><dd>Disable or remove the StevenBlack subscription in Lists to stop future downloads. An existing initialized Gravity database prevents the first-run download. No dedicated Docker environment switch for that download was found. <a href="https://docs.pi-hole.net/">Settings documentation</a></dd>
+<dt>Documented</dt><dd>Yes. <a href="https://docs.pi-hole.net/">Documentation</a> <a href="https://github.com/pi-hole/docker-pi-hole/blob/2026.12.0/src/bash_functions.sh#L109">Source code</a></dd>
+<dt>Also contacted by</dt><dd><a href="anythingllm.html">anythingllm</a>, <a href="dashy.html">dashy</a>, <a href="homebridge.html">homebridge</a>, <a href="karakeep.html">karakeep</a>, <a href="kavita.html">kavita</a>, <a href="libretranslate.html">libretranslate</a>, <a href="litellm.html">litellm</a>, <a href="localai.html">localai</a>, <a href="tandoor.html">tandoor</a>; earlier releases of <a href="bazarr.html">bazarr</a>, <a href="home-assistant.html">home-assistant</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+pihole+2026.12.0%2C+raw.githubusercontent.com&amp;body=Entry%3A+pihole+2026.12.0%2C+raw.githubusercontent.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>api.github.com</h3>
+<dl>
+<dt>Why</dt><dd>Checks for newer Pi-hole Core, web interface, FTL and Docker releases.</dd>
+<dt>When</dt><dd>At container start, seen after four seconds, then daily.</dd>
+<dt>What is sent</dt><dd>Requests for the latest release of each applicable component. They include no local configuration or installation ID.</dd>
+<dt>Turn it off</dt><dd><strong>We found no setting that turns it off (checked 2026-12-26).</strong></dd>
+<dt>Documented</dt><dd>Partly. <a href="https://docs.pi-hole.net/main/pihole-command/">Documentation</a> <a href="https://github.com/pi-hole/pi-hole/blob/v6.7/advanced/Scripts/updatecheck.sh#L53">Source code</a></dd>
+<dt>Also contacted by</dt><dd><a href="bazarr.html">bazarr</a>, <a href="emby.html">emby</a>, <a href="homarr.html">homarr</a>, <a href="homebox.html">homebox</a>, <a href="kavita.html">kavita</a>, <a href="mylar3.html">mylar3</a>, <a href="tautulli.html">tautulli</a>, <a href="thelounge.html">thelounge</a>, <a href="traefik.html">traefik</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+pihole+2026.12.0%2C+api.github.com&amp;body=Entry%3A+pihole+2026.12.0%2C+api.github.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>github.com</h3>
+<dl>
+<dt>Why</dt><dd>Fetches Git reference hashes to compare Pi-hole Core, web and FTL versions.</dd>
+<dt>When</dt><dd>At container start, seen after four seconds, then daily.</dd>
+<dt>What is sent</dt><dd>Git requests that list references in Pi-hole repositories. They do not upload local configuration or check out a repository.</dd>
+<dt>Turn it off</dt><dd><strong>We found no setting that turns it off (checked 2026-12-26).</strong></dd>
+<dt>Documented</dt><dd>Partly. <a href="https://docs.pi-hole.net/main/pihole-command/">Documentation</a> <a href="https://github.com/pi-hole/pi-hole/blob/v6.7/advanced/Scripts/updatecheck.sh#L60">Source code</a></dd>
+<dt>Also contacted by</dt><dd><a href="libretranslate.html">libretranslate</a>, <a href="localai.html">localai</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+pihole+2026.12.0%2C+github.com&amp;body=Entry%3A+pihole+2026.12.0%2C+github.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">2026.12.0</td><td role="cell" data-label="Released">2026-12-20</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">raw.githubusercontent.com, github.com</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2025.11.1</td><td role="cell" data-label="Released">2025-11-27</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">raw.githubusercontent.com, github.com</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>pihole/pihole:latest</code><br>Digest <code>sha256:dfc42061ef48df869b8ac128ff7a5d4af021d113419ac1458995f100f870d026</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record pihole/pihole:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

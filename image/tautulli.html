@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>tautulli 71a5a4919181 contacts | who-dialed</title>
+<link rel="canonical" href="tautulli.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>tautulli <span class="release">71a5a4919181</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+tautulli+71a5a4919181&amp;body=Entry%3A+tautulli+71a5a4919181%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:12.47%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:14</td><td role="cell" data-label="Host" class="host">api.github.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">v2.16.0 or before</td></tr>
+</tbody>
+</table>
+<p>It opened TCP port 8181. Started with its default settings.</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>api.github.com</h3>
+<dl>
+<dt>Why</dt><dd>Checks GitHub for a newer Tautulli version.</dd>
+<dt>When</dt><dd>At every start-up, then every 6 hours by default.</dd>
+<dt>What is sent</dt><dd>A request for the latest commit on the Tautulli branch in use. If it differs, a second request carries the installed commit. A GitHub token is included only if you set one.</dd>
+<dt>Turn it off</dt><dd>Set the environment variable TAUTULLI_CHECK_GITHUB=0, or clear &quot;Check for Tautulli Updates&quot; in the settings.<pre data-copy>TAUTULLI_CHECK_GITHUB=0</pre> We recorded 71a5a4919181 with these lines. It did not contact api.github.com.</dd>
+<dt>Documented</dt><dd>Partly. <a href="https://docs.tautulli.com/api-reference">Documentation</a> <a href="https://github.com/Tautulli/Tautulli/blob/v2.17.2/plexpy/versioncheck.py#L190">Source code</a></dd>
+<dt>Also contacted by</dt><dd><a href="bazarr.html">bazarr</a>, <a href="emby.html">emby</a>, <a href="homarr.html">homarr</a>, <a href="homebox.html">homebox</a>, <a href="kavita.html">kavita</a>, <a href="mylar3.html">mylar3</a>, <a href="pihole.html">pihole</a>, <a href="thelounge.html">thelounge</a>, <a href="traefik.html">traefik</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+tautulli+71a5a4919181%2C+api.github.com&amp;body=Entry%3A+tautulli+71a5a4919181%2C+api.github.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="earlier">Not contacted by the newest release</h2>
+<p>Contacted by v2.16.0, v2.17.2, not by 71a5a4919181.</p>
+<section class="entry"><h3>plex.tv</h3>
+<dl>
+<dt>Why</dt><dd>Looks up the public IP address and country for Tautulli&#x27;s analytics event.</dd>
+<dt>When</dt><dd>At every start, before each analytics event. This also happens before the setup wizard is complete.</dd>
+<dt>What is sent</dt><dd>A request for the public IP address, then that address for a location lookup. Headers carry the Tautulli version, a client ID, platform, device name and language.</dd>
+<dt>Turn it off</dt><dd>Set TAUTULLI_SYSTEM_ANALYTICS=0. This stops the analytics lookup. Tautulli still contacts plex.tv for other features after you connect a Plex account. <a href="https://docs.tautulli.com/frequently-asked-questions">Settings documentation</a><pre data-copy>TAUTULLI_SYSTEM_ANALYTICS=0</pre> We recorded v2.16.0 with these lines. It did not contact plex.tv.</dd>
+<dt>Stopped in</dt><dd>2.18.0 (2026-08-25). <a href="https://github.com/Tautulli/Tautulli/commit/c6eceba95d9c2cc6518317fc623b3068577d1da4">The change</a> Tautulli sends analytics, including this lookup, only after the user completes the setup wizard.</dd>
+<dt>Documented</dt><dd>Partly. <a href="https://docs.tautulli.com/frequently-asked-questions">Documentation</a> <a href="https://github.com/Tautulli/Tautulli/blob/v2.16.0/plexpy/__init__.py#L2906">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+tautulli+71a5a4919181%2C+plex.tv&amp;body=Entry%3A+tautulli+71a5a4919181%2C+plex.tv%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<p>Contacted by v2.16.0, v2.17.2, not by 71a5a4919181.</p>
+<section class="entry"><h3>www.google-analytics.com</h3>
+<dl>
+<dt>Why</dt><dd>Sends system analytics events to Google Analytics.</dd>
+<dt>When</dt><dd>At every start. It sends an extra install event until setup is complete, and an update event after an update.</dd>
+<dt>What is sent</dt><dd>An installation ID, Tautulli version, install type, branch, platform, Linux distribution, Python version, language, encoding, timezone and country.</dd>
+<dt>Turn it off</dt><dd>Set TAUTULLI_SYSTEM_ANALYTICS=0. <a href="https://docs.tautulli.com/frequently-asked-questions">Settings documentation</a><pre data-copy>TAUTULLI_SYSTEM_ANALYTICS=0</pre> We recorded v2.16.0 with these lines. It did not contact www.google-analytics.com.</dd>
+<dt>Stopped in</dt><dd>2.18.0 (2026-08-25). <a href="https://github.com/Tautulli/Tautulli/commit/c6eceba95d9c2cc6518317fc623b3068577d1da4">The change</a> Tautulli sends analytics only after the setup wizard. The wizard and the settings page have a switch for it.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://docs.tautulli.com/frequently-asked-questions">Documentation</a> <a href="https://github.com/Tautulli/Tautulli/blob/v2.16.0/plexpy/__init__.py#L562">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+tautulli+71a5a4919181%2C+www.google-analytics.com&amp;body=Entry%3A+tautulli+71a5a4919181%2C+www.google-analytics.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">71a5a4919181</td><td role="cell" data-label="Released">2026-12-08</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">github.com</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v2.18.0</td><td role="cell" data-label="Released">2026-08-25</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">github.com</td><td role="cell" data-label="Change">Gone: google-analytics.com. Gone: plex.tv.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v2.17.2</td><td role="cell" data-label="Released">2026-06-16</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">github.com, plex.tv, google-analytics.com</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v2.16.0</td><td role="cell" data-label="Released">2025-09-09</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">github.com, plex.tv, google-analytics.com</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>ghcr.io/tautulli/tautulli:latest</code><br>Digest <code>sha256:71a5a49191817b7704029d1ffe3daac1195c556c989dc2c6e62373d88a80c10e</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record ghcr.io/tautulli/tautulli:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

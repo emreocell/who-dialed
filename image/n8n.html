@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>n8n 3.7.9 contacts | who-dialed</title>
+<link rel="canonical" href="n8n.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>n8n <span class="release">3.7.9</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-31, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+n8n+3.7.9&amp;body=Entry%3A+n8n+3.7.9%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:11.06%"></i><i class="mark" style="--at:11.55%"></i><i class="mark" style="--at:12.47%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:11</td><td role="cell" data-label="Host" class="host">ph.n8n.io</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2.18.0</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:12</td><td role="cell" data-label="Host" class="host">telemetry.n8n.io</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2.2.1 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:14</td><td role="cell" data-label="Host" class="host">api.n8n.io</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2.22.0</td></tr>
+</tbody>
+</table>
+<p>It opened the TCP ports 5678, 5679. Started with its default settings.</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>ph.n8n.io</h3>
+<dl>
+<dt>Why</dt><dd>Checks feature flags with PostHog and can send product analytics.</dd>
+<dt>When</dt><dd>At startup, seen after 26 seconds. The agents module checks its human approval flag then.</dd>
+<dt>What is sent</dt><dd>The PostHog project key, an ID derived from your instance, the instance ID and requested flag names. Analytics events can also go to this host.</dd>
+<dt>Turn it off</dt><dd>Set N8N_DIAGNOSTICS_ENABLED=false and restart. This stops the backend PostHog client from starting. <a href="https://docs.n8n.io/hosting/securing/telemetry-opt-out/">Settings documentation</a><pre data-copy>N8N_DIAGNOSTICS_ENABLED=false
+N8N_DISABLED_MODULES=mcp-registry</pre> We recorded 3.7.6 with these lines. It did not contact ph.n8n.io.</dd>
+<dt>Started in</dt><dd>2.18.0 (2026-04-21). <a href="https://github.com/n8n-io/n8n/pull/27115">The change</a> The release notes do not mention it.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://docs.n8n.io/build/agentic-context-management/collections">Documentation</a> <a href="https://github.com/n8n-io/n8n/blob/n8n@3.7.6/packages/@n8n/backend-services/src/services/posthog-client.ts#L289">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+n8n+3.7.9%2C+ph.n8n.io&amp;body=Entry%3A+n8n+3.7.9%2C+ph.n8n.io%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>telemetry.n8n.io</h3>
+<dl>
+<dt>Why</dt><dd>Sends n8n diagnostic and usage telemetry through RudderStack, including instance starts.</dd>
+<dt>When</dt><dd>At startup, seen after 28 seconds. Events are queued before sending.</dd>
+<dt>What is sent</dt><dd>Instance ID, installation ID when available, event name, n8n and database versions, OS, CPU, memory, container and runtime details, execution mode and configuration indicators.</dd>
+<dt>Turn it off</dt><dd>Set N8N_DIAGNOSTICS_ENABLED=false. The isolation guide also recommends clearing the frontend and backend diagnostics configuration. <a href="https://docs.n8n.io/hosting/configuration/configuration-examples/isolation/">Settings documentation</a><pre data-copy>N8N_DIAGNOSTICS_ENABLED=false
+N8N_DISABLED_MODULES=mcp-registry</pre> We recorded 3.7.6 with these lines. It did not contact telemetry.n8n.io.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://docs.n8n.io/hosting/securing/telemetry-opt-out/">Documentation</a> <a href="https://github.com/n8n-io/n8n/blob/n8n@3.7.6/packages/cli/src/telemetry/index.ts#L693">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+n8n+3.7.9%2C+telemetry.n8n.io&amp;body=Entry%3A+n8n+3.7.9%2C+telemetry.n8n.io%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>api.n8n.io</h3>
+<dl>
+<dt>Why</dt><dd>Fetches the MCP server list, workflow templates, version information and verified community node catalogs.</dd>
+<dt>When</dt><dd>At startup or leader takeover, seen after 32 seconds, then every eight hours. This covers the MCP list only.</dd>
+<dt>What is sent</dt><dd>MCP list requests include the API version, page number and page size. Later requests can ask for details of selected servers.</dd>
+<dt>Turn it off</dt><dd>Several switches are needed. Add mcp-registry to N8N_DISABLED_MODULES for the MCP list. For other uses, disable N8N_TEMPLATES_ENABLED, N8N_VERSION_NOTIFICATIONS_ENABLED and N8N_VERIFIED_PACKAGES_ENABLED as applicable. No single documented switch for all uses was found. <a href="https://docs.n8n.io/hosting/configuration/configuration-examples/isolation/">Settings documentation</a><pre data-copy>N8N_DIAGNOSTICS_ENABLED=false
+N8N_DISABLED_MODULES=mcp-registry</pre> We recorded 3.7.6 with these lines. It did not contact api.n8n.io.</dd>
+<dt>Started in</dt><dd>2.22.0 (2026-05-19). <a href="https://github.com/n8n-io/n8n/pull/30298">The change</a> The release notes mention it only vaguely.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://docs.n8n.io/hosting/configuration/configuration-examples/isolation/">Documentation</a> <a href="https://github.com/n8n-io/n8n/blob/n8n@3.7.6/packages/cli/src/modules/mcp-registry/registry/mcp-registry-api.client.ts#L38">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+n8n+3.7.9%2C+api.n8n.io&amp;body=Entry%3A+n8n+3.7.9%2C+api.n8n.io%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="earlier">Not contacted by the newest release</h2>
+<p>Contacted by 2.2.1, 2.17.3, not by 3.7.9.</p>
+<section class="entry"><h3>us.i.posthog.com</h3>
+<dl>
+<dt>Why</dt><dd>Sends n8n telemetry events to the PostHog analytics service.</dd>
+<dt>When</dt><dd>Shortly after every start. It can send more events while n8n runs.</dd>
+<dt>What is sent</dt><dd>Instance ID, n8n version, database type, operating system, memory, processor, Docker use, licence plan, and settings for executions, metrics and storage.</dd>
+<dt>Turn it off</dt><dd>Set N8N_DIAGNOSTICS_ENABLED=false. <a href="https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/control-telemetry">Settings documentation</a><pre data-copy>N8N_DIAGNOSTICS_ENABLED=false</pre></dd>
+<dt>Stopped in</dt><dd>2.18.0 (2026-04-21). <a href="https://github.com/n8n-io/n8n/pull/27115">The change</a> n8n changed its default PostHog address from us.i.posthog.com to ph.n8n.io.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://docs.n8n.io/privacy-and-security/privacy/">Documentation</a> <a href="https://github.com/n8n-io/n8n/blob/n8n@2.2.1/packages/cli/src/posthog/index.ts#L36">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+n8n+3.7.9%2C+us.i.posthog.com&amp;body=Entry%3A+n8n+3.7.9%2C+us.i.posthog.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">3.7.9</td><td role="cell" data-label="Released">2026-12-31</td><td role="cell" data-label="Recorded">2026-12-31</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">n8n.io</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">3.7.8</td><td role="cell" data-label="Released">2026-12-30</td><td role="cell" data-label="Recorded">2026-12-30</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">n8n.io</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">3.7.7</td><td role="cell" data-label="Released">2026-12-30</td><td role="cell" data-label="Recorded">2026-12-30</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">n8n.io</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">3.7.6</td><td role="cell" data-label="Released">2026-12-24</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">n8n.io</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2.22.0</td><td role="cell" data-label="Released">2026-05-19</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">n8n.io</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2.21.4</td><td role="cell" data-label="Released">2026-05-19</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">n8n.io</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2.18.0</td><td role="cell" data-label="Released">2026-04-21</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">n8n.io</td><td role="cell" data-label="Change">Gone: posthog.com.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2.17.3</td><td role="cell" data-label="Released">2026-04-20</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">n8n.io, posthog.com</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2.2.1</td><td role="cell" data-label="Released">2025-12-23</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">n8n.io, posthog.com</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>n8nio/n8n:latest</code><br>Digest <code>sha256:99c1425f3661ec39acabcb81d0155957a928e4b56a484c29cf15272bb1153bdc</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record n8nio/n8n:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

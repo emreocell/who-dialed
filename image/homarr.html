@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>homarr b0b3ce2b5c02 contacts | who-dialed</title>
+<link rel="canonical" href="homarr.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>homarr <span class="release">b0b3ce2b5c02</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+homarr+b0b3ce2b5c02&amp;body=Entry%3A+homarr+b0b3ce2b5c02%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:6.67%"></i><i class="mark" style="--at:7.45%"></i><i class="mark" style="--at:7.45%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Host" class="host">hog.homarr.dev</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">image of 2026-12-19 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Host" class="host">api.github.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">image of 2026-12-19 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Host" class="host">data.jsdelivr.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">image of 2026-12-19 or before</td></tr>
+</tbody>
+</table>
+<p>It opened the TCP ports 3000, 3001, 6379, 7575. Started with: SECRET_ENCRYPTION_KEY=6d6561737572652d6f6e6c796d6561737572652d6f6e6c796d6561737572652d</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>hog.homarr.dev</h3>
+<dl>
+<dt>Why</dt><dd>Sends anonymous usage statistics to the PostHog server of Homarr.</dd>
+<dt>When</dt><dd>At the first start, then at most once every seven days.</dd>
+<dt>What is sent</dt><dd>A random installation ID, the Homarr version, kind of database, operating system, language, login methods, and counts of boards, users, apps, widgets and integrations.</dd>
+<dt>Turn it off</dt><dd>Set NO_EXTERNAL_CONNECTION=true before the first start. This also stops update checks, icons, weather and RSS feeds. Or turn off Help us improve Homarr in the settings. <a href="https://homarr.dev/docs/management/settings/">Settings documentation</a><pre data-copy>NO_EXTERNAL_CONNECTION=true</pre> We recorded b0b3ce2b5c02 with these lines. It did not contact hog.homarr.dev.</dd>
+<dt>Documented</dt><dd>Partly. <a href="https://homarr.dev/docs/management/settings/">Documentation</a> <a href="https://github.com/homarr-labs/homarr/blob/v2.17.1/packages/analytics/src/send-server-analytics.ts#L244">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+homarr+b0b3ce2b5c02%2C+hog.homarr.dev&amp;body=Entry%3A+homarr+b0b3ce2b5c02%2C+hog.homarr.dev%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>api.github.com</h3>
+<dl>
+<dt>Why</dt><dd>Downloads lists of available icons for the icon picker.</dd>
+<dt>When</dt><dd>At every start and once a week.</dd>
+<dt>What is sent</dt><dd>Requests for the file lists of three public icon collections.</dd>
+<dt>Turn it off</dt><dd>Set NO_EXTERNAL_CONNECTION=true. This also stops update checks, weather, location search and RSS feeds. <a href="https://homarr.dev/docs/advanced/environment-variables/">Settings documentation</a><pre data-copy>NO_EXTERNAL_CONNECTION=true</pre> We recorded b0b3ce2b5c02 with these lines. It did not contact api.github.com.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://homarr.dev/docs/advanced/icons/">Documentation</a> <a href="https://github.com/homarr-labs/homarr/blob/v2.17.1/packages/icons/src/icons-fetcher.ts#L12">Source code</a></dd>
+<dt>Also contacted by</dt><dd><a href="bazarr.html">bazarr</a>, <a href="emby.html">emby</a>, <a href="homebox.html">homebox</a>, <a href="kavita.html">kavita</a>, <a href="mylar3.html">mylar3</a>, <a href="pihole.html">pihole</a>, <a href="tautulli.html">tautulli</a>, <a href="thelounge.html">thelounge</a>, <a href="traefik.html">traefik</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+homarr+b0b3ce2b5c02%2C+api.github.com&amp;body=Entry%3A+homarr+b0b3ce2b5c02%2C+api.github.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>data.jsdelivr.com</h3>
+<dl>
+<dt>Why</dt><dd>Downloads lists of Papirus and Homelab SVG icons for the icon picker.</dd>
+<dt>When</dt><dd>At every start and once a week.</dd>
+<dt>What is sent</dt><dd>Requests for the file lists of two public icon collections.</dd>
+<dt>Turn it off</dt><dd>Set NO_EXTERNAL_CONNECTION=true. This also stops update checks, weather, location search and RSS feeds. <a href="https://homarr.dev/docs/advanced/environment-variables/">Settings documentation</a><pre data-copy>NO_EXTERNAL_CONNECTION=true</pre> We recorded b0b3ce2b5c02 with these lines. It did not contact data.jsdelivr.com.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://homarr.dev/docs/advanced/icons/">Documentation</a> <a href="https://github.com/homarr-labs/homarr/blob/v2.17.1/packages/icons/src/icons-fetcher.ts#L36">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+homarr+b0b3ce2b5c02%2C+data.jsdelivr.com&amp;body=Entry%3A+homarr+b0b3ce2b5c02%2C+data.jsdelivr.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">b0b3ce2b5c02</td><td role="cell" data-label="Released">2026-12-19</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">homarr.dev, github.com, jsdelivr.com</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>ghcr.io/homarr-labs/homarr:latest</code><br>Digest <code>sha256:b0b3ce2b5c025331b78c899938eefc56e073bfe973cb387a0d44957cf60ef33a</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record ghcr.io/homarr-labs/homarr:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

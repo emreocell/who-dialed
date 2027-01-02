@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>duplicati 2.4.1.2 contacts | who-dialed</title>
+<link rel="canonical" href="duplicati.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>duplicati <span class="release">2.4.1.2</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+duplicati+2.4.1.2&amp;body=Entry%3A+duplicati+2.4.1.2%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:27.08%"></i><i class="mark" style="--at:60.00%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">1:06</td><td role="cell" data-label="Host" class="host">updates.duplicati.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2.2.0.1 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">5:24</td><td role="cell" data-label="Host" class="host">usage-reporter.duplicati.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2.2.0.1 or before</td></tr>
+</tbody>
+</table>
+<p>It opened TCP port 8200. Started with: DUPLICATI__WEBSERVICE_PASSWORD=measure-only SETTINGS_ENCRYPTION_KEY=measure-only</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>updates.duplicati.com</h3>
+<dl>
+<dt>Why</dt><dd>Checks for a newer Duplicati release.</dd>
+<dt>When</dt><dd>About one minute after the first start, then once a week by default.</dd>
+<dt>What is sent</dt><dd>A GET request for the version file of the release channel. Headers carry the Duplicati version, an installation ID and the package type.</dd>
+<dt>Turn it off</dt><dd>Set the environment variable AUTOUPDATER_Duplicati_SKIP_UPDATE=true (from version 2.4.1.0). It also stops manual checks. To stop only automatic checks, start the server with --disable-update-check. <a href="https://docs.duplicati.com/duplicati-programs/command-line-interface-cli-1/autoupdater.md">Settings documentation</a><pre data-copy>AUTOUPDATER_Duplicati_SKIP_UPDATE=true</pre> We recorded 2.4.1.2 with these lines. It did not contact updates.duplicati.com.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://docs.duplicati.com/duplicati-programs/command-line-interface-cli-1/autoupdater">Documentation</a> <a href="https://github.com/duplicati/duplicati/blob/v2.4.1.2_stable_2026-11-30/Duplicati/Library/AutoUpdater/UpdaterManager.cs#L266">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+duplicati+2.4.1.2%2C+updates.duplicati.com&amp;body=Entry%3A+duplicati+2.4.1.2%2C+updates.duplicati.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>usage-reporter.duplicati.com</h3>
+<dl>
+<dt>Why</dt><dd>Sends anonymous usage statistics to the Duplicati project.</dd>
+<dt>When</dt><dd>About five minutes after start-up, because events are collected before sending. Later events, such as backups, are sent in the same way.</dd>
+<dt>What is sent</dt><dd>A reporter ID, operating system and version, .NET version, package type, Duplicati version and a list of events. After an unused start, the code shows a &quot;Started&quot; event.</dd>
+<dt>Turn it off</dt><dd>Set the environment variable USAGEREPORTER_Duplicati_LEVEL=none before start. The choice &quot;None / disabled&quot; in the settings page still leaves the start-up event. <a href="https://docs.duplicati.com/security-and-secrets/telemetry-collection">Settings documentation</a><pre data-copy>USAGEREPORTER_Duplicati_LEVEL=none</pre> We recorded 2.4.1.2 with these lines. It did not contact usage-reporter.duplicati.com.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://docs.duplicati.com/security-and-secrets/telemetry-collection">Documentation</a> <a href="https://github.com/duplicati/duplicati/blob/v2.4.1.2_stable_2026-11-30/Duplicati/Library/UsageReporter/ReportSetUploader.cs#L85">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+duplicati+2.4.1.2%2C+usage-reporter.duplicati.com&amp;body=Entry%3A+duplicati+2.4.1.2%2C+usage-reporter.duplicati.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">2.4.1.2</td><td role="cell" data-label="Released">2026-11-30</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">duplicati.com</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2.2.0.1</td><td role="cell" data-label="Released">2025-11-09</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">duplicati.com</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>duplicati/duplicati:latest</code><br>Digest <code>sha256:c0bd06e8175b40ace43c3bfe1a4ba3e2f4e37127a27bd91a1b92846a35946937</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record duplicati/duplicati:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

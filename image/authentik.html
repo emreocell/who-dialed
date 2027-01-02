@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>authentik 2026.11.1 contacts | who-dialed</title>
+<link rel="canonical" href="authentik.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>authentik <span class="release">2026.11.1</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+authentik+2026.11.1&amp;body=Entry%3A+authentik+2026.11.1%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:38.87%"></i><i class="mark" style="--at:40.55%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">2:16</td><td role="cell" data-label="Host" class="host">goauthentik.io</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2026.11.1 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">2:28</td><td role="cell" data-label="Host" class="host">version.goauthentik.io</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2026.11.1 or before</td></tr>
+</tbody>
+</table>
+<p>It opened the TCP ports 9000, 9300, 9443. Started with: AUTHENTIK_POSTGRESQL__HOST=127.0.0.1 AUTHENTIK_POSTGRESQL__NAME=authentik AUTHENTIK_POSTGRESQL__PASSWORD=measure-only AUTHENTIK_POSTGRESQL__USER=authentik AUTHENTIK_SECRET_KEY=measure-onlymeasure-onlymeasure-only allinone</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>goauthentik.io, version.goauthentik.io</h3>
+<dl>
+<dt>Why</dt><dd>Sends anonymous start-up statistics and checks for a newer authentik release.</dd>
+<dt>When</dt><dd>Analytics go out each time the web server starts. The update check runs soon after first setup, then every hour.</dd>
+<dt>What is sent</dt><dd>Analytics send the authentik version, the environment type and a shortened hash of the installation ID. The update check sends a plain request with the authentik version in the User-Agent.</dd>
+<dt>Turn it off</dt><dd>Set AUTHENTIK_DISABLE_STARTUP_ANALYTICS=true to stop the analytics. Set AUTHENTIK_DISABLE_UPDATE_CHECK=true to stop the update check. Set both before the first start. <a href="https://docs.goauthentik.io/install-config/air-gapped/">Settings documentation</a><pre data-copy>AUTHENTIK_DISABLE_STARTUP_ANALYTICS=true
+AUTHENTIK_DISABLE_UPDATE_CHECK=true</pre> We recorded 2026.11.1 with these lines. It did not contact goauthentik.io, version.goauthentik.io.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://docs.goauthentik.io/install-config/air-gapped/">Documentation</a> <a href="https://github.com/goauthentik/authentik/blob/version/2026.11.1/lifecycle/gunicorn.conf.py#L172">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+authentik+2026.11.1%2C+goauthentik.io%2C+version.goauthentik.io&amp;body=Entry%3A+authentik+2026.11.1%2C+goauthentik.io%2C+version.goauthentik.io%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">2026.11.1</td><td role="cell" data-label="Released">2026-12-17</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">goauthentik.io</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>ghcr.io/goauthentik/server:2026.11</code><br>Digest <code>sha256:14657b22a2a406c7f33bf4884c6bef5ae69ac328fd9e8df183adccd9b28f1c9d</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record ghcr.io/goauthentik/server:2026.11</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

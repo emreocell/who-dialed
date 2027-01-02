@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>wyoming-piper 2.5.7 contacts | who-dialed</title>
+<link rel="canonical" href="wyoming-piper.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>wyoming-piper <span class="release">2.5.7</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+wyoming-piper+2.5.7&amp;body=Entry%3A+wyoming-piper+2.5.7%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:4.71%"></i><i class="mark" style="--at:4.71%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Host" class="host">huggingface.co</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2.5.7 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Host" class="host">us.aws.cdn.hf.co</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2.5.7 or before</td></tr>
+</tbody>
+</table>
+<p>It opened TCP port 10200. Started with: /data --voice en_US-lessac-medium</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>huggingface.co, us.aws.cdn.hf.co</h3>
+<dl>
+<dt>Why</dt><dd>Downloads the text-to-speech voice chosen with --voice.</dd>
+<dt>When</dt><dd>At start-up, if the voice files are missing from the data folder. Later starts reuse the saved files.</dd>
+<dt>What is sent</dt><dd>Plain download requests for the voice files. The address contains the voice name and language. The code adds no account, token or request body.</dd>
+<dt>Turn it off</dt><dd>Put the voice&#x27;s .onnx and .onnx.json files in the data folder before the first start, and leave --update-voices off. Keep the data folder on a volume, so the download happens once.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://github.com/home-assistant/addons/blob/master/piper/DOCS.md">Documentation</a> <a href="https://github.com/rhasspy/wyoming-piper/blob/v2.5.7/wyoming_piper/download.py#L47">Source code</a></dd>
+<dt>Also contacted by</dt><dd><a href="localai.html">localai</a>, <a href="wyoming-whisper.html">wyoming-whisper</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+wyoming-piper+2.5.7%2C+huggingface.co%2C+us.aws.cdn.hf.co&amp;body=Entry%3A+wyoming-piper+2.5.7%2C+huggingface.co%2C+us.aws.cdn.hf.co%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">2.5.7</td><td role="cell" data-label="Released">2026-12-15</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">huggingface.co, hf.co</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>rhasspy/wyoming-piper:latest</code><br>Digest <code>sha256:c20e2b4db66e4deafab706bc9200243f6848e87d42e17aa9c7c22b7f8b9d7020</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record rhasspy/wyoming-piper:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

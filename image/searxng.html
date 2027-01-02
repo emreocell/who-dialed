@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>searxng 2027.1.2-010a6fd67 contacts | who-dialed</title>
+<link rel="canonical" href="searxng.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>searxng <span class="release">2027.1.2-010a6fd67</span></h1>
+<p>Recorded for 15 minutes without a user on 2027-01-02, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+searxng+2027.1.2-010a6fd67&amp;body=Entry%3A+searxng+2027.1.2-010a6fd67%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:4.71%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Host" class="host">cdn.jsdelivr.net</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">after 2026.9.1-248e37991</td></tr>
+</tbody>
+</table>
+<p>It opened TCP port 8080. Looked up in DNS, but not contacted: all.api.radio-browser.info. Started with its default settings.</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>cdn.jsdelivr.net</h3>
+<dl>
+<dt>Why</dt><dd>Downloads ClearURLs rules that remove tracking parameters from search result links.</dd>
+<dt>When</dt><dd>At plugin startup, if the rules are not cached. Seen after two seconds.</dd>
+<dt>What is sent</dt><dd>A request for the rules file. It includes no search terms or result URLs.</dd>
+<dt>Turn it off</dt><dd>Override the plugins mapping in settings.yml and omit searx.plugins.tracker_url_remover.SXNGPlugin. Setting active=false alone may not stop the download, because the plugin may still initialize. <a href="https://docs.searxng.org/admin/settings/settings_plugins.html">Settings documentation</a></dd>
+<dt>Started in</dt><dd>2026.9.1-18af21159 (2026-09-01). <a href="https://github.com/searxng/searxng/pull/6618">The change</a> The release notes do not mention it.</dd>
+<dt>Documented</dt><dd>Partly. <a href="https://docs.searxng.org/admin/plugins.html">Documentation</a> <a href="https://github.com/searxng/searxng/blob/9d6818d9a/searx/data/tracker_patterns.py#L89">Source code</a></dd>
+<dt>Also contacted by</dt><dd><a href="bazarr.html">bazarr</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+searxng+2027.1.2-010a6fd67%2C+cdn.jsdelivr.net&amp;body=Entry%3A+searxng+2027.1.2-010a6fd67%2C+cdn.jsdelivr.net%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>all.api.radio-browser.info</h3>
+<dl>
+<dt>Why</dt><dd>Finds available Radio Browser servers for the radio station search engine.</dd>
+<dt>When</dt><dd>When the engine starts without a cached server list. The list is cached for 24 hours.</dd>
+<dt>What is sent</dt><dd>A DNS lookup of this hostname and reverse lookups of returned addresses when available. It includes no search query, and the lookup itself opens no TCP connection.</dd>
+<dt>Turn it off</dt><dd>Remove the &#x27;radio browser&#x27; engine with use_default_settings.engines.remove, or set inactive: true for it. Disabling it only in search preferences can leave the lookup active. <a href="https://docs.searxng.org/admin/settings/settings.html">Settings documentation</a></dd>
+<dt>Started in</dt><dd>2025.4.6-8c8aba8cf (2025-04-06). <a href="https://github.com/searxng/searxng/commit/8c8aba8cf50c74399d1ba7a86e0953ab32dbc3f3">The change</a> The release notes do not mention it.</dd>
+<dt>Documented</dt><dd>Partly. <a href="https://docs.searxng.org/dev/engines/online/radio_browser.html">Documentation</a> <a href="https://github.com/searxng/searxng/blob/9d6818d9a/searx/engines/radio_browser.py#L86">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+searxng+2027.1.2-010a6fd67%2C+all.api.radio-browser.info&amp;body=Entry%3A+searxng+2027.1.2-010a6fd67%2C+all.api.radio-browser.info%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="earlier">Not contacted by the newest release</h2>
+<p>Contacted by 2025.12.25-da45859f3, 2026.9.1-248e37991, not by 2027.1.2-010a6fd67.</p>
+<section class="entry"><h3>rules1.clearurls.xyz</h3>
+<dl>
+<dt>Why</dt><dd>Downloads the ClearURLs rules that remove tracking parameters from result links.</dd>
+<dt>When</dt><dd>At start, if the rules are not yet in the local cache.</dd>
+<dt>What is sent</dt><dd>A plain GET request for data.minify.json. The code adds no search or user data.</dd>
+<dt>Turn it off</dt><dd>In settings.yml, write your own plugins list without searx.plugins.tracker_url_remover.SXNGPlugin. Setting the plugin to active: false does not stop the download. <a href="https://docs.searxng.org/admin/settings/settings_plugins.html">Settings documentation</a></dd>
+<dt>Stopped in</dt><dd>2026.9.1-18af21159 (2026-09-01). <a href="https://github.com/searxng/searxng/commit/18af21159bd7b84880cd7265b184825493322232">The change</a> SearXNG now tries cdn.jsdelivr.net first. The rules1.clearurls.xyz address remains as the last fallback.</dd>
+<dt>Documented</dt><dd>Partly. <a href="https://docs.searxng.org/admin/plugins.html">Documentation</a> <a href="https://github.com/searxng/searxng/blob/da45859f3/searx/data/tracker_patterns.py#L33">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+searxng+2027.1.2-010a6fd67%2C+rules1.clearurls.xyz&amp;body=Entry%3A+searxng+2027.1.2-010a6fd67%2C+rules1.clearurls.xyz%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<p>Contacted by 2025.4.4-9424bac03, 2025.4.6-8c8aba8cf, 2025.12.25-da45859f3, not by 2027.1.2-010a6fd67.</p>
+<section class="entry"><h3>query.wikidata.org</h3>
+<dl>
+<dt>Why</dt><dd>Fetches property names that the Wikidata search engine shows in its results.</dd>
+<dt>When</dt><dd>At every start, when SearXNG prepares the Wikidata engine.</dd>
+<dt>What is sent</dt><dd>A fixed SPARQL query for the labels of Wikidata properties, and a SearXNG user agent. It contains no search terms.</dd>
+<dt>Turn it off</dt><dd>In settings.yml, add wikidata to the engines remove list under use_default_settings. This also removes Wikidata results. Setting disabled: true does not stop the request. <a href="https://docs.searxng.org/admin/settings/settings.html">Settings documentation</a></dd>
+<dt>Stopped in</dt><dd>2026.9.1-79c8ffe0d (2026-09-01). <a href="https://github.com/searxng/searxng/commit/2b1c88c54c6900a3684a6733b9749e91ecf7de4b">The change</a> SearXNG now ships the Wikidata property names in its own data files, so the query at start is gone.</dd>
+<dt>Documented</dt><dd>Partly. <a href="https://docs.searxng.org/user/configured_engines.html">Documentation</a> <a href="https://github.com/searxng/searxng/blob/da45859f3/searx/engines/wikidata.py#L803">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+searxng+2027.1.2-010a6fd67%2C+query.wikidata.org&amp;body=Entry%3A+searxng+2027.1.2-010a6fd67%2C+query.wikidata.org%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<p>Contacted by 2025.4.4-9424bac03, 2025.4.6-8c8aba8cf, not by 2027.1.2-010a6fd67.</p>
+<section class="entry"><h3>soundcloud.com, a-v2.sndcdn.com</h3>
+<dl>
+<dt>Why</dt><dd>Fetches a guest ID that the SoundCloud search engine needs for later searches.</dd>
+<dt>When</dt><dd>At every start of this old release, before any search.</dd>
+<dt>What is sent</dt><dd>A request for the home page of SoundCloud, then for its script files. It contains no search terms.</dd>
+<dt>Turn it off</dt><dd>Update to 2025.5.3 or newer. On the old release, remove the soundcloud engine in settings.yml, under use_default_settings, engines, remove. <a href="https://docs.searxng.org/admin/settings/settings.html">Settings documentation</a></dd>
+<dt>Stopped in</dt><dd>2025.5.3-8ef5fbca4 (2025-05-03). <a href="https://github.com/searxng/searxng/commit/bdfe1c2a158ea4d9f52391e2527078045eca9cdd">The change</a> SearXNG now fetches the client ID on the first SoundCloud search and keeps it in a cache. Startup only prepares the cache.</dd>
+<dt>Documented</dt><dd>Partly. <a href="https://docs.searxng.org/user/configured_engines.html">Documentation</a> <a href="https://github.com/searxng/searxng/blob/8c8aba8cf50c74399d1ba7a86e0953ab32dbc3f3/searx/engines/soundcloud.py#L116">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+searxng+2027.1.2-010a6fd67%2C+soundcloud.com%2C+a-v2.sndcdn.com&amp;body=Entry%3A+searxng+2027.1.2-010a6fd67%2C+soundcloud.com%2C+a-v2.sndcdn.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<p>Contacted by 2025.4.4-9424bac03, 2025.4.6-8c8aba8cf, not by 2027.1.2-010a6fd67.</p>
+<section class="entry"><h3>www.wolframalpha.com</h3>
+<dl>
+<dt>Why</dt><dd>Fetches a token that the Wolfram Alpha search engine needs for later searches.</dd>
+<dt>When</dt><dd>At every start of this old release, before any search, although the engine is off by default.</dd>
+<dt>What is sent</dt><dd>A request with a fixed value. It contains no search terms.</dd>
+<dt>Turn it off</dt><dd>Update to 2025.5.3 or newer. On the old release, remove the wolframalpha engine in settings.yml, under use_default_settings, engines, remove. <a href="https://docs.searxng.org/admin/settings/settings.html">Settings documentation</a></dd>
+<dt>Stopped in</dt><dd>2025.5.3-8ef5fbca4 (2025-05-03). <a href="https://github.com/searxng/searxng/commit/bdfe1c2a158ea4d9f52391e2527078045eca9cdd">The change</a> SearXNG now fetches the token only when someone runs a Wolfram Alpha search. Startup only prepares a cache.</dd>
+<dt>Documented</dt><dd>Partly. <a href="https://docs.searxng.org/user/configured_engines.html">Documentation</a> <a href="https://github.com/searxng/searxng/blob/8c8aba8cf50c74399d1ba7a86e0953ab32dbc3f3/searx/engines/wolframalpha_noapi.py#L54">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+searxng+2027.1.2-010a6fd67%2C+www.wolframalpha.com&amp;body=Entry%3A+searxng+2027.1.2-010a6fd67%2C+www.wolframalpha.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">2027.1.2-010a6fd67</td><td role="cell" data-label="Released">2027-01-02</td><td role="cell" data-label="Recorded">2027-01-02</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">jsdelivr.net</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2026.12.25-9d6818d9a</td><td role="cell" data-label="Released">2026-12-25</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">jsdelivr.net</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2026.9.1-18af21159</td><td role="cell" data-label="Released">2026-09-01</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">jsdelivr.net</td><td role="cell" data-label="Change">New: jsdelivr.net. Gone: clearurls.xyz.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2026.9.1-248e37991</td><td role="cell" data-label="Released">2026-09-01</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">clearurls.xyz</td><td role="cell" data-label="Change">Gone: wikidata.org.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2025.12.25-da45859f3</td><td role="cell" data-label="Released">2025-12-25</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">clearurls.xyz, wikidata.org</td><td role="cell" data-label="Change">New: clearurls.xyz. Gone: sndcdn.com. Gone: soundcloud.com. Gone: wolframalpha.com.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2025.4.6-8c8aba8cf</td><td role="cell" data-label="Released">2025-04-06</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">sndcdn.com, wikidata.org, soundcloud.com, wolframalpha.com</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2025.4.4-9424bac03</td><td role="cell" data-label="Released">2025-04-04</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">wikidata.org, soundcloud.com, sndcdn.com, wolframalpha.com</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>searxng/searxng:latest</code><br>Digest <code>sha256:aea004fd5a798763c4549a0f454413a2b0e651e742365d4183d9dea1dcc3266e</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record searxng/searxng:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

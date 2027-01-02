@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>heimdall v2.8.10-ls380 contacts | who-dialed</title>
+<link rel="canonical" href="heimdall.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>heimdall <span class="release">v2.8.10-ls380</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-31, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+heimdall+v2.8.10-ls380&amp;body=Entry%3A+heimdall+v2.8.10-ls380%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:4.71%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:02</td><td role="cell" data-label="Host" class="host">appslist.heimdall.site</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">v2.8.8-ls379 or before</td></tr>
+</tbody>
+</table>
+<p>It opened the TCP ports 80, 443, 9000. Started with: /config</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>appslist.heimdall.site</h3>
+<dl>
+<dt>Why</dt><dd>Downloads the list of supported apps that Heimdall offers when you add a tile.</dd>
+<dt>When</dt><dd>While the database is set up, after an update, and at the start as long as no app of the list is in use.</dd>
+<dt>What is sent</dt><dd>A plain request for list.json. The code adds no user data.</dd>
+<dt>Turn it off</dt><dd>Put a copy of list.json on a server of your own and set APP_SOURCE to its address, with a slash at the end. Heimdall then asks that server. <a href="https://github.com/linuxserver/Heimdall/blob/v2.8.8/readme.md#running-offline">Settings documentation</a></dd>
+<dt>Documented</dt><dd>Yes. <a href="https://github.com/linuxserver/Heimdall/blob/v2.8.8/readme.md#running-offline">Documentation</a> <a href="https://github.com/linuxserver/Heimdall/blob/v2.8.8/app/SupportedApps.php#L159">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+heimdall+v2.8.10-ls380%2C+appslist.heimdall.site&amp;body=Entry%3A+heimdall+v2.8.10-ls380%2C+appslist.heimdall.site%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">v2.8.10-ls380</td><td role="cell" data-label="Released">2026-12-31</td><td role="cell" data-label="Recorded">2026-12-31</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">heimdall.site</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v2.8.9-ls379</td><td role="cell" data-label="Released">2026-12-27</td><td role="cell" data-label="Recorded">2026-12-27</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">heimdall.site</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v2.8.8-ls379</td><td role="cell" data-label="Released">2026-12-25</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">heimdall.site</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>lscr.io/linuxserver/heimdall:latest</code><br>Digest <code>sha256:2d5eb10e7f7d04d5ffadf371efa01049000a0264ec9e4ca5a856fa71546455fa</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record lscr.io/linuxserver/heimdall:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

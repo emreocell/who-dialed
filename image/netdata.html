@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>netdata v2.13.0-857-nightly contacts | who-dialed</title>
+<link rel="canonical" href="netdata.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>netdata <span class="release">v2.13.0-857-nightly</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+netdata+v2.13.0-857-nightly&amp;body=Entry%3A+netdata+v2.13.0-857-nightly%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:6.67%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:04</td><td role="cell" data-label="Host" class="host">agent-events.netdata.cloud</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">2.3.1</td></tr>
+</tbody>
+</table>
+<p>It opened the TCP ports 4317, 8125, 19999. Started with its default settings.</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>agent-events.netdata.cloud</h3>
+<dl>
+<dt>Why</dt><dd>Reports Netdata Agent starts, previous shutdowns and crashes to Netdata.</dd>
+<dt>When</dt><dd>At startup, including the first one. Later duplicate reports may be skipped.</dd>
+<dt>What is sent</dt><dd>Exit cause, status, agent version, health, memory, system and hardware details, uptime, restart counts, identifiers including machine and boot IDs, and any crash details. It excludes metric samples.</dd>
+<dt>Turn it off</dt><dd>Set DISABLE_TELEMETRY=1 on the container. If the Agent was ever connected to Netdata Cloud, also set crash reports = off under [global] in netdata.conf. <a href="https://learn.netdata.cloud/docs/netdata-agent/anonymous-telemetry-events">Settings documentation</a><pre data-copy>DISABLE_TELEMETRY=1</pre> We recorded v2.13.0-907-nightly with these lines. It did not contact agent-events.netdata.cloud.</dd>
+<dt>Started in</dt><dd>2.3.1 (2025-03-24). <a href="https://github.com/netdata/netdata/pull/19912">The change</a> The release notes mention it only vaguely.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://learn.netdata.cloud/docs/netdata-agent/anonymous-telemetry-events">Documentation</a> <a href="https://github.com/netdata/netdata/blob/0253586e42e95cb2430da6e5f766278987cd938e/src/daemon/status-file.c#L1282">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+netdata+v2.13.0-857-nightly%2C+agent-events.netdata.cloud&amp;body=Entry%3A+netdata+v2.13.0-857-nightly%2C+agent-events.netdata.cloud%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="earlier">Not contacted by the newest release</h2>
+<p>Contacted by 2.3.0, 2.3.1, not by v2.13.0-857-nightly.</p>
+<section class="entry"><h3>us-east1-netdata-analytics-bi.cloudfunctions.net</h3>
+<dl>
+<dt>Why</dt><dd>Sends anonymous usage statistics about the Netdata Agent to Netdata.</dd>
+<dt>When</dt><dd>At every start, again after about two minutes, then every six hours. The documentation also lists stops and fatal errors.</dd>
+<dt>What is sent</dt><dd>Machine identifier, Netdata version and settings, operating system, kernel, container and hardware details, counts of charts, metrics and alerts, and the names of collectors and notification methods.</dd>
+<dt>Turn it off</dt><dd>Set DISABLE_TELEMETRY=1 on the container. You can also create an empty file named .opt-out-from-anonymous-statistics in /etc/netdata. <a href="https://learn.netdata.cloud/docs/netdata-agent/installation/docker">Settings documentation</a><pre data-copy>DISABLE_TELEMETRY=1</pre></dd>
+<dt>Stopped in</dt><dd>v2.6.0 (2025-07-17). <a href="https://github.com/netdata/netdata/pull/20654">The change</a> Netdata stopped sending the old analytics and uses its newer agent events system instead.</dd>
+<dt>Documented</dt><dd>Yes. <a href="https://raw.githubusercontent.com/netdata/netdata/v2.3.0/docs/netdata-agent/configuration/anonymous-telemetry-events.md">Documentation</a> <a href="https://github.com/netdata/netdata/blob/v2.3.0/src/daemon/anonymous-statistics.sh.in#L188">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+netdata+v2.13.0-857-nightly%2C+us-east1-netdata-analytics-bi.cloudfunctions.net&amp;body=Entry%3A+netdata+v2.13.0-857-nightly%2C+us-east1-netdata-analytics-bi.cloudfunctions.net%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">v2.13.0-857-nightly</td><td role="cell" data-label="Released">2026-12-25</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">netdata.cloud</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2.8.4</td><td role="cell" data-label="Released">2025-12-17</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">netdata.cloud</td><td role="cell" data-label="Change">Gone: us-east1-netdata-analytics-bi.cloudfunctions.net.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2.3.1</td><td role="cell" data-label="Released">2025-03-24</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">netdata.cloud, us-east1-netdata-analytics-bi.cloudfunctions.net</td><td role="cell" data-label="Change">New: netdata.cloud.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">2.3.0</td><td role="cell" data-label="Released">2025-03-19</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">us-east1-netdata-analytics-bi.cloudfunctions.net</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>netdata/netdata:latest</code><br>Digest <code>sha256:4cdce9a88d7e27a4d0aa9c0ffcf1b029af5e3e4cc7c8e2f7c41ef6147343f808</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record netdata/netdata:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

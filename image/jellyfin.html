@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>jellyfin 12.4 contacts | who-dialed</title>
+<link rel="canonical" href="jellyfin.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>jellyfin <span class="release">12.4</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+jellyfin+12.4&amp;body=Entry%3A+jellyfin+12.4%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:12.02%"></i><i class="mark" style="--at:12.47%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:13</td><td role="cell" data-label="Host" class="host">repo.jellyfin.org</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">10.11.5 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:14</td><td role="cell" data-label="Host" class="host">ams1.mirror.jellyfin.org</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">10.11.5 or before</td></tr>
+</tbody>
+</table>
+<p>It opened TCP port 8096. Started with its default settings.</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>repo.jellyfin.org</h3>
+<dl>
+<dt>Why</dt><dd>Checks the official plugin catalog for updates to installed plugins.</dd>
+<dt>When</dt><dd>Three seconds after startup, then every 24 hours, even if you installed no additional plugins.</dd>
+<dt>What is sent</dt><dd>A request for the plugin catalog with the Jellyfin name and version. It does not include your library inventory.</dd>
+<dt>Turn it off</dt><dd>Disable or remove the official plugin repository, or remove both default triggers from the Update Plugins scheduled task. Source shows the server respects a disabled repository. The documentation has no dedicated opt-out steps. <a href="https://github.com/jellyfin/jellyfin/blob/v12.4/Emby.Server.Implementations/Updates/InstallationManager.cs#L182">Settings documentation</a></dd>
+<dt>Documented</dt><dd>Yes. <a href="https://jellyfin.org/docs/general/server/tasks/">Documentation</a> <a href="https://github.com/jellyfin/jellyfin/blob/v12.4/Emby.Server.Implementations/Updates/InstallationManager.cs#L109">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+jellyfin+12.4%2C+repo.jellyfin.org&amp;body=Entry%3A+jellyfin+12.4%2C+repo.jellyfin.org%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>ams1.mirror.jellyfin.org</h3>
+<dl>
+<dt>Why</dt><dd>Downloads the official plugin catalog from a Jellyfin mirror to check for updates.</dd>
+<dt>When</dt><dd>At startup, then every 24 hours, if the official repository redirects the plugin check to this mirror.</dd>
+<dt>What is sent</dt><dd>A request for the plugin catalog with the Jellyfin name and version. It includes no separate telemetry.</dd>
+<dt>Turn it off</dt><dd>Disable or remove the official plugin repository, or remove the startup and interval triggers from the Update Plugins task. No separate switch for individual mirrors was found. <a href="https://github.com/jellyfin/jellyfin/blob/v12.4/Emby.Server.Implementations/Updates/InstallationManager.cs#L182">Settings documentation</a></dd>
+<dt>Documented</dt><dd>Yes. <a href="https://jellyfin.org/docs/general/server/plugins/">Documentation</a> <a href="https://github.com/jellyfin/jellyfin/blob/v12.4/Emby.Server.Implementations/Updates/InstallationManager.cs#L109">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+jellyfin+12.4%2C+ams1.mirror.jellyfin.org&amp;body=Entry%3A+jellyfin+12.4%2C+ams1.mirror.jellyfin.org%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">12.4</td><td role="cell" data-label="Released">2026-10-26</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">jellyfin.org</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">10.11.5</td><td role="cell" data-label="Released">2025-12-15</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">jellyfin.org</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>jellyfin/jellyfin:latest</code><br>Digest <code>sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record jellyfin/jellyfin:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>immich-machine-learning v4.0.1 contacts | who-dialed</title>
+<link rel="canonical" href="immich-machine-learning.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>immich-machine-learning <span class="release">v4.0.1</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+immich-machine-learning+v4.0.1&amp;body=Entry%3A+immich-machine-learning+v4.0.1%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<p class="nobody">It contacted nobody in 15 minutes.</p>
+<p>It opened TCP port 3003. Started with its default settings.</p>
+<h2 id="earlier">Not contacted by the newest release</h2>
+<p>Contacted by v3.3.0, v3.3.5, not by v4.0.1.</p>
+<section class="entry"><h3>mobile.events.data.microsoft.com</h3>
+<dl>
+<dt>Why</dt><dd>Sends telemetry to Microsoft from the bundled ONNX Runtime machine learning library.</dd>
+<dt>When</dt><dd>When the machine learning worker starts, once per process. Further events go in batches, independently of user activity.</dd>
+<dt>What is sent</dt><dd>A hashed persistent device ID when available, session ID, runtime version, OS and hardware details. Other events depend on runtime activity. The startup event contains no photos or image embeddings.</dd>
+<dt>Turn it off</dt><dd>Set ORT_DISABLE_TELEMETRY=1 on the immich-machine-learning container and recreate it. Immich v3.3.6 disabled this telemetry by default. IMMICH_TELEMETRY_INCLUDE and IMMICH_TELEMETRY_EXCLUDE control separate server instrumentation. <a href="https://github.com/microsoft/onnxruntime/blob/v1.30.0/docs/Privacy.md">Settings documentation</a><pre data-copy>ORT_DISABLE_TELEMETRY=1</pre> We recorded v3.3.5 with these lines. It did not contact mobile.events.data.microsoft.com.</dd>
+<dt>Started in</dt><dd>v3.3.0 (2026-10-07). <a href="https://github.com/immich-app/immich/pull/31563">The change</a> The release notes do not mention it.</dd>
+<dt>Stopped in</dt><dd>v3.3.6 (2026-11-04). <a href="https://github.com/immich-app/immich/pull/32956">The change</a> The release notes explain it: ONNX Runtime had enabled telemetry by default in a recent release.</dd>
+<dt>Documented</dt><dd>We found no documentation of it (checked 2026-12-26). <a href="https://github.com/microsoft/onnxruntime/blob/v1.30.0/onnxruntime/core/platform/posix/telemetry.cc#L463">Source code</a></dd>
+<dt>Also contacted by</dt><dd>earlier releases of <a href="libretranslate.html">libretranslate</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+immich-machine-learning+v4.0.1%2C+mobile.events.data.microsoft.com&amp;body=Entry%3A+immich-machine-learning+v4.0.1%2C+mobile.events.data.microsoft.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">v4.0.1</td><td role="cell" data-label="Released">2026-12-21</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">nobody</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v3.3.6</td><td role="cell" data-label="Released">2026-11-04</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">nobody</td><td role="cell" data-label="Change">Gone: microsoft.com.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v3.3.5</td><td role="cell" data-label="Released">2026-10-21</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">microsoft.com</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v3.3.0</td><td role="cell" data-label="Released">2026-10-07</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">microsoft.com</td><td role="cell" data-label="Change">New: microsoft.com.</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">v3.2.4</td><td role="cell" data-label="Released">2026-09-28</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">nobody</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>ghcr.io/immich-app/immich-machine-learning:v4.0.1</code><br>Digest <code>sha256:0d8d2f2fcb6da353f4b1ed033300f96748b4a22153bea0d7c47f95053637ccc5</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record ghcr.io/immich-app/immich-machine-learning:v4.0.1</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

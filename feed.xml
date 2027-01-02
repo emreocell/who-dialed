@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>who-dialed: what container images start and stop contacting</title>
+<id>urn:uuid:614d5b6a-7403-5e44-8c62-4931b23e9a77</id>
+<updated>2026-12-26T00:00:00Z</updated>
+<author><name>who-dialed</name></author>
+<link rel="alternate" type="text/html" href="changes.html"/>
+<link rel="self" type="application/atom+xml" href="feed.xml"/>
+<entry>
+<title>libretranslate 5c6668ebcb06 no longer contacts microsoft.com</title>
+<id>urn:uuid:47ca9a52-a00b-5d17-be6e-d32c40a48e3d</id>
+<updated>2026-12-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/libretranslate.html"/>
+<content type="text">libretranslate 5c6668ebcb06 no longer contacts microsoft.com (mobile.events.data.microsoft.com). c8c79a3cb672 did. LibreTranslate now turns this telemetry off by default. The change came after v1.11.0. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>libretranslate v1.10.0 contacts microsoft.com</title>
+<id>urn:uuid:6c7e03f4-55b1-5780-b5bf-6bc6b9639efc</id>
+<updated>2026-11-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/libretranslate.html"/>
+<content type="text">libretranslate v1.10.0 contacts microsoft.com (mobile.events.data.microsoft.com). v1.9.6 did not. Sends usage telemetry from the bundled ONNX Runtime library to Microsoft. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>home-assistant 2026.11.0 contacts hacs.xyz</title>
+<id>urn:uuid:d9ef1614-9829-501b-9986-1899c5824c40</id>
+<updated>2026-11-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/home-assistant.html"/>
+<content type="text">home-assistant 2026.11.0 contacts hacs.xyz (data-v2.hacs.xyz). 2026.10.4 did not. Downloads the Marketplace catalog of community repositories, including removed and critical repository lists. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>immich-machine-learning v3.3.6 no longer contacts microsoft.com</title>
+<id>urn:uuid:545f2cd7-d519-50a0-9d39-3a3be54e63e1</id>
+<updated>2026-11-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/immich-machine-learning.html"/>
+<content type="text">immich-machine-learning v3.3.6 no longer contacts microsoft.com (mobile.events.data.microsoft.com). v3.3.5 did. The release notes explain it: ONNX Runtime had enabled telemetry by default in a recent release. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>directus 12.6.0 contacts directus.com</title>
+<id>urn:uuid:0ec7b568-0b06-53b2-8ea0-9517605b58b5</id>
+<updated>2026-10-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/directus.html"/>
+<content type="text">directus 12.6.0 contacts directus.com (telemetry.directus.com). 12.5.1 did not. Reports Directus installation details and aggregate usage statistics. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>directus 12.6.0 no longer contacts directus.io</title>
+<id>urn:uuid:2b0d45ee-2317-5fdd-954a-7c3bf5825f66</id>
+<updated>2026-10-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/directus.html"/>
+<content type="text">directus 12.6.0 no longer contacts directus.io (telemetry.directus.io). 12.5.1 did. Directus changed the default telemetry address from telemetry.directus.io to telemetry.directus.com. The reports continue. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>immich-machine-learning v3.3.0 contacts microsoft.com</title>
+<id>urn:uuid:ba38bb56-d28e-5c0a-aa8f-770986cd656f</id>
+<updated>2026-10-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/immich-machine-learning.html"/>
+<content type="text">immich-machine-learning v3.3.0 contacts microsoft.com (mobile.events.data.microsoft.com). v3.2.4 did not. Sends telemetry to Microsoft from the bundled ONNX Runtime machine learning library. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>searxng 2026.9.1-18af21159 contacts jsdelivr.net</title>
+<id>urn:uuid:eace7b1d-11fd-5e93-ae06-ee2819946e24</id>
+<updated>2026-09-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/searxng.html"/>
+<content type="text">searxng 2026.9.1-18af21159 contacts jsdelivr.net (cdn.jsdelivr.net). 2026.9.1-248e37991 did not. Downloads ClearURLs rules that remove tracking parameters from search result links. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>searxng 2026.9.1-18af21159 no longer contacts clearurls.xyz</title>
+<id>urn:uuid:e8205a80-77d2-5241-a0b0-0677d531856f</id>
+<updated>2026-09-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/searxng.html"/>
+<content type="text">searxng 2026.9.1-18af21159 no longer contacts clearurls.xyz (rules1.clearurls.xyz). 2026.9.1-248e37991 did. SearXNG now tries cdn.jsdelivr.net first. The rules1.clearurls.xyz address remains as the last fallback. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>searxng 2026.9.1-248e37991 no longer contacts wikidata.org</title>
+<id>urn:uuid:e1fe8a17-dc90-51e4-a69a-789d8869b55e</id>
+<updated>2026-09-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/searxng.html"/>
+<content type="text">searxng 2026.9.1-248e37991 no longer contacts wikidata.org (query.wikidata.org). 2025.12.25-da45859f3 did. SearXNG now ships the Wikidata property names in its own data files, so the query at start is gone. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>tautulli v2.18.0 no longer contacts google-analytics.com</title>
+<id>urn:uuid:d7309c55-53ef-58cd-a808-21fc76b7ab8f</id>
+<updated>2026-08-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/tautulli.html"/>
+<content type="text">tautulli v2.18.0 no longer contacts google-analytics.com (www.google-analytics.com). v2.17.2 did. Tautulli sends analytics only after the setup wizard. The wizard and the settings page have a switch for it. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>tautulli v2.18.0 no longer contacts plex.tv</title>
+<id>urn:uuid:7709f2f7-3e8d-55ba-a841-d28453096bb6</id>
+<updated>2026-08-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/tautulli.html"/>
+<content type="text">tautulli v2.18.0 no longer contacts plex.tv. v2.17.2 did. Tautulli sends analytics, including this lookup, only after the user completes the setup wizard. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>metabase v0.63.1.3 no longer contacts liquibase.com</title>
+<id>urn:uuid:3f7e094f-b234-5ef5-8aa1-a55048656194</id>
+<updated>2026-07-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/metabase.html"/>
+<content type="text">metabase v0.63.1.3 no longer contacts liquibase.com (config-endpoint.liquibase.com, config.liquibase.com). v0.63.1.2 did. Metabase now turns off Liquibase usage analytics in its own code. The fix also went into v0.62.5.2 and v0.61.9. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>libretranslate v1.9.6 contacts github.com</title>
+<id>urn:uuid:8248a88f-009c-57e2-ab3f-f1f7eefea802</id>
+<updated>2026-05-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/libretranslate.html"/>
+<content type="text">libretranslate v1.9.6 contacts github.com. v1.8.3 did not. Downloads the MiniSBD models that split text into sentences. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>libretranslate v1.9.6 contacts release-assets.githubusercontent.com</title>
+<id>urn:uuid:7dc425bc-4565-5f9f-8d21-1dcfa63315ed</id>
+<updated>2026-05-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/libretranslate.html"/>
+<content type="text">libretranslate v1.9.6 contacts release-assets.githubusercontent.com. v1.8.3 did not. Downloads the MiniSBD models that split text into sentences. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>portainer 2.41.0 contacts portainer-io-assets.sfo2.digitaloceanspaces.com</title>
+<id>urn:uuid:3ec84f8c-7311-58d7-a139-f4d02ebb965f</id>
+<updated>2026-04-29T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/portainer.html"/>
+<content type="text">portainer 2.41.0 contacts portainer-io-assets.sfo2.digitaloceanspaces.com. 2.40.0 did not. Downloads the message of the day that Portainer shows in its interface. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>n8n 2.18.0 no longer contacts posthog.com</title>
+<id>urn:uuid:92738cca-0f5f-5043-938a-151da6614278</id>
+<updated>2026-04-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/n8n.html"/>
+<content type="text">n8n 2.18.0 no longer contacts posthog.com (us.i.posthog.com). 2.17.3 did. n8n changed its default PostHog address from us.i.posthog.com to ph.n8n.io. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>home-assistant 2026.2.0 no longer contacts raw.githubusercontent.com</title>
+<id>urn:uuid:1e2adf3d-a5b2-5915-b3c8-b69e85e199fb</id>
+<updated>2026-02-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/home-assistant.html"/>
+<content type="text">home-assistant 2026.2.0 no longer contacts raw.githubusercontent.com. 2026.1.3 did. The cloud integration moved to hass-nabucasa 1.12.0 and OpenAI data classes. It no longer imports LiteLLM. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>bazarr v1.5.5-ls335 contacts jsdelivr.net</title>
+<id>urn:uuid:7912fbc9-ed96-509b-8630-879c11818659</id>
+<updated>2026-02-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/bazarr.html"/>
+<content type="text">bazarr v1.5.5-ls335 contacts jsdelivr.net (cdn.jsdelivr.net). v1.5.4-ls334 did not. Downloads Bazarr&#x27;s announcements feed to show in the application. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>bazarr v1.5.5-ls335 no longer contacts statically.io</title>
+<id>urn:uuid:fc8ada48-275c-5c46-85ab-97c030ffadd1</id>
+<updated>2026-02-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/bazarr.html"/>
+<content type="text">bazarr v1.5.5-ls335 no longer contacts statically.io (cdn.statically.io). v1.5.4-ls334 did. Bazarr now downloads the same announcements file from cdn.jsdelivr.net. The release notes give improved reliability as the reason. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>bazarr v1.5.4-ls334 contacts statically.io</title>
+<id>urn:uuid:7ce38eb5-e250-54a0-93f0-e2a3cd5f870a</id>
+<updated>2026-01-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/bazarr.html"/>
+<content type="text">bazarr v1.5.4-ls334 contacts statically.io (cdn.statically.io). v1.5.3-ls329 did not. Downloads the announcements that Bazarr shows on its System page. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>bazarr v1.5.4-ls334 no longer contacts raw.githubusercontent.com</title>
+<id>urn:uuid:45d24acb-3d45-57e2-8d0f-9ce54fcfa8ad</id>
+<updated>2026-01-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/bazarr.html"/>
+<content type="text">bazarr v1.5.4-ls334 no longer contacts raw.githubusercontent.com. v1.5.3-ls329 did. Bazarr now loads announcements through a CDN. It contacts GitHub directly only if the CDN request fails. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>searxng 2025.12.25-da45859f3 contacts clearurls.xyz</title>
+<id>urn:uuid:6971b71c-6f1b-5139-88c0-f2d58c8b848d</id>
+<updated>2025-12-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/searxng.html"/>
+<content type="text">searxng 2025.12.25-da45859f3 contacts clearurls.xyz (rules1.clearurls.xyz). 2025.4.6-8c8aba8cf did not. Downloads the ClearURLs rules that remove tracking parameters from result links. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>searxng 2025.12.25-da45859f3 no longer contacts sndcdn.com</title>
+<id>urn:uuid:fff717d5-43df-5f99-bb3c-0fe81ecf3ada</id>
+<updated>2025-12-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/searxng.html"/>
+<content type="text">searxng 2025.12.25-da45859f3 no longer contacts sndcdn.com (a-v2.sndcdn.com). 2025.4.6-8c8aba8cf did. SearXNG now fetches the client ID on the first SoundCloud search and keeps it in a cache. Startup only prepares the cache. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>searxng 2025.12.25-da45859f3 no longer contacts soundcloud.com</title>
+<id>urn:uuid:94d43542-b704-5dcc-893e-fe1202284072</id>
+<updated>2025-12-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/searxng.html"/>
+<content type="text">searxng 2025.12.25-da45859f3 no longer contacts soundcloud.com. 2025.4.6-8c8aba8cf did. SearXNG now fetches the client ID on the first SoundCloud search and keeps it in a cache. Startup only prepares the cache. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>searxng 2025.12.25-da45859f3 no longer contacts wolframalpha.com</title>
+<id>urn:uuid:e362b4c2-3d48-51bb-9336-dd35d3ec01ce</id>
+<updated>2025-12-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/searxng.html"/>
+<content type="text">searxng 2025.12.25-da45859f3 no longer contacts wolframalpha.com (www.wolframalpha.com). 2025.4.6-8c8aba8cf did. SearXNG now fetches the token only when someone runs a Wolfram Alpha search. Startup only prepares a cache. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>netdata 2.8.4 no longer contacts us-east1-netdata-analytics-bi.cloudfunctions.net</title>
+<id>urn:uuid:2e3d3d99-2532-5e74-b74a-dbd3e7491131</id>
+<updated>2025-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/netdata.html"/>
+<content type="text">netdata 2.8.4 no longer contacts us-east1-netdata-analytics-bi.cloudfunctions.net. 2.3.1 did. Netdata stopped sending the old analytics and uses its newer agent events system instead. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>keycloak 26.4.0 contacts liquibase.com</title>
+<id>urn:uuid:51417090-edf2-5dbb-b8b0-d66c308c5121</id>
+<updated>2025-09-30T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/keycloak.html"/>
+<content type="text">keycloak 26.4.0 contacts liquibase.com (config.liquibase.com, config-endpoint.liquibase.com). 26.3.5 did not. Fetches the usage analytics settings of Liquibase, the library Keycloak uses to create and update its database. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>traccar 6.10.0 no longer contacts liquibase.com</title>
+<id>urn:uuid:98fa4770-5718-5aa3-a902-858457fe12d2</id>
+<updated>2025-09-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/traccar.html"/>
+<content type="text">traccar 6.10.0 no longer contacts liquibase.com (config.liquibase.com, config-endpoint.liquibase.com). 6.9.1 did. Traccar turns off Liquibase usage analytics in its own code. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>traccar 6.9.1 contacts liquibase.com</title>
+<id>urn:uuid:eb3589a8-fe12-5f07-82a1-fcc471aeeaa0</id>
+<updated>2025-08-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/traccar.html"/>
+<content type="text">traccar 6.9.1 contacts liquibase.com (config.liquibase.com, config-endpoint.liquibase.com). 6.8.1 did not. Fetched the usage analytics settings of Liquibase, the library Traccar uses to create and update its database. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>metabase v0.55.10 contacts liquibase.com</title>
+<id>urn:uuid:67b37b75-8acc-5626-9506-3278fbe1928b</id>
+<updated>2025-07-29T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/metabase.html"/>
+<content type="text">metabase v0.55.10 contacts liquibase.com (config.liquibase.com, config-endpoint.liquibase.com). v0.55.9 did not. Fetches the usage analytics settings of Liquibase, the library Metabase uses for database migrations. Recorded for 15 minutes without a user.</content>
+</entry>
+<entry>
+<title>netdata 2.3.1 contacts netdata.cloud</title>
+<id>urn:uuid:b7eb1e0e-ea3f-5537-8e9d-5191a1e9dfb3</id>
+<updated>2025-03-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="image/netdata.html"/>
+<content type="text">netdata 2.3.1 contacts netdata.cloud (agent-events.netdata.cloud). 2.3.0 did not. Reports Netdata Agent starts, previous shutdowns and crashes to Netdata. Recorded for 15 minutes without a user.</content>
+</entry>
+</feed>

@@ -1,0 +1,6082 @@
+{
+ "format": 1,
+ "images": [
+  {
+   "image": "actual",
+   "ref": "actualbudget/actual-server:latest",
+   "digest": "sha256:aba87f6e8ab3461654e1b634806fc46ff45358d39b27e00af8ba9a06c086ae89",
+   "version": "27.1.0",
+   "released": "2027-01-01",
+   "recorded": "2027-01-01T21:45:01Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "26.12.0",
+     "recorded": "2026-12-26T05:47:12Z",
+     "sites": []
+    },
+    {
+     "version": "27.1.0",
+     "recorded": "2027-01-01T21:45:01Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "adguard-home",
+   "ref": "adguard/adguardhome:latest",
+   "digest": "sha256:3b4649c9b1488ba0f4aca57c9a054bf70af1d712d34accd061c7d6fb7e450eb5",
+   "version": "v1.0.3",
+   "released": "2026-12-21",
+   "recorded": "2026-12-26T05:45:48Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v1.0.3",
+     "recorded": "2026-12-26T05:45:48Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "adminer",
+   "ref": "adminer:latest",
+   "digest": "sha256:2a6a3a87ce0676808d8eab1558aab09bc4603fb0dbd764be25d5a957b6663296",
+   "version": "6.3.4",
+   "released": "2026-12-26",
+   "recorded": "2026-12-27T10:22:18Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "6.3.2",
+     "recorded": "2026-12-26T05:49:06Z",
+     "sites": []
+    },
+    {
+     "version": "6.3.4",
+     "recorded": "2026-12-27T10:22:18Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "airsonic-advanced",
+   "ref": "lscr.io/linuxserver/airsonic-advanced:latest",
+   "digest": "sha256:05ab3464406da71d377a8aef10a509022becbde3f6da1efece5f73bcb8ba3fc4",
+   "version": "11.1.4-ls201",
+   "released": "2026-12-05",
+   "recorded": "2026-12-26T05:49:36Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "11.1.4-ls201",
+     "recorded": "2026-12-26T05:49:36Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "alertmanager",
+   "ref": "quay.io/prometheus/alertmanager:latest",
+   "digest": "sha256:03d4e362b9948eee910802ddac55f9175b320862a2de1fdef5206c3213875a09",
+   "version": "v0.35.1",
+   "released": "2026-11-24",
+   "recorded": "2026-12-26T05:49:25Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v0.35.1",
+     "recorded": "2026-12-26T05:49:25Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "alist",
+   "ref": "xhofe/alist:latest",
+   "digest": "sha256:e207f30dee35008df26223905b52f11e1e361c4b2b8e24a370dbef62a45aadd8",
+   "version": "v3.71.0",
+   "released": "2026-12-31",
+   "recorded": "2026-12-31T11:02:20Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v3.70.0",
+     "recorded": "2026-12-26T05:49:26Z",
+     "sites": []
+    },
+    {
+     "version": "v3.71.0",
+     "recorded": "2026-12-31T11:02:20Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "answer",
+   "ref": "apache/answer:latest",
+   "digest": "sha256:9ef3a188823fff8e7fb1e3ebc00be7555a9cfd336c59c24c447b2f01ace1c46a",
+   "version": "2.0.4",
+   "released": "2026-12-21",
+   "recorded": "2026-12-26T05:49:26Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.0.4",
+     "recorded": "2026-12-26T05:49:26Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "anythingllm",
+   "ref": "mintplexlabs/anythingllm:latest",
+   "digest": "sha256:4ab076c8e539907c2e8d90d02e99a7033ce4bf0dd75d896b56d4233c027effd9",
+   "version": "4ab076c8e539",
+   "released": "2027-01-02",
+   "recorded": "2027-01-02T10:29:35Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "models.dev",
+     "host": "models.dev",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "image of 2026-12-24 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "raw.githubusercontent.com",
+     "host": "raw.githubusercontent.com",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "image of 2026-12-24 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "posthog.com",
+     "host": "app.posthog.com",
+     "first_s": 12,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "image of 2026-12-24 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "DISABLE_TELEMETRY": "true"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4dab68427a7d",
+     "recorded": "2026-12-26T08:48:53Z",
+     "sites": [
+      "models.dev",
+      "raw.githubusercontent.com",
+      "posthog.com"
+     ]
+    },
+    {
+     "version": "f9928e5cdde3",
+     "recorded": "2026-12-30T21:29:39Z",
+     "sites": [
+      "models.dev",
+      "raw.githubusercontent.com",
+      "posthog.com"
+     ]
+    },
+    {
+     "version": "912f0a41f0ab",
+     "recorded": "2026-12-31T11:03:00Z",
+     "sites": [
+      "models.dev",
+      "raw.githubusercontent.com",
+      "posthog.com"
+     ]
+    },
+    {
+     "version": "13d5eae19677",
+     "recorded": "2026-12-31T21:28:03Z",
+     "sites": [
+      "models.dev",
+      "raw.githubusercontent.com",
+      "posthog.com"
+     ]
+    },
+    {
+     "version": "bf38d75eaa6f",
+     "recorded": "2027-01-01T11:12:21Z",
+     "sites": [
+      "models.dev",
+      "raw.githubusercontent.com",
+      "posthog.com"
+     ]
+    },
+    {
+     "version": "4ab076c8e539",
+     "recorded": "2027-01-02T10:29:35Z",
+     "sites": [
+      "models.dev",
+      "raw.githubusercontent.com",
+      "posthog.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "artemis",
+   "ref": "apache/artemis:latest",
+   "digest": "sha256:6ab6342e05768a6b174b5c55fd0bf89276e69709f217f52cb5b5344e25d1aa6f",
+   "version": "2.58.0",
+   "released": "2026-12-22",
+   "recorded": "2026-12-26T06:30:03Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.58.0",
+     "recorded": "2026-12-26T06:30:03Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "audiobookshelf",
+   "ref": "ghcr.io/advplyr/audiobookshelf:latest",
+   "digest": "sha256:75bb72d40f0bc36791f24c3a1aef95cd4ddab3e1e39ad5eab9ea4fca91a9ef69",
+   "version": "3.0.1",
+   "released": "2026-12-22",
+   "recorded": "2026-12-26T05:49:52Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "3.0.1",
+     "recorded": "2026-12-26T05:49:52Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "authelia",
+   "ref": "authelia/authelia:latest",
+   "digest": "sha256:bd97cff4fcbf715b5ff1f9ae286afbe6033afce385302520b0368122d43a6f54",
+   "version": "4.39.28",
+   "released": "2026-09-17",
+   "recorded": "2026-12-26T08:31:02Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "cloudflare.com",
+     "host": "time.cloudflare.com",
+     "first_s": 1,
+     "ports": [
+      "udp/123"
+     ],
+     "answered": null,
+     "not_in": "",
+     "since": "4.39.28 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "AUTHELIA_NTP_DISABLE_STARTUP_CHECK": "true"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4.39.28",
+     "recorded": "2026-12-26T08:31:02Z",
+     "sites": [
+      "cloudflare.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "authentik",
+   "ref": "ghcr.io/goauthentik/server:2026.11",
+   "digest": "sha256:14657b22a2a406c7f33bf4884c6bef5ae69ac328fd9e8df183adccd9b28f1c9d",
+   "version": "2026.11.1",
+   "released": "2026-12-17",
+   "recorded": "2026-12-26T08:31:17Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "goauthentik.io",
+     "host": "goauthentik.io",
+     "first_s": 136,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2026.11.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "AUTHENTIK_DISABLE_STARTUP_ANALYTICS": "true",
+      "AUTHENTIK_DISABLE_UPDATE_CHECK": "true"
+     }
+    },
+    {
+     "site": "goauthentik.io",
+     "host": "version.goauthentik.io",
+     "first_s": 148,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2026.11.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "AUTHENTIK_DISABLE_STARTUP_ANALYTICS": "true",
+      "AUTHENTIK_DISABLE_UPDATE_CHECK": "true"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2026.11.1",
+     "recorded": "2026-12-26T08:31:17Z",
+     "sites": [
+      "goauthentik.io"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "babybuddy",
+   "ref": "lscr.io/linuxserver/babybuddy:latest",
+   "digest": "sha256:0797c5d21e353813c3dbfad0c26ac9ceac38684b5c4e35e732205fb20b7f3418",
+   "version": "v2.11.0-ls266",
+   "released": "2026-12-28",
+   "recorded": "2026-12-28T11:37:30Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v2.11.0-ls265",
+     "recorded": "2026-12-26T05:49:53Z",
+     "sites": []
+    },
+    {
+     "version": "v2.11.0-ls266",
+     "recorded": "2026-12-28T11:37:30Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "bazarr",
+   "ref": "lscr.io/linuxserver/bazarr:latest",
+   "digest": "sha256:8407a4208d7588b6dea994dec1e51268cf749c88d2931239d720fe01f0c44966",
+   "version": "v1.6.3-ls380",
+   "released": "2027-01-01",
+   "recorded": "2027-01-01T21:44:48Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "github.com",
+     "host": "api.github.com",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v1.5.3-ls329 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "jsdelivr.net",
+     "host": "cdn.jsdelivr.net",
+     "first_s": 5,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v1.5.5",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v1.5.3-ls329",
+     "recorded": "2026-12-26T10:33:49Z",
+     "sites": [
+      "github.com",
+      "raw.githubusercontent.com"
+     ]
+    },
+    {
+     "version": "v1.5.4-ls334",
+     "recorded": "2026-12-26T10:35:35Z",
+     "sites": [
+      "github.com",
+      "statically.io"
+     ]
+    },
+    {
+     "version": "v1.5.5-ls335",
+     "recorded": "2026-12-26T10:35:35Z",
+     "sites": [
+      "github.com",
+      "jsdelivr.net"
+     ]
+    },
+    {
+     "version": "v1.6.3-ls378",
+     "recorded": "2026-12-26T08:45:39Z",
+     "sites": [
+      "github.com",
+      "jsdelivr.net"
+     ]
+    },
+    {
+     "version": "v1.6.3-ls379",
+     "recorded": "2026-12-30T10:49:40Z",
+     "sites": [
+      "github.com",
+      "jsdelivr.net"
+     ]
+    },
+    {
+     "version": "v1.6.3-ls380",
+     "recorded": "2027-01-01T21:44:48Z",
+     "sites": [
+      "github.com",
+      "jsdelivr.net"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "caddy",
+   "ref": "caddy:latest",
+   "digest": "sha256:ba5419d52b77fc3e52d78418342ed27f009d9d36dbae790d12a5dfbbde1b4ab7",
+   "version": "v2.11.9",
+   "released": "2026-11-05",
+   "recorded": "2026-12-26T05:49:35Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v2.11.9",
+     "recorded": "2026-12-26T05:49:35Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "calibre-web",
+   "ref": "lscr.io/linuxserver/calibre-web:latest",
+   "digest": "sha256:60711b15da963d6eba6484bff4cf5fc8a651b18ed57a88164567768b5aa815e5",
+   "version": "0.6.28-ls417",
+   "released": "2026-12-31",
+   "recorded": "2026-12-31T21:27:40Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "0.6.28-ls415",
+     "recorded": "2026-12-26T05:49:35Z",
+     "sites": []
+    },
+    {
+     "version": "0.6.28-ls416",
+     "recorded": "2026-12-27T10:22:31Z",
+     "sites": []
+    },
+    {
+     "version": "0.6.28-ls417",
+     "recorded": "2026-12-31T21:27:40Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "changedetection",
+   "ref": "dgtlmoon/changedetection.io:latest",
+   "digest": "sha256:ec6510a6f983c9e472f88ab063c2b74b50d498b39ca57d0a1dd9c6051222b9be",
+   "version": "0.71.5",
+   "released": "2026-12-22",
+   "recorded": "2026-12-26T09:00:56Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "changedetection.io",
+     "host": "changedetection.io",
+     "first_s": 3,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "0.51.4 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "ycombinator.com",
+     "host": "news.ycombinator.com",
+     "first_s": 3,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "0.51.4 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "0.51.4",
+     "recorded": "2026-12-26T10:35:35Z",
+     "sites": [
+      "changedetection.io",
+      "ycombinator.com"
+     ]
+    },
+    {
+     "version": "0.71.5",
+     "recorded": "2026-12-26T09:00:56Z",
+     "sites": [
+      "changedetection.io",
+      "ycombinator.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "chroma",
+   "ref": "chromadb/chroma:latest",
+   "digest": "sha256:1e0b73a187a28757c572acba508c46f48c9e8b0acaf5c20e6d95cdedce1acdf6",
+   "version": "1e0b73a187a2",
+   "released": "2026-05-05",
+   "recorded": "2026-12-26T05:49:53Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "1e0b73a187a2",
+     "recorded": "2026-12-26T05:49:53Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "clickhouse",
+   "ref": "clickhouse/clickhouse-server:latest",
+   "digest": "sha256:bc028de4d3458a6ccf9c244d79fd9fa848a28b7108294ebef60033c5f46c9e68",
+   "version": "26.12.15.4",
+   "released": "2027-01-02",
+   "recorded": "2027-01-02T10:29:09Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "26.12.7.8",
+     "recorded": "2026-12-26T05:49:53Z",
+     "sites": []
+    },
+    {
+     "version": "26.12.8.12",
+     "recorded": "2026-12-26T14:14:24Z",
+     "sites": []
+    },
+    {
+     "version": "26.12.9.19",
+     "recorded": "2026-12-27T10:22:33Z",
+     "sites": []
+    },
+    {
+     "version": "26.12.10.4",
+     "recorded": "2026-12-28T11:37:27Z",
+     "sites": []
+    },
+    {
+     "version": "26.12.11.7",
+     "recorded": "2026-12-29T11:03:57Z",
+     "sites": []
+    },
+    {
+     "version": "26.12.12.6",
+     "recorded": "2026-12-30T10:49:43Z",
+     "sites": []
+    },
+    {
+     "version": "26.12.13.5",
+     "recorded": "2026-12-31T11:02:31Z",
+     "sites": []
+    },
+    {
+     "version": "26.12.14.7",
+     "recorded": "2027-01-01T11:11:57Z",
+     "sites": []
+    },
+    {
+     "version": "26.12.15.4",
+     "recorded": "2027-01-02T10:29:09Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "code-server",
+   "ref": "lscr.io/linuxserver/code-server:latest",
+   "digest": "sha256:a7793de717dd29d06c4bc15f99ff0a2bd304954592534ae9694f1b87f1b7a1b3",
+   "version": "4.151.0-ls387",
+   "released": "2026-12-26",
+   "recorded": "2026-12-27T00:54:39Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4.151.0-ls386",
+     "recorded": "2026-12-26T05:49:54Z",
+     "sites": []
+    },
+    {
+     "version": "4.151.0-ls387",
+     "recorded": "2026-12-27T00:54:39Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "couchdb",
+   "ref": "couchdb:3",
+   "digest": "sha256:5f8a06dd9abc87a90bebd86aee882d402314d68ebc3149b916f82677d63ade8e",
+   "version": "3.5.4",
+   "released": "2026-12-19",
+   "recorded": "2026-12-26T05:49:53Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {
+    "localhost": 1
+   },
+   "releases": [
+    {
+     "version": "3.5.4",
+     "recorded": "2026-12-26T05:49:53Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "dashy",
+   "ref": "lissy93/dashy:latest",
+   "digest": "sha256:aa0fbcc63a3158f9a0ed52e312691e98f224d819312fe85637c1456a42c33100",
+   "version": "4.11.0",
+   "released": "2026-12-31",
+   "recorded": "2026-12-31T21:27:28Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "raw.githubusercontent.com",
+     "host": "raw.githubusercontent.com",
+     "first_s": 1,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "4.10.10 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4.10.10",
+     "recorded": "2026-12-26T10:16:49Z",
+     "sites": [
+      "raw.githubusercontent.com"
+     ]
+    },
+    {
+     "version": "4.10.11",
+     "recorded": "2026-12-29T00:14:51Z",
+     "sites": [
+      "raw.githubusercontent.com"
+     ]
+    },
+    {
+     "version": "4.10.17",
+     "recorded": "2026-12-29T21:52:15Z",
+     "sites": [
+      "raw.githubusercontent.com"
+     ]
+    },
+    {
+     "version": "4.11.0",
+     "recorded": "2026-12-31T21:27:28Z",
+     "sites": [
+      "raw.githubusercontent.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "directus",
+   "ref": "directus/directus:latest",
+   "digest": "sha256:6bb943bdbcbce928bde9e58c7c66c93e939f2178b4731eba3e6ca2d1aeae5365",
+   "version": "12.8.0",
+   "released": "2026-12-21",
+   "recorded": "2026-12-26T08:46:22Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "npmjs.org",
+     "host": "registry.npmjs.org",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "11.14.0 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "directus.com",
+     "host": "telemetry.directus.com",
+     "first_s": 21,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "12.6.0",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "11.14.0",
+     "recorded": "2026-12-26T10:37:38Z",
+     "sites": [
+      "npmjs.org",
+      "directus.io"
+     ]
+    },
+    {
+     "version": "12.5.1",
+     "recorded": "2026-12-26T10:37:39Z",
+     "sites": [
+      "npmjs.org",
+      "directus.io"
+     ]
+    },
+    {
+     "version": "12.6.0",
+     "recorded": "2026-12-26T10:41:14Z",
+     "sites": [
+      "npmjs.org",
+      "directus.com"
+     ]
+    },
+    {
+     "version": "12.8.0",
+     "recorded": "2026-12-26T08:46:22Z",
+     "sites": [
+      "npmjs.org",
+      "directus.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "dokuwiki",
+   "ref": "lscr.io/linuxserver/dokuwiki:latest",
+   "digest": "sha256:e490d4488c2985b00f98c32fb5e55b53764ac992533b9324aeb4493e1c6ddd79",
+   "version": "2026-07-14d-ls343",
+   "released": "2027-01-01",
+   "recorded": "2027-01-02T10:28:51Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2026-07-14d-ls342",
+     "recorded": "2026-12-26T05:49:54Z",
+     "sites": []
+    },
+    {
+     "version": "2026-07-14d-ls343",
+     "recorded": "2027-01-02T10:28:51Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "domoticz",
+   "ref": "domoticz/domoticz:stable",
+   "digest": "sha256:abf4c98e4398a45a0b4f154d5322af6337b76172c1449118e524c0a240594f5b",
+   "version": "2027.1",
+   "released": "2027-01-01",
+   "recorded": "2027-01-01T21:44:49Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2026.4",
+     "recorded": "2026-12-26T05:49:54Z",
+     "sites": []
+    },
+    {
+     "version": "2027.1",
+     "recorded": "2027-01-01T21:44:49Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "drawio",
+   "ref": "jgraph/drawio:latest",
+   "digest": "sha256:81fd604e330b2c96fd057a7225361e2032b95a9bdafaeb19c84906fccd9a112d",
+   "version": "33.0.9",
+   "released": "2026-12-23",
+   "recorded": "2026-12-26T05:49:54Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "33.0.9",
+     "recorded": "2026-12-26T05:49:54Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "drupal",
+   "ref": "drupal:latest",
+   "digest": "sha256:59b6f619417b1f7665aa6684e24951d1de4d9989c593df40310e174390d63eb9",
+   "version": "12.0.1-php8.5-apache-trixie",
+   "released": "2026-12-19",
+   "recorded": "2026-12-26T05:50:53Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "12.0.1-php8.5-apache-trixie",
+     "recorded": "2026-12-26T05:50:53Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "duplicati",
+   "ref": "duplicati/duplicati:latest",
+   "digest": "sha256:c0bd06e8175b40ace43c3bfe1a4ba3e2f4e37127a27bd91a1b92846a35946937",
+   "version": "2.4.1.2",
+   "released": "2026-11-30",
+   "recorded": "2026-12-26T08:47:12Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "duplicati.com",
+     "host": "updates.duplicati.com",
+     "first_s": 66,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.2.0.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "AUTOUPDATER_Duplicati_SKIP_UPDATE": "true"
+     }
+    },
+    {
+     "site": "duplicati.com",
+     "host": "usage-reporter.duplicati.com",
+     "first_s": 324,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.2.0.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "USAGEREPORTER_Duplicati_LEVEL": "none"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.2.0.1",
+     "recorded": "2026-12-26T10:40:12Z",
+     "sites": [
+      "duplicati.com"
+     ]
+    },
+    {
+     "version": "2.4.1.2",
+     "recorded": "2026-12-26T08:47:12Z",
+     "sites": [
+      "duplicati.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "emby",
+   "ref": "lscr.io/linuxserver/emby:latest",
+   "digest": "sha256:5d2f672af8fff8b5cae0d8671f51c17cef53b9df0960c29561aca75a413e7a1e",
+   "version": "4.10.3.0-ls315",
+   "released": "2027-01-01",
+   "recorded": "2027-01-01T11:11:52Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "github.com",
+     "host": "api.github.com",
+     "first_s": 5,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "4.10.3.0-ls314 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "embydata.com",
+     "host": "embydata.com",
+     "first_s": 5,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "4.10.3.0-ls314 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "mb3admin.com",
+     "host": "www.mb3admin.com",
+     "first_s": 5,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "4.10.3.0-ls314 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "ipify.org",
+     "host": "api.ipify.org",
+     "first_s": 7,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "4.10.3.0-ls314 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4.10.3.0-ls314",
+     "recorded": "2026-12-26T10:18:17Z",
+     "sites": [
+      "github.com",
+      "mb3admin.com",
+      "ipify.org",
+      "embydata.com"
+     ]
+    },
+    {
+     "version": "4.10.3.0-ls315",
+     "recorded": "2027-01-01T11:11:52Z",
+     "sites": [
+      "github.com",
+      "embydata.com",
+      "mb3admin.com",
+      "ipify.org"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "esphome",
+   "ref": "ghcr.io/esphome/esphome:latest",
+   "digest": "sha256:ea612bdd139049795a2198cf11535867a393342de2e4c131d3d776be808cfa22",
+   "version": "2026.12.3",
+   "released": "2026-12-29",
+   "recorded": "2026-12-29T11:03:58Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2025.12.2",
+     "recorded": "2026-12-26T10:41:17Z",
+     "sites": []
+    },
+    {
+     "version": "2026.12.2",
+     "recorded": "2026-12-26T05:49:54Z",
+     "sites": []
+    },
+    {
+     "version": "2026.12.3",
+     "recorded": "2026-12-29T11:03:58Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "filebrowser",
+   "ref": "filebrowser/filebrowser:latest",
+   "digest": "sha256:a469ea076d4a1b4b1d86a41d130f2f536cd9da996a2b1fb39c0d7635f9d89b9a",
+   "version": "2.63.23",
+   "released": "2026-07-27",
+   "recorded": "2026-12-26T05:50:21Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.63.23",
+     "recorded": "2026-12-26T05:50:21Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "firefly-iii",
+   "ref": "fireflyiii/core:latest",
+   "digest": "sha256:725ab52491ee85353234440e831e649b6bf35de84c6d2ee283324cfe055f0d60",
+   "version": "v6.7.25",
+   "released": "2026-12-29",
+   "recorded": "2026-12-29T11:03:59Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v6.7.24",
+     "recorded": "2026-12-26T05:50:53Z",
+     "sites": []
+    },
+    {
+     "version": "v6.7.25",
+     "recorded": "2026-12-29T11:03:59Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "forgejo",
+   "ref": "codeberg.org/forgejo/forgejo:15",
+   "digest": "sha256:bdd1a2a2f684d323e865dfcfa0344ce2c84a9b2a0565b7721d18b1ca79080749",
+   "version": "15.0.15",
+   "released": "2026-12-23",
+   "recorded": "2026-12-26T05:50:17Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "15.0.15",
+     "recorded": "2026-12-26T05:50:17Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "freshrss",
+   "ref": "freshrss/freshrss:latest",
+   "digest": "sha256:53369190b19f3df7a1eff4fbc950b32fb4adf38562869161ce4d6311c9d00c43",
+   "version": "1.31.1",
+   "released": "2026-12-24",
+   "recorded": "2026-12-26T05:49:55Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "1.31.1",
+     "recorded": "2026-12-26T05:49:55Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "ghost",
+   "ref": "ghost:6",
+   "digest": "sha256:a120d3f6c0ee507c36246d6e911bc43f2e88f49a829f6cca714d1365ada55a4b",
+   "version": "6.85.2-bookworm",
+   "released": "2026-12-28",
+   "recorded": "2026-12-29T00:15:10Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "gravatar.com",
+     "host": "www.gravatar.com",
+     "first_s": 1,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "6.10.3-bookworm or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "privacy__useGravatar": "false"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "6.10.3-bookworm",
+     "recorded": "2026-12-26T10:42:21Z",
+     "sites": [
+      "gravatar.com"
+     ]
+    },
+    {
+     "version": "6.85.1-bookworm",
+     "recorded": "2026-12-26T08:47:00Z",
+     "sites": [
+      "gravatar.com"
+     ]
+    },
+    {
+     "version": "6.85.2-bookworm",
+     "recorded": "2026-12-29T00:15:10Z",
+     "sites": [
+      "gravatar.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "gitea",
+   "ref": "gitea/gitea:latest",
+   "digest": "sha256:33bc0c980fc8e4b4760f14b4c0beeed6c0539127f8c14d7b1a474091b54b2605",
+   "version": "29.0.0",
+   "released": "2026-12-28",
+   "recorded": "2026-12-29T00:14:52Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "28.5.0",
+     "recorded": "2026-12-26T06:00:51Z",
+     "sites": []
+    },
+    {
+     "version": "29.0.0",
+     "recorded": "2026-12-29T00:14:52Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "glances",
+   "ref": "nicolargo/glances:latest",
+   "digest": "sha256:920086373fa60cce831c7bc571d3f11328aa8cc7cf1297d92c4455a40a47640d",
+   "version": "v5.0.1",
+   "released": "2026-12-24",
+   "recorded": "2026-12-26T06:02:16Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v4.4.1",
+     "recorded": "2026-12-26T10:42:32Z",
+     "sites": []
+    },
+    {
+     "version": "v5.0.1",
+     "recorded": "2026-12-26T06:02:16Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "gogs",
+   "ref": "gogs/gogs:latest",
+   "digest": "sha256:ad893b78298754fe83010b3fa3cfe6b3f6cf42dfb8944fdb42c9a75e7420056b",
+   "version": "0.14.4",
+   "released": "2026-11-12",
+   "recorded": "2026-12-26T06:04:16Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "0.14.4",
+     "recorded": "2026-12-26T06:04:16Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "gotenberg",
+   "ref": "gotenberg/gotenberg:9",
+   "digest": "sha256:ddb764b02da417ecd8c89189d8898779069052ebda192d3db8645df07aaa072d",
+   "version": "9.19.1",
+   "released": "2026-12-30",
+   "recorded": "2026-12-30T10:49:57Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "9.16.0",
+     "recorded": "2026-12-26T06:09:36Z",
+     "sites": []
+    },
+    {
+     "version": "9.17.0",
+     "recorded": "2026-12-26T14:14:37Z",
+     "sites": []
+    },
+    {
+     "version": "9.17.1",
+     "recorded": "2026-12-27T10:22:34Z",
+     "sites": []
+    },
+    {
+     "version": "9.18.0",
+     "recorded": "2026-12-29T00:15:04Z",
+     "sites": []
+    },
+    {
+     "version": "9.19.1",
+     "recorded": "2026-12-30T10:49:57Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "gotify",
+   "ref": "gotify/server:latest",
+   "digest": "sha256:0d136716127ca81f2ffd451b9aaf98c3e9e335e50c0c16d5a49180b5a40468eb",
+   "version": "3.2.0",
+   "released": "2026-12-04",
+   "recorded": "2026-12-26T06:09:31Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "3.2.0",
+     "recorded": "2026-12-26T06:09:31Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "grafana",
+   "ref": "grafana/grafana:latest",
+   "digest": "sha256:5733544633c2af3000acf7cb689848aaa9a87f8562d15e3f27b3f0f1341263a7",
+   "version": "13.4.1",
+   "released": "2026-12-21",
+   "recorded": "2026-12-26T08:46:47Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "grafana.com",
+     "host": "grafana.com",
+     "first_s": 30,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "12.3.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "GF_PLUGINS_PREINSTALL_DISABLED": "true",
+      "GF_PLUGINS_PUBLIC_KEY_RETRIEVAL_DISABLED": "true",
+      "GF_ANALYTICS_CHECK_FOR_UPDATES": "false",
+      "GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES": "false"
+     }
+    },
+    {
+     "site": "storage.googleapis.com",
+     "host": "storage.googleapis.com",
+     "first_s": 32,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "12.3.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "GF_PLUGINS_PREINSTALL_DISABLED": "true"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "12.3.1",
+     "recorded": "2026-12-26T10:42:34Z",
+     "sites": [
+      "grafana.com",
+      "storage.googleapis.com"
+     ]
+    },
+    {
+     "version": "13.4.1",
+     "recorded": "2026-12-26T08:46:47Z",
+     "sites": [
+      "grafana.com",
+      "storage.googleapis.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "heimdall",
+   "ref": "lscr.io/linuxserver/heimdall:latest",
+   "digest": "sha256:2d5eb10e7f7d04d5ffadf371efa01049000a0264ec9e4ca5a856fa71546455fa",
+   "version": "v2.8.10-ls380",
+   "released": "2026-12-31",
+   "recorded": "2026-12-31T21:27:26Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "heimdall.site",
+     "host": "appslist.heimdall.site",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v2.8.8-ls379 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v2.8.8-ls379",
+     "recorded": "2026-12-26T10:18:19Z",
+     "sites": [
+      "heimdall.site"
+     ]
+    },
+    {
+     "version": "v2.8.9-ls379",
+     "recorded": "2026-12-27T19:51:33Z",
+     "sites": [
+      "heimdall.site"
+     ]
+    },
+    {
+     "version": "v2.8.10-ls380",
+     "recorded": "2026-12-31T21:27:26Z",
+     "sites": [
+      "heimdall.site"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "homarr",
+   "ref": "ghcr.io/homarr-labs/homarr:latest",
+   "digest": "sha256:b0b3ce2b5c025331b78c899938eefc56e073bfe973cb387a0d44957cf60ef33a",
+   "version": "b0b3ce2b5c02",
+   "released": "2026-12-19",
+   "recorded": "2026-12-26T08:30:38Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "homarr.dev",
+     "host": "hog.homarr.dev",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "image of 2026-12-19 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "NO_EXTERNAL_CONNECTION": "true"
+     }
+    },
+    {
+     "site": "github.com",
+     "host": "api.github.com",
+     "first_s": 5,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "image of 2026-12-19 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "NO_EXTERNAL_CONNECTION": "true"
+     }
+    },
+    {
+     "site": "jsdelivr.com",
+     "host": "data.jsdelivr.com",
+     "first_s": 5,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "image of 2026-12-19 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "NO_EXTERNAL_CONNECTION": "true"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "b0b3ce2b5c02",
+     "recorded": "2026-12-26T08:30:38Z",
+     "sites": [
+      "homarr.dev",
+      "github.com",
+      "jsdelivr.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "home-assistant",
+   "ref": "ghcr.io/home-assistant/home-assistant:stable",
+   "digest": "sha256:c3df3045f5b54ba0d889fe0f584284fb0c0feb249e2cfd93c1908e831d6cbfea",
+   "version": "2026.12.4",
+   "released": "2026-12-28",
+   "recorded": "2026-12-29T00:15:26Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "home-assistant.io",
+     "host": "alerts.home-assistant.io",
+     "first_s": 7,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2025.12.4 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "hacs.xyz",
+     "host": "data-v2.hacs.xyz",
+     "first_s": 7,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2026.11.0",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2025.12.4",
+     "recorded": "2026-12-26T10:44:25Z",
+     "sites": [
+      "raw.githubusercontent.com",
+      "home-assistant.io"
+     ]
+    },
+    {
+     "version": "2026.1.3",
+     "recorded": "2026-12-26T10:53:05Z",
+     "sites": [
+      "raw.githubusercontent.com",
+      "home-assistant.io"
+     ]
+    },
+    {
+     "version": "2026.2.0",
+     "recorded": "2026-12-26T11:00:05Z",
+     "sites": [
+      "home-assistant.io"
+     ]
+    },
+    {
+     "version": "2026.10.4",
+     "recorded": "2026-12-26T10:53:03Z",
+     "sites": [
+      "home-assistant.io"
+     ]
+    },
+    {
+     "version": "2026.11.0",
+     "recorded": "2026-12-26T11:00:05Z",
+     "sites": [
+      "home-assistant.io",
+      "hacs.xyz"
+     ]
+    },
+    {
+     "version": "2026.12.3",
+     "recorded": "2026-12-26T08:52:15Z",
+     "sites": [
+      "home-assistant.io",
+      "hacs.xyz"
+     ]
+    },
+    {
+     "version": "2026.12.4",
+     "recorded": "2026-12-29T00:15:26Z",
+     "sites": [
+      "home-assistant.io",
+      "hacs.xyz"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "homebox",
+   "ref": "ghcr.io/sysadminsmedia/homebox:latest",
+   "digest": "sha256:9d0b64776c694f018c0ca06faf52105a33ca376024f46bb58e6ab0e2b728bb61",
+   "version": "0.27.1",
+   "released": "2026-10-23",
+   "recorded": "2026-12-26T10:18:18Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "github.com",
+     "host": "api.github.com",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "0.27.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "HBOX_OPTIONS_GITHUB_RELEASE_CHECK": "false"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "0.27.1",
+     "recorded": "2026-12-26T10:18:18Z",
+     "sites": [
+      "github.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "homebridge",
+   "ref": "homebridge/homebridge:latest",
+   "digest": "sha256:14dddda40b0b8942ee4834d3e40e923e5ea97deeca7723b3aee787659e591d9d",
+   "version": "2027-01-02",
+   "released": "2027-01-02",
+   "recorded": "2027-01-02T10:44:43Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "npmjs.org",
+     "host": "registry.npmjs.org",
+     "first_s": 1,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2026-12-22 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "raw.githubusercontent.com",
+     "host": "raw.githubusercontent.com",
+     "first_s": 12,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2026-12-22 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2026-12-22",
+     "recorded": "2026-12-26T10:18:18Z",
+     "sites": [
+      "npmjs.org",
+      "raw.githubusercontent.com"
+     ]
+    },
+    {
+     "version": "2026-12-31",
+     "recorded": "2026-12-31T11:02:28Z",
+     "sites": [
+      "npmjs.org",
+      "raw.githubusercontent.com"
+     ]
+    },
+    {
+     "version": "2027-01-02",
+     "recorded": "2027-01-02T10:44:43Z",
+     "sites": [
+      "npmjs.org",
+      "raw.githubusercontent.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "homepage",
+   "ref": "ghcr.io/gethomepage/homepage:latest",
+   "digest": "sha256:65d652fe02e7372763dbb75cd0d2f537cdbf9c0e9faf2803b27111f0212f4b76",
+   "version": "v2.11.1",
+   "released": "2027-01-02",
+   "recorded": "2027-01-02T10:28:58Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v2.11.0",
+     "recorded": "2026-12-26T07:12:37Z",
+     "sites": []
+    },
+    {
+     "version": "v2.11.1",
+     "recorded": "2027-01-02T10:28:58Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "homer",
+   "ref": "b4bz/homer:latest",
+   "digest": "sha256:9564a2e0a37048213bb7bd12af79c41a4f9d7f9704ba54af3aa1f2eafb780bf7",
+   "version": "v26.12.4",
+   "released": "2026-12-29",
+   "recorded": "2026-12-29T21:52:05Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v26.12.3",
+     "recorded": "2026-12-26T07:12:01Z",
+     "sites": []
+    },
+    {
+     "version": "v26.12.4",
+     "recorded": "2026-12-29T21:52:05Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "immich-machine-learning",
+   "ref": "ghcr.io/immich-app/immich-machine-learning:v4.0.1",
+   "digest": "sha256:0d8d2f2fcb6da353f4b1ed033300f96748b4a22153bea0d7c47f95053637ccc5",
+   "version": "v4.0.1",
+   "released": "2026-12-21",
+   "recorded": "2026-12-26T09:21:38Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v3.2.4",
+     "recorded": "2026-12-26T09:17:58Z",
+     "sites": []
+    },
+    {
+     "version": "v3.3.0",
+     "recorded": "2026-12-26T09:17:59Z",
+     "sites": [
+      "microsoft.com"
+     ]
+    },
+    {
+     "version": "v3.3.5",
+     "recorded": "2026-12-26T09:17:59Z",
+     "sites": [
+      "microsoft.com"
+     ]
+    },
+    {
+     "version": "v3.3.6",
+     "recorded": "2026-12-26T09:18:13Z",
+     "sites": []
+    },
+    {
+     "version": "v4.0.1",
+     "recorded": "2026-12-26T09:21:38Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "influxdb",
+   "ref": "influxdb:2",
+   "digest": "sha256:31744e294887be53884d2f1dc4b933d652c6be0517f3334171ca3be2d945b065",
+   "version": "2.10.3",
+   "released": "2026-12-19",
+   "recorded": "2026-12-26T08:30:26Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "influxdata.com",
+     "host": "telemetry.influxdata.com",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.8.0 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "INFLUXD_REPORTING_DISABLED": "true"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.8.0",
+     "recorded": "2026-12-26T11:02:34Z",
+     "sites": [
+      "influxdata.com"
+     ]
+    },
+    {
+     "version": "2.10.3",
+     "recorded": "2026-12-26T08:30:26Z",
+     "sites": [
+      "influxdata.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "it-tools",
+   "ref": "corentinth/it-tools:latest",
+   "digest": "sha256:8b8128748339583ca951af03dfe02a9a4d7363f61a216226fc28030731a5a61f",
+   "version": "2024.10.22-7ca5933",
+   "released": "2024-10-22",
+   "recorded": "2026-12-26T06:09:35Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2024.10.22-7ca5933",
+     "recorded": "2026-12-26T06:09:35Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "jellyfin",
+   "ref": "jellyfin/jellyfin:latest",
+   "digest": "sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771",
+   "version": "12.4",
+   "released": "2026-10-26",
+   "recorded": "2026-12-26T08:31:25Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "jellyfin.org",
+     "host": "repo.jellyfin.org",
+     "first_s": 13,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "10.11.5 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "jellyfin.org",
+     "host": "ams1.mirror.jellyfin.org",
+     "first_s": 14,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "10.11.5 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "10.11.5",
+     "recorded": "2026-12-26T11:02:33Z",
+     "sites": [
+      "jellyfin.org"
+     ]
+    },
+    {
+     "version": "12.4",
+     "recorded": "2026-12-26T08:31:25Z",
+     "sites": [
+      "jellyfin.org"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "jellyseerr",
+   "ref": "fallenbagel/jellyseerr:latest",
+   "digest": "sha256:91edd5620e51ed512ecdfd8b2e157c473faf385edf88c3764dc9ec32d310c0df",
+   "version": "2.7.3-deprecated",
+   "released": "2026-10-13",
+   "recorded": "2026-12-26T06:09:33Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.7.3-deprecated",
+     "recorded": "2026-12-26T06:09:33Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "jenkins",
+   "ref": "jenkins/jenkins:lts-jdk21",
+   "digest": "sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5",
+   "version": "2.580.3",
+   "released": "2026-11-25",
+   "recorded": "2026-12-26T10:18:19Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "jenkins.io",
+     "host": "updates.jenkins.io",
+     "first_s": 11,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.580.3 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "jenkins.io",
+     "host": "mirrors.updates.jenkins.io",
+     "first_s": 12,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.580.3 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "jenkins.io",
+     "host": "westeurope.cloudflare.jenkins.io",
+     "first_s": 13,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.580.3 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.580.3",
+     "recorded": "2026-12-26T10:18:19Z",
+     "sites": [
+      "jenkins.io"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "joplin",
+   "ref": "joplin/server:latest",
+   "digest": "sha256:a21329a92a88818c7e0d8c73da205c800690ce991164c3d2fdc0284be770b5d2",
+   "version": "3.8.2",
+   "released": "2027-01-01",
+   "recorded": "2027-01-01T21:44:53Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "ntp.org",
+     "host": "pool.ntp.org",
+     "first_s": 4,
+     "ports": [
+      "udp/123"
+     ],
+     "answered": null,
+     "not_in": "",
+     "since": "3.8.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "MAX_TIME_DRIFT": "0"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "3.8.1",
+     "recorded": "2026-12-26T09:01:30Z",
+     "sites": [
+      "ntp.org"
+     ]
+    },
+    {
+     "version": "3.8.2",
+     "recorded": "2027-01-01T21:44:53Z",
+     "sites": [
+      "ntp.org"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "kafka",
+   "ref": "apache/kafka:latest",
+   "digest": "sha256:833b867a9585a141da455dc2b57431c65cbccb27f11c91f694444cca9f777e0f",
+   "version": "4.4.0",
+   "released": "2026-10-07",
+   "recorded": "2026-12-26T06:09:30Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4.4.0",
+     "recorded": "2026-12-26T06:09:30Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "kanboard",
+   "ref": "kanboard/kanboard:latest",
+   "digest": "sha256:b6f8947d588fdb71e2bd7bca22cd9f07ca8b04366265fa20b81ca41b2cd628ce",
+   "version": "v1.2.60",
+   "released": "2026-12-20",
+   "recorded": "2026-12-26T06:09:36Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v1.2.60",
+     "recorded": "2026-12-26T06:09:36Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "karakeep",
+   "ref": "ghcr.io/karakeep-app/karakeep:release",
+   "digest": "sha256:b6edd18580d4db13093fcddc6cd1fafc9787524a265c4060352f34c91ca8c9d2",
+   "version": "b6edd18580d4",
+   "released": "2026-12-06",
+   "recorded": "2026-12-26T09:40:41Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "raw.githubusercontent.com",
+     "host": "raw.githubusercontent.com",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "image of 2026-12-06 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "CRAWLER_ENABLE_ADBLOCKER": "false"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "b6edd18580d4",
+     "recorded": "2026-12-26T09:40:41Z",
+     "sites": [
+      "raw.githubusercontent.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "kavita",
+   "ref": "jvmilazz0/kavita:latest",
+   "digest": "sha256:699638256eaf484bb634deb9a68dbf93b9aeb77562bfe2f90c9b57dbdfff2571",
+   "version": "0.9.2.0",
+   "released": "2026-12-17",
+   "recorded": "2026-12-26T10:21:10Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "raw.githubusercontent.com",
+     "host": "raw.githubusercontent.com",
+     "first_s": 83,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "0.8.8 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "github.com",
+     "host": "api.github.com",
+     "first_s": 99,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "0.8.8 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "0.8.8",
+     "recorded": "2026-12-26T11:02:33Z",
+     "sites": [
+      "raw.githubusercontent.com",
+      "github.com"
+     ]
+    },
+    {
+     "version": "0.9.2.0",
+     "recorded": "2026-12-26T10:21:10Z",
+     "sites": [
+      "raw.githubusercontent.com",
+      "github.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "keycloak",
+   "ref": "quay.io/keycloak/keycloak:latest",
+   "digest": "sha256:d6fa62cdbf02f731d58ecc23d26dc90d3696a7bd839d6452189ad19b454bb165",
+   "version": "26.8.4",
+   "released": "2026-12-23",
+   "recorded": "2026-12-26T09:40:50Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "liquibase.com",
+     "host": "config-endpoint.liquibase.com",
+     "first_s": 48,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "26.4.0",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "JAVA_OPTS_APPEND": "-Dliquibase.analytics.enabled=false"
+     }
+    },
+    {
+     "site": "liquibase.com",
+     "host": "config.liquibase.com",
+     "first_s": 48,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "26.4.0",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "JAVA_OPTS_APPEND": "-Dliquibase.analytics.enabled=false"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "26.3.5",
+     "recorded": "2026-12-26T11:11:15Z",
+     "sites": []
+    },
+    {
+     "version": "26.4.0",
+     "recorded": "2026-12-26T11:11:15Z",
+     "sites": [
+      "liquibase.com"
+     ]
+    },
+    {
+     "version": "26.8.4",
+     "recorded": "2026-12-26T09:40:50Z",
+     "sites": [
+      "liquibase.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "komga",
+   "ref": "gotson/komga:latest",
+   "digest": "sha256:3585021bc37f2a6dd4247c7501c918cf5d760f4e20aaded6cbdc02730369e115",
+   "version": "1.30.3",
+   "released": "2026-12-08",
+   "recorded": "2026-12-26T06:09:35Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "1.23.6",
+     "recorded": "2026-12-26T11:11:15Z",
+     "sites": []
+    },
+    {
+     "version": "1.30.3",
+     "recorded": "2026-12-26T06:09:35Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "langfuse",
+   "ref": "langfuse/langfuse:2",
+   "digest": "sha256:85c278dcab96c15db94191a5c1664f85aba2d7fb6771a00e99681c902c4b7015",
+   "version": "2.95.11",
+   "released": "2025-11-07",
+   "recorded": "2026-12-26T06:13:50Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.95.11",
+     "recorded": "2026-12-26T06:13:50Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "librespeed",
+   "ref": "lscr.io/linuxserver/librespeed:latest",
+   "digest": "sha256:52473e2e0aa24a84391d66b0f1aeb591864af7de9cb4aaa229773aba351b94ed",
+   "version": "v6.3.3-ls310",
+   "released": "2026-12-27",
+   "recorded": "2026-12-27T19:51:42Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v6.3.3-ls309",
+     "recorded": "2026-12-26T06:09:29Z",
+     "sites": []
+    },
+    {
+     "version": "v6.3.3-ls310",
+     "recorded": "2026-12-27T19:51:42Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "libretranslate",
+   "ref": "libretranslate/libretranslate:latest",
+   "digest": "sha256:5c6668ebcb06f7f9427ce6c0545b33e36e283a971173740ea10f17f84e78c9be",
+   "version": "5c6668ebcb06",
+   "released": "2026-12-26",
+   "recorded": "2026-12-28T12:33:07Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "argos-net.com",
+     "host": "argos-net.com",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v1.8.3 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "raw.githubusercontent.com",
+     "host": "raw.githubusercontent.com",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v1.8.3 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "github.com",
+     "host": "github.com",
+     "first_s": 6,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v1.9.5",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "release-assets.githubusercontent.com",
+     "host": "release-assets.githubusercontent.com",
+     "first_s": 6,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v1.9.5",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v1.8.3",
+     "recorded": "2026-12-26T11:11:14Z",
+     "sites": [
+      "raw.githubusercontent.com",
+      "argos-net.com"
+     ]
+    },
+    {
+     "version": "v1.9.6",
+     "recorded": "2026-12-26T11:11:14Z",
+     "sites": [
+      "argos-net.com",
+      "raw.githubusercontent.com",
+      "github.com",
+      "release-assets.githubusercontent.com"
+     ]
+    },
+    {
+     "version": "v1.10.0",
+     "recorded": "2026-12-26T11:11:14Z",
+     "sites": [
+      "raw.githubusercontent.com",
+      "argos-net.com",
+      "microsoft.com",
+      "github.com",
+      "release-assets.githubusercontent.com"
+     ]
+    },
+    {
+     "version": "c8c79a3cb672",
+     "recorded": "2026-12-26T09:41:03Z",
+     "sites": [
+      "argos-net.com",
+      "raw.githubusercontent.com",
+      "github.com",
+      "microsoft.com",
+      "release-assets.githubusercontent.com"
+     ]
+    },
+    {
+     "version": "5c6668ebcb06",
+     "recorded": "2026-12-28T12:33:07Z",
+     "sites": [
+      "argos-net.com",
+      "raw.githubusercontent.com",
+      "github.com",
+      "release-assets.githubusercontent.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "lidarr",
+   "ref": "lscr.io/linuxserver/lidarr:latest",
+   "digest": "sha256:bf97a09d257a9b6545ffd6dc1d14ac9c1d87ad8a59e7ff18cc008ef20de9038a",
+   "version": "3.1.6.5079-ls55",
+   "released": "2026-12-30",
+   "recorded": "2026-12-30T10:49:36Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "servarr.com",
+     "host": "lidarr.servarr.com",
+     "first_s": 3,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "3.1.6.5079-ls54 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "3.1.6.5079-ls54",
+     "recorded": "2026-12-26T10:21:10Z",
+     "sites": [
+      "servarr.com"
+     ]
+    },
+    {
+     "version": "3.1.6.5079-ls55",
+     "recorded": "2026-12-30T10:49:36Z",
+     "sites": [
+      "servarr.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "linkding",
+   "ref": "sissbruecker/linkding:latest",
+   "digest": "sha256:e35cb50e0581178f245125ffaa909c565416c94c9f22ace305a7d234a4345522",
+   "version": "1.47.0",
+   "released": "2026-09-13",
+   "recorded": "2026-12-26T06:09:33Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "1.47.0",
+     "recorded": "2026-12-26T06:09:33Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "litellm",
+   "ref": "ghcr.io/berriai/litellm:main-stable",
+   "digest": "sha256:3da50b8ad7c69c7188b1da1bde3c42f0b60d87abdf4d931a374e916dfc041c31",
+   "version": "3da50b8ad7c6",
+   "released": "2026-12-29",
+   "recorded": "2026-12-30T10:49:51Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "raw.githubusercontent.com",
+     "host": "raw.githubusercontent.com",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "image of 2026-12-25 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "LITELLM_LOCAL_MODEL_COST_MAP": "True"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "77a5829661ef",
+     "recorded": "2026-12-26T09:41:18Z",
+     "sites": [
+      "raw.githubusercontent.com"
+     ]
+    },
+    {
+     "version": "3da50b8ad7c6",
+     "recorded": "2026-12-30T10:49:51Z",
+     "sites": [
+      "raw.githubusercontent.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "lldap",
+   "ref": "lldap/lldap:stable",
+   "digest": "sha256:e788c81d3533c9af927d0ec077103f36c298b542223366da965d39ad3af89703",
+   "version": "v0.6.4-alpine",
+   "released": "2026-12-05",
+   "recorded": "2026-12-26T06:09:29Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v0.6.4-alpine",
+     "recorded": "2026-12-26T06:09:29Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "localai",
+   "ref": "localai/localai:latest",
+   "digest": "sha256:f0f8ec6b36a5987277f6c063210f9d52dc08bc8896f124254b8fff00b7885c42",
+   "version": "v5.3.1",
+   "released": "2026-12-23",
+   "recorded": "2026-12-26T10:00:06Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "github.com",
+     "host": "github.com",
+     "first_s": 3,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v5.3.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "LOCALAI_OFFICIAL_LIBRARIES": "false"
+     }
+    },
+    {
+     "site": "raw.githubusercontent.com",
+     "host": "raw.githubusercontent.com",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v5.3.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "LOCALAI_OFFICIAL_LIBRARIES": "false"
+     }
+    },
+    {
+     "site": "release-assets.githubusercontent.com",
+     "host": "release-assets.githubusercontent.com",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v5.3.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "LOCALAI_OFFICIAL_LIBRARIES": "false"
+     }
+    },
+    {
+     "site": "huggingface.co",
+     "host": "huggingface.co",
+     "first_s": 12,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v5.3.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "LOCALAI_VRAM_WARM_LIMIT": "0"
+     }
+    },
+    {
+     "site": "hf.co",
+     "host": "us.aws.cdn.hf.co",
+     "first_s": 12,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v5.3.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "LOCALAI_VRAM_WARM_LIMIT": "0"
+     }
+    },
+    {
+     "site": "hf.co",
+     "host": "cdn-lfs-us-1.hf.co",
+     "first_s": 102,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v5.3.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "LOCALAI_VRAM_WARM_LIMIT": "0"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v5.3.1",
+     "recorded": "2026-12-26T10:00:06Z",
+     "sites": [
+      "github.com",
+      "raw.githubusercontent.com",
+      "release-assets.githubusercontent.com",
+      "huggingface.co",
+      "hf.co"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "loki",
+   "ref": "grafana/loki:latest",
+   "digest": "sha256:4c86f2ad5003304c8da84d29da2279b04eb999d716f8089c88e4fa4a44b0781e",
+   "version": "3.7.11",
+   "released": "2026-11-27",
+   "recorded": "2026-12-26T06:13:13Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "3.7.11",
+     "recorded": "2026-12-26T06:13:13Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "lychee",
+   "ref": "lscr.io/linuxserver/lychee:latest",
+   "digest": "sha256:db6bfef3fab6a38de4c929c6816030a66633b10279e3a2f9f7856c6205086140",
+   "version": "v8.0.1-ls99",
+   "released": "2027-01-01",
+   "recorded": "2027-01-01T11:11:56Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v8.0.0-ls96",
+     "recorded": "2026-12-26T06:14:10Z",
+     "sites": []
+    },
+    {
+     "version": "v8.0.0-ls97",
+     "recorded": "2026-12-29T21:52:17Z",
+     "sites": []
+    },
+    {
+     "version": "v8.0.0-ls98",
+     "recorded": "2026-12-31T21:27:25Z",
+     "sites": []
+    },
+    {
+     "version": "v8.0.1-ls99",
+     "recorded": "2027-01-01T11:11:56Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "mariadb",
+   "ref": "mariadb:latest",
+   "digest": "sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c",
+   "version": "13.1.2",
+   "released": "2026-12-02",
+   "recorded": "2026-12-26T06:14:18Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "13.1.2",
+     "recorded": "2026-12-26T06:14:18Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "matomo",
+   "ref": "matomo:latest",
+   "digest": "sha256:f1ce5d6f3462d2f3e62839ebfa9653134c36772111bd3ff7cdd57ed7b17ab051",
+   "version": "6.0.1-apache",
+   "released": "2026-12-19",
+   "recorded": "2026-12-26T06:14:18Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "6.0.1-apache",
+     "recorded": "2026-12-26T06:14:18Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "mattermost",
+   "ref": "mattermost/mattermost-team-edition:latest",
+   "digest": "sha256:a622768eb335d90f323f1be9358f62eaa642b0483daf25012bf9a9c1e0c7d956",
+   "version": "12.2.1",
+   "released": "2026-12-16",
+   "recorded": "2026-12-26T10:00:18Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "mattermost.com",
+     "host": "notices.mattermost.com",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "12.2.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "MM_ANNOUNCEMENTSETTINGS_ADMINNOTICESENABLED": "false",
+      "MM_ANNOUNCEMENTSETTINGS_USERNOTICESENABLED": "false",
+      "MM_SERVICESETTINGS_ENABLESECURITYFIXALERT": "false",
+      "MM_CALLS_ICE_SERVERS_CONFIGS": "[]"
+     }
+    },
+    {
+     "site": "mattermost.com",
+     "host": "securityupdatecheck.mattermost.com",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "12.2.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "MM_ANNOUNCEMENTSETTINGS_ADMINNOTICESENABLED": "false",
+      "MM_ANNOUNCEMENTSETTINGS_USERNOTICESENABLED": "false",
+      "MM_SERVICESETTINGS_ENABLESECURITYFIXALERT": "false",
+      "MM_CALLS_ICE_SERVERS_CONFIGS": "[]"
+     }
+    },
+    {
+     "site": "mattermost.com",
+     "host": "stun.global.calls.mattermost.com",
+     "first_s": 31,
+     "ports": [
+      "udp/3478"
+     ],
+     "answered": null,
+     "not_in": "",
+     "since": "12.2.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "MM_ANNOUNCEMENTSETTINGS_ADMINNOTICESENABLED": "false",
+      "MM_ANNOUNCEMENTSETTINGS_USERNOTICESENABLED": "false",
+      "MM_SERVICESETTINGS_ENABLESECURITYFIXALERT": "false",
+      "MM_CALLS_ICE_SERVERS_CONFIGS": "[]"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "12.2.1",
+     "recorded": "2026-12-26T10:00:18Z",
+     "sites": [
+      "mattermost.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "mealie",
+   "ref": "ghcr.io/mealie-recipes/mealie:latest",
+   "digest": "sha256:43e341f29ce3929e90ba3492e6f72046793bb18833d81138b0b0149903882392",
+   "version": "v3.33.0",
+   "released": "2026-12-12",
+   "recorded": "2026-12-26T06:14:18Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v3.33.0",
+     "recorded": "2026-12-26T06:14:18Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "meilisearch",
+   "ref": "getmeili/meilisearch:latest",
+   "digest": "sha256:b157ba34b1b66bd0a9bfe88a67b50bcd75048a33eea23d5b3a421b42de9fcc64",
+   "version": "v1.60.2",
+   "released": "2026-12-17",
+   "recorded": "2026-12-26T10:00:18Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "meilisearch.com",
+     "host": "telemetry.meilisearch.com",
+     "first_s": 1,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v1.31.0 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "MEILI_NO_ANALYTICS": "true"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v1.31.0",
+     "recorded": "2026-12-26T11:17:43Z",
+     "sites": [
+      "meilisearch.com"
+     ]
+    },
+    {
+     "version": "v1.60.2",
+     "recorded": "2026-12-26T10:00:18Z",
+     "sites": [
+      "meilisearch.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "memcached",
+   "ref": "memcached:latest",
+   "digest": "sha256:7556bda7586467eb8af585e31bb15d105885ca3aab93e4f60c05178e3ca733ea",
+   "version": "1.6.47",
+   "released": "2026-12-19",
+   "recorded": "2026-12-26T06:14:17Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "1.6.47",
+     "recorded": "2026-12-26T06:14:17Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "memos",
+   "ref": "neosmemo/memos:stable",
+   "digest": "sha256:544d36b5f2a0747addb16e320bd601fddf626e29d71ddcbd371c3443c2636274",
+   "version": "26.11.3",
+   "released": "2026-11-28",
+   "recorded": "2026-12-26T06:14:18Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "26.11.3",
+     "recorded": "2026-12-26T06:14:18Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "metabase",
+   "ref": "metabase/metabase:latest",
+   "digest": "sha256:1656c245a06d1baba9386bd4bcf7fa9aaa93440846c745a5faa4cb9423034e29",
+   "version": "v0.66.4.5",
+   "released": "2027-01-01",
+   "recorded": "2027-01-01T21:44:54Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v0.55.9",
+     "recorded": "2026-12-26T11:17:43Z",
+     "sites": []
+    },
+    {
+     "version": "v0.55.10",
+     "recorded": "2026-12-26T11:17:43Z",
+     "sites": [
+      "liquibase.com"
+     ]
+    },
+    {
+     "version": "v0.57.7",
+     "recorded": "2026-12-26T10:02:01Z",
+     "sites": [
+      "liquibase.com"
+     ]
+    },
+    {
+     "version": "v0.63.1.2",
+     "recorded": "2026-12-26T11:18:50Z",
+     "sites": [
+      "liquibase.com"
+     ]
+    },
+    {
+     "version": "v0.63.1.3",
+     "recorded": "2026-12-26T11:21:33Z",
+     "sites": []
+    },
+    {
+     "version": "v0.66.3.4",
+     "recorded": "2026-12-26T06:14:18Z",
+     "sites": []
+    },
+    {
+     "version": "v0.66.3.5",
+     "recorded": "2026-12-29T00:14:54Z",
+     "sites": []
+    },
+    {
+     "version": "v0.66.4.1",
+     "recorded": "2026-12-29T21:52:22Z",
+     "sites": []
+    },
+    {
+     "version": "v0.66.4.2",
+     "recorded": "2026-12-30T21:29:15Z",
+     "sites": []
+    },
+    {
+     "version": "v0.66.4.3",
+     "recorded": "2026-12-31T11:02:30Z",
+     "sites": []
+    },
+    {
+     "version": "v0.66.4.4",
+     "recorded": "2026-12-31T21:27:30Z",
+     "sites": []
+    },
+    {
+     "version": "v0.66.4.5",
+     "recorded": "2027-01-01T21:44:54Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "miniflux",
+   "ref": "miniflux/miniflux:latest",
+   "digest": "sha256:7dee4a95e5b8a954f95568d5ac9dac4571e7ff41a4432cbe9d59d5f8e4b0a58a",
+   "version": "2.3.7",
+   "released": "2026-12-24",
+   "recorded": "2026-12-26T07:14:01Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.3.7",
+     "recorded": "2026-12-26T07:14:01Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "mongo",
+   "ref": "mongo:latest",
+   "digest": "sha256:798193aa1672bb8afd04afd2d1cca5db88e9f2f4a269215e984fbb9ecebcdee5",
+   "version": "9.0.9",
+   "released": "2026-12-08",
+   "recorded": "2026-12-26T07:13:39Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "9.0.9",
+     "recorded": "2026-12-26T07:13:39Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "mosquitto",
+   "ref": "eclipse-mosquitto:2",
+   "digest": "sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4",
+   "version": "2.1.4",
+   "released": "2026-11-17",
+   "recorded": "2026-12-26T07:13:59Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.1.4",
+     "recorded": "2026-12-26T07:13:59Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "mylar3",
+   "ref": "lscr.io/linuxserver/mylar3:latest",
+   "digest": "sha256:b1328cd2d2d1f20fcf3387162c1e5581916a06b3112227ad72c727a3b134a031",
+   "version": "v0.11.0-ls287",
+   "released": "2027-01-01",
+   "recorded": "2027-01-01T21:44:55Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "github.com",
+     "host": "api.github.com",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v0.11.0-ls286 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "notaninja.party",
+     "host": "talkhard.notaninja.party",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v0.11.0-ls286 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v0.11.0-ls286",
+     "recorded": "2026-12-26T10:23:48Z",
+     "sites": [
+      "github.com",
+      "notaninja.party"
+     ]
+    },
+    {
+     "version": "v0.11.0-ls287",
+     "recorded": "2027-01-01T21:44:55Z",
+     "sites": [
+      "github.com",
+      "notaninja.party"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "mysql",
+   "ref": "mysql:latest",
+   "digest": "sha256:fc2e8fbc84d4faa389a761fa6033df1b4a40b21b4dc50b69eb5c2a8b0ac8adc3",
+   "version": "26.10.0.1",
+   "released": "2026-12-22",
+   "recorded": "2026-12-26T07:18:31Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "26.10.0.1",
+     "recorded": "2026-12-26T07:18:31Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "n8n",
+   "ref": "n8nio/n8n:latest",
+   "digest": "sha256:99c1425f3661ec39acabcb81d0155957a928e4b56a484c29cf15272bb1153bdc",
+   "version": "3.7.9",
+   "released": "2026-12-31",
+   "recorded": "2026-12-31T11:02:46Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "n8n.io",
+     "host": "ph.n8n.io",
+     "first_s": 11,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.18.0",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "N8N_DIAGNOSTICS_ENABLED": "false",
+      "N8N_DISABLED_MODULES": "mcp-registry"
+     }
+    },
+    {
+     "site": "n8n.io",
+     "host": "telemetry.n8n.io",
+     "first_s": 12,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.2.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "N8N_DIAGNOSTICS_ENABLED": "false",
+      "N8N_DISABLED_MODULES": "mcp-registry"
+     }
+    },
+    {
+     "site": "n8n.io",
+     "host": "api.n8n.io",
+     "first_s": 14,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.22.0",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "N8N_DIAGNOSTICS_ENABLED": "false",
+      "N8N_DISABLED_MODULES": "mcp-registry"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.2.1",
+     "recorded": "2026-12-26T11:29:57Z",
+     "sites": [
+      "n8n.io",
+      "posthog.com"
+     ]
+    },
+    {
+     "version": "2.17.3",
+     "recorded": "2026-12-26T11:28:44Z",
+     "sites": [
+      "n8n.io",
+      "posthog.com"
+     ]
+    },
+    {
+     "version": "2.18.0",
+     "recorded": "2026-12-26T11:29:56Z",
+     "sites": [
+      "n8n.io"
+     ]
+    },
+    {
+     "version": "2.21.4",
+     "recorded": "2026-12-26T11:29:58Z",
+     "sites": [
+      "n8n.io"
+     ]
+    },
+    {
+     "version": "2.22.0",
+     "recorded": "2026-12-26T11:33:38Z",
+     "sites": [
+      "n8n.io"
+     ]
+    },
+    {
+     "version": "3.7.6",
+     "recorded": "2026-12-26T10:00:28Z",
+     "sites": [
+      "n8n.io"
+     ]
+    },
+    {
+     "version": "3.7.7",
+     "recorded": "2026-12-30T10:49:59Z",
+     "sites": [
+      "n8n.io"
+     ]
+    },
+    {
+     "version": "3.7.8",
+     "recorded": "2026-12-30T21:29:22Z",
+     "sites": [
+      "n8n.io"
+     ]
+    },
+    {
+     "version": "3.7.9",
+     "recorded": "2026-12-31T11:02:46Z",
+     "sites": [
+      "n8n.io"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "nats",
+   "ref": "nats:latest",
+   "digest": "sha256:a12897667ebef56d372cf2d3cc18bdea3491c1af362e641e28668f71e83fe23d",
+   "version": "2.15.4-scratch",
+   "released": "2026-12-16",
+   "recorded": "2026-12-26T07:16:04Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.15.4-scratch",
+     "recorded": "2026-12-26T07:16:04Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "navidrome",
+   "ref": "deluan/navidrome:latest",
+   "digest": "sha256:3df0fca81d2b81d3ccff31ab654dff091f87925aaf88ff1724fc4a6baed2e04f",
+   "version": "0.66.0",
+   "released": "2026-12-22",
+   "recorded": "2026-12-26T10:00:50Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "navidrome.org",
+     "host": "www.navidrome.org",
+     "first_s": 5,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "0.59.0 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "ND_ENABLEEXTERNALSERVICES": "false"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "0.59.0",
+     "recorded": "2026-12-26T11:33:52Z",
+     "sites": [
+      "navidrome.org"
+     ]
+    },
+    {
+     "version": "0.66.0",
+     "recorded": "2026-12-26T10:00:50Z",
+     "sites": [
+      "navidrome.org"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "neo4j",
+   "ref": "neo4j:latest",
+   "digest": "sha256:cc4a557fe6ca37e102b27f2955cacc761d5eb7429d1c7d44da85f3cf28f80fea",
+   "version": "2026.11.0-community-trixie",
+   "released": "2026-12-19",
+   "recorded": "2026-12-26T10:00:52Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "neo4j.com",
+     "host": "udc.neo4j.com",
+     "first_s": 626,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2026.11.0-community-trixie or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "NEO4J_dbms_usage__report_enabled": "false"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2026.11.0-community-trixie",
+     "recorded": "2026-12-26T10:00:52Z",
+     "sites": [
+      "neo4j.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "netdata",
+   "ref": "netdata/netdata:latest",
+   "digest": "sha256:4cdce9a88d7e27a4d0aa9c0ffcf1b029af5e3e4cc7c8e2f7c41ef6147343f808",
+   "version": "v2.13.0-857-nightly",
+   "released": "2026-12-25",
+   "recorded": "2026-12-26T10:23:44Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "netdata.cloud",
+     "host": "agent-events.netdata.cloud",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.3.1",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "DISABLE_TELEMETRY": "1"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.3.0",
+     "recorded": "2026-12-26T11:36:59Z",
+     "sites": [
+      "us-east1-netdata-analytics-bi.cloudfunctions.net"
+     ]
+    },
+    {
+     "version": "2.3.1",
+     "recorded": "2026-12-26T11:37:00Z",
+     "sites": [
+      "netdata.cloud",
+      "us-east1-netdata-analytics-bi.cloudfunctions.net"
+     ]
+    },
+    {
+     "version": "2.8.4",
+     "recorded": "2026-12-26T11:37:01Z",
+     "sites": [
+      "netdata.cloud"
+     ]
+    },
+    {
+     "version": "v2.13.0-857-nightly",
+     "recorded": "2026-12-26T10:23:44Z",
+     "sites": [
+      "netdata.cloud"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "nextcloud",
+   "ref": "nextcloud:stable",
+   "digest": "sha256:8c1f902eaa3790823facb734357a6697d606ef483a19a9db2b4999635085cfe1",
+   "version": "35.0.4-apache",
+   "released": "2026-12-19",
+   "recorded": "2026-12-26T07:29:20Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "32.0.3-apache",
+     "recorded": "2026-12-26T11:37:01Z",
+     "sites": []
+    },
+    {
+     "version": "35.0.4-apache",
+     "recorded": "2026-12-26T07:29:20Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "nginx",
+   "ref": "lscr.io/linuxserver/nginx:latest",
+   "digest": "sha256:ba1e198920862b9bb6687b2edd642ceb3ccd48cbe626b489d32d032282d5b28c",
+   "version": "1.30.9-r0-ls393",
+   "released": "2026-12-31",
+   "recorded": "2026-12-31T21:27:34Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "1.30.9-r0-ls392",
+     "recorded": "2026-12-26T07:29:45Z",
+     "sites": []
+    },
+    {
+     "version": "1.30.9-r0-ls393",
+     "recorded": "2026-12-31T21:27:34Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "nginx-proxy-manager",
+   "ref": "jc21/nginx-proxy-manager:latest",
+   "digest": "sha256:d2af7b6fd844a03d20a4db93d0ec78391d66a87d71682ea84865bbb2493ad7de",
+   "version": "2.17.1",
+   "released": "2026-12-10",
+   "recorded": "2026-12-26T10:01:06Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "amazonaws.com",
+     "host": "ip-ranges.amazonaws.com",
+     "first_s": 10,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.13.5 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "IP_RANGES_FETCH_ENABLED": "false"
+     }
+    },
+    {
+     "site": "cloudflare.com",
+     "host": "www.cloudflare.com",
+     "first_s": 11,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.13.5 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "IP_RANGES_FETCH_ENABLED": "false"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.13.5",
+     "recorded": "2026-12-26T11:37:03Z",
+     "sites": [
+      "amazonaws.com",
+      "cloudflare.com"
+     ]
+    },
+    {
+     "version": "2.17.1",
+     "recorded": "2026-12-26T10:01:06Z",
+     "sites": [
+      "amazonaws.com",
+      "cloudflare.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "nocodb",
+   "ref": "nocodb/nocodb:latest",
+   "digest": "sha256:21ad9b7518dce838a8c858a642405b2341f1f795b0ac5f5f98e4c89fbdde9d11",
+   "version": "2026.12.0",
+   "released": "2026-12-18",
+   "recorded": "2026-12-26T09:01:52Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "nocodb.com",
+     "host": "telemetry.nocodb.com",
+     "first_s": 80,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "0.265.1 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "NC_DISABLE_TELE": "true"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "0.265.1",
+     "recorded": "2026-12-26T11:45:32Z",
+     "sites": [
+      "nocodb.com"
+     ]
+    },
+    {
+     "version": "2026.12.0",
+     "recorded": "2026-12-26T09:01:52Z",
+     "sites": [
+      "nocodb.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "node-red",
+   "ref": "nodered/node-red:latest",
+   "digest": "sha256:00fffe22270e5d7428240f1ba249dcb5ef7559e2744ffe0878d6d5eb94d032c8",
+   "version": "5.0.12",
+   "released": "2026-12-18",
+   "recorded": "2026-12-26T07:13:57Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "5.0.12",
+     "recorded": "2026-12-26T07:13:57Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "ntfy",
+   "ref": "binwiederhier/ntfy:latest",
+   "digest": "sha256:08ef0c00ff7d0d6b2bbd706944fdd3e0da30f317905426ffbc76c3d73d33cb90",
+   "version": "2.41.0",
+   "released": "2026-12-30",
+   "recorded": "2026-12-30T21:29:01Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.39.0",
+     "recorded": "2026-12-26T07:15:58Z",
+     "sites": []
+    },
+    {
+     "version": "2.40.0",
+     "recorded": "2026-12-29T00:14:45Z",
+     "sites": []
+    },
+    {
+     "version": "2.41.0",
+     "recorded": "2026-12-30T21:29:01Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "openhab",
+   "ref": "openhab/openhab:latest",
+   "digest": "sha256:143fea51ea25de03e852645c01b67439c2a73e1327ac95404ef4552e78e4a5b5",
+   "version": "5.3.0",
+   "released": "2026-12-22",
+   "recorded": "2026-12-26T10:23:49Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "openhab.org",
+     "host": "community.openhab.org",
+     "first_s": 42,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "5.3.0 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "5.3.0",
+     "recorded": "2026-12-26T10:23:49Z",
+     "sites": [
+      "openhab.org"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "opensearch",
+   "ref": "opensearchproject/opensearch:latest",
+   "digest": "sha256:e4376b22e50c281676aba06a35eefcb28c6481d956ac751c71f2a4551eb4a108",
+   "version": "3.10.1",
+   "released": "2026-12-15",
+   "recorded": "2026-12-26T07:13:57Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "3.10.1",
+     "recorded": "2026-12-26T07:13:57Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "paperless-ngx",
+   "ref": "ghcr.io/paperless-ngx/paperless-ngx:latest",
+   "digest": "sha256:51992fd0d2b070a52c55b389025ee13d80991f05828f3c07b360e15d6a58b517",
+   "version": "3.6.3",
+   "released": "2026-12-21",
+   "recorded": "2026-12-26T07:30:11Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.20.3",
+     "recorded": "2026-12-26T11:45:36Z",
+     "sites": []
+    },
+    {
+     "version": "3.6.3",
+     "recorded": "2026-12-26T07:30:11Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "passbolt",
+   "ref": "passbolt/passbolt:latest-ce",
+   "digest": "sha256:ee3dc28a605c4a9a08637e506cf976abec68eabd58b8c96796acd8addd78a8de",
+   "version": "ee3dc28a605c",
+   "released": "2026-12-17",
+   "recorded": "2026-12-26T07:18:55Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "ee3dc28a605c",
+     "recorded": "2026-12-26T07:18:55Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "pgadmin",
+   "ref": "dpage/pgadmin4:latest",
+   "digest": "sha256:be5b963a2c81bef2aef121e88d0258842b9594f096d83eb95ab6b11f071e1077",
+   "version": "9.20.0",
+   "released": "2026-12-08",
+   "recorded": "2026-12-26T07:29:06Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "9.20.0",
+     "recorded": "2026-12-26T07:29:06Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "photoprism",
+   "ref": "photoprism/photoprism:latest",
+   "digest": "sha256:36c7e41be3a4acb6270e69c47613520cb3a6fd3938c118291d3c3203404bfb46",
+   "version": "261223",
+   "released": "2026-12-23",
+   "recorded": "2026-12-26T10:23:48Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "photoprism.app",
+     "host": "my.photoprism.app",
+     "first_s": 8,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "251130 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "251130",
+     "recorded": "2026-12-26T10:02:14Z",
+     "sites": [
+      "photoprism.app"
+     ]
+    },
+    {
+     "version": "261223",
+     "recorded": "2026-12-26T10:23:48Z",
+     "sites": [
+      "photoprism.app"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "phpmyadmin",
+   "ref": "lscr.io/linuxserver/phpmyadmin:latest",
+   "digest": "sha256:f7391cc16d533df564ed0156161790a7dd03ba782e97d40786c6e48888be7c83",
+   "version": "5.2.3-ls268",
+   "released": "2027-01-02",
+   "recorded": "2027-01-02T10:28:52Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "5.2.3-ls267",
+     "recorded": "2026-12-26T07:15:58Z",
+     "sites": []
+    },
+    {
+     "version": "5.2.3-ls268",
+     "recorded": "2027-01-02T10:28:52Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "pigallery2",
+   "ref": "bpatrik/pigallery2:latest",
+   "digest": "sha256:1fd57f8475f051f9a9c21d5af0ded4b38ac438cdefbbb810b91e2b96015982e5",
+   "version": "4.0.0",
+   "released": "2026-12-21",
+   "recorded": "2026-12-26T07:16:04Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4.0.0",
+     "recorded": "2026-12-26T07:16:04Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "pihole",
+   "ref": "pihole/pihole:latest",
+   "digest": "sha256:dfc42061ef48df869b8ac128ff7a5d4af021d113419ac1458995f100f870d026",
+   "version": "2026.12.0",
+   "released": "2026-12-20",
+   "recorded": "2026-12-26T09:02:48Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "raw.githubusercontent.com",
+     "host": "raw.githubusercontent.com",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2025.11.1 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "github.com",
+     "host": "api.github.com",
+     "first_s": 9,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2025.11.1 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "github.com",
+     "host": "github.com",
+     "first_s": 9,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2025.11.1 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2025.11.1",
+     "recorded": "2026-12-26T11:46:43Z",
+     "sites": [
+      "raw.githubusercontent.com",
+      "github.com"
+     ]
+    },
+    {
+     "version": "2026.12.0",
+     "recorded": "2026-12-26T09:02:48Z",
+     "sites": [
+      "raw.githubusercontent.com",
+      "github.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "piwigo",
+   "ref": "lscr.io/linuxserver/piwigo:latest",
+   "digest": "sha256:28abd9a4696453e737bb5a48d8dbe487646def2f8e70b42619e4a86ba4868098",
+   "version": "17.0.0-ls375",
+   "released": "2026-12-31",
+   "recorded": "2027-01-01T11:11:51Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "16.5.0-ls373",
+     "recorded": "2026-12-26T07:29:58Z",
+     "sites": []
+    },
+    {
+     "version": "16.5.0-ls374",
+     "recorded": "2026-12-27T00:54:32Z",
+     "sites": []
+    },
+    {
+     "version": "17.0.0-ls375",
+     "recorded": "2027-01-01T11:11:51Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "plantuml",
+   "ref": "plantuml/plantuml-server:jetty",
+   "digest": "sha256:3719f4a9b0b061f1aa42d14d130388f831954ca65685d521b6c5b72301e993e6",
+   "version": "v1.2026.10",
+   "released": "2026-11-11",
+   "recorded": "2026-12-26T07:15:58Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v1.2026.10",
+     "recorded": "2026-12-26T07:15:58Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "pocket-id",
+   "ref": "ghcr.io/pocket-id/pocket-id:v3",
+   "digest": "sha256:ac9641f9d6edf9f98f02aa946706206fea63ffe18e8d7c05fe142c8f03b9de21",
+   "version": "3.6.0",
+   "released": "2026-12-30",
+   "recorded": "2026-12-31T11:02:17Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "pocket-id.org",
+     "host": "analytics.pocket-id.org",
+     "first_s": 1,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "3.4.0 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "ANALYTICS_DISABLED": "true"
+     }
+    },
+    {
+     "site": "fidoalliance.org",
+     "host": "c-mds.fidoalliance.org",
+     "first_s": 1,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "3.4.0 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "FIDO_CMDS_URL": "disabled"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "3.4.0",
+     "recorded": "2026-12-26T10:01:15Z",
+     "sites": [
+      "pocket-id.org",
+      "fidoalliance.org"
+     ]
+    },
+    {
+     "version": "3.5.0",
+     "recorded": "2026-12-28T01:10:16Z",
+     "sites": [
+      "pocket-id.org",
+      "fidoalliance.org"
+     ]
+    },
+    {
+     "version": "3.6.0",
+     "recorded": "2026-12-31T11:02:17Z",
+     "sites": [
+      "pocket-id.org",
+      "fidoalliance.org"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "portainer",
+   "ref": "portainer/portainer-ce:latest",
+   "digest": "sha256:5f54937b7cd8db38d917f529153ad77bdd79752fc6beef9b34b45c6ef305ab9f",
+   "version": "2.45.6",
+   "released": "2026-12-17",
+   "recorded": "2026-12-26T09:02:49Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "portainer-io-assets.sfo2.digitaloceanspaces.com",
+     "host": "portainer-io-assets.sfo2.digitaloceanspaces.com",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.41.0",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.37.0",
+     "recorded": "2026-12-26T11:46:36Z",
+     "sites": []
+    },
+    {
+     "version": "2.40.0",
+     "recorded": "2026-12-26T11:47:06Z",
+     "sites": []
+    },
+    {
+     "version": "2.41.0",
+     "recorded": "2026-12-26T11:46:58Z",
+     "sites": [
+      "portainer-io-assets.sfo2.digitaloceanspaces.com"
+     ]
+    },
+    {
+     "version": "2.45.6",
+     "recorded": "2026-12-26T09:02:49Z",
+     "sites": [
+      "portainer-io-assets.sfo2.digitaloceanspaces.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "postgres",
+   "ref": "postgres:18",
+   "digest": "sha256:5bf055c7e002b432aea71501b03b09c53097f68e4456a87529efb48637fae579",
+   "version": "18.7",
+   "released": "2026-12-19",
+   "recorded": "2026-12-26T07:35:04Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "18.7",
+     "recorded": "2026-12-26T07:35:04Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "privatebin",
+   "ref": "privatebin/nginx-fpm-alpine:latest",
+   "digest": "sha256:bbfac6c86b0af050d7a8c3706ed21c9adf3e1ff792e3f790f683f279f682e47c",
+   "version": "2.1.1",
+   "released": "2026-12-26",
+   "recorded": "2026-12-26T07:35:46Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.1.1",
+     "recorded": "2026-12-26T07:35:46Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "prometheus",
+   "ref": "prom/prometheus:latest",
+   "digest": "sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c",
+   "version": "v3.17.0",
+   "released": "2026-12-11",
+   "recorded": "2026-12-26T07:29:36Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v3.17.0",
+     "recorded": "2026-12-26T07:29:36Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "prowlarr",
+   "ref": "lscr.io/linuxserver/prowlarr:latest",
+   "digest": "sha256:1e7ebf860496bf38d1fd2886a8589ec13b833f56f41e5a02f2ced826292673ae",
+   "version": "3.2.1.5871-ls175",
+   "released": "2026-12-30",
+   "recorded": "2026-12-30T21:29:06Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "prowlarr.com",
+     "host": "indexers.prowlarr.com",
+     "first_s": 3,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.3.0.5236-ls134 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    },
+    {
+     "site": "servarr.com",
+     "host": "prowlarr.servarr.com",
+     "first_s": 3,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.3.0.5236-ls134 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.3.0.5236-ls134",
+     "recorded": "2026-12-26T11:47:44Z",
+     "sites": [
+      "prowlarr.com",
+      "servarr.com"
+     ]
+    },
+    {
+     "version": "3.2.1.5871-ls174",
+     "recorded": "2026-12-26T09:03:54Z",
+     "sites": [
+      "prowlarr.com",
+      "servarr.com"
+     ]
+    },
+    {
+     "version": "3.2.1.5871-ls175",
+     "recorded": "2026-12-30T21:29:06Z",
+     "sites": [
+      "prowlarr.com",
+      "servarr.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "qdrant",
+   "ref": "qdrant/qdrant:latest",
+   "digest": "sha256:2cbc4543e574deb7df55e41eea0acfe577765ed5c3eebd850e9b6000466aeb23",
+   "version": "v1.21.0",
+   "released": "2026-12-21",
+   "recorded": "2026-12-26T10:01:27Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "qdrant.io",
+     "host": "telemetry.qdrant.io",
+     "first_s": 1,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v1.16.3 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "QDRANT__TELEMETRY_DISABLED": "true"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v1.16.3",
+     "recorded": "2026-12-26T11:47:07Z",
+     "sites": [
+      "qdrant.io"
+     ]
+    },
+    {
+     "version": "v1.21.0",
+     "recorded": "2026-12-26T10:01:27Z",
+     "sites": [
+      "qdrant.io"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "rabbitmq",
+   "ref": "rabbitmq:4-management",
+   "digest": "sha256:55a4d0c7057da93a9888eaba861745a673c863b6fd161e2bb01f0de4802c1df5",
+   "version": "4.4.2-management",
+   "released": "2026-12-14",
+   "recorded": "2026-12-26T07:35:04Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4.4.2-management",
+     "recorded": "2026-12-26T07:35:04Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "radarr",
+   "ref": "lscr.io/linuxserver/radarr:latest",
+   "digest": "sha256:19c62708aa10459ab1a71261e0b3d4827f619a08a6b0d9b10deea854b587f25a",
+   "version": "7.1.2.11103-ls333",
+   "released": "2026-12-27",
+   "recorded": "2026-12-28T01:10:26Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "servarr.com",
+     "host": "radarr.servarr.com",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "6.0.4.10291-ls289 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "6.0.4.10291-ls289",
+     "recorded": "2026-12-26T11:47:49Z",
+     "sites": [
+      "servarr.com"
+     ]
+    },
+    {
+     "version": "7.1.2.11103-ls332",
+     "recorded": "2026-12-26T09:05:25Z",
+     "sites": [
+      "servarr.com"
+     ]
+    },
+    {
+     "version": "7.1.2.11103-ls333",
+     "recorded": "2026-12-28T01:10:26Z",
+     "sites": [
+      "servarr.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "redis",
+   "ref": "redis:8",
+   "digest": "sha256:1a83f8503a70bf0197c8a1dbf96a12ade5954714e9170955cc6e9159431b7a71",
+   "version": "8.12.2",
+   "released": "2026-12-19",
+   "recorded": "2026-12-26T07:35:04Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "8.12.2",
+     "recorded": "2026-12-26T07:35:04Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "registry",
+   "ref": "registry:3",
+   "digest": "sha256:b16f50434f3fc0f545c4b340b166b0d80f229c027859729bff1407396d006586",
+   "version": "3.1.5",
+   "released": "2026-12-22",
+   "recorded": "2026-12-26T07:35:46Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "3.1.5",
+     "recorded": "2026-12-26T07:35:46Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "rsshub",
+   "ref": "diygod/rsshub:latest",
+   "digest": "sha256:9880c929ad07386fdb1a6cdf908672258100432b55baedb65ab2e4932db95199",
+   "version": "9880c929ad07",
+   "released": "2027-01-02",
+   "recorded": "2027-01-02T10:29:04Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "npmjs.org",
+     "host": "registry.npmjs.org",
+     "first_s": 0,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "image of 2026-12-26 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "NPM_CONFIG_UPDATE_NOTIFIER": "false"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "8d5cfdc37a88",
+     "recorded": "2026-12-26T10:01:40Z",
+     "sites": [
+      "npmjs.org"
+     ]
+    },
+    {
+     "version": "7cf4407d13de",
+     "recorded": "2026-12-26T14:14:26Z",
+     "sites": [
+      "npmjs.org"
+     ]
+    },
+    {
+     "version": "9880c929ad07",
+     "recorded": "2027-01-02T10:29:04Z",
+     "sites": [
+      "npmjs.org"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "rustfs",
+   "ref": "rustfs/rustfs:latest",
+   "digest": "sha256:2b7ab5b97481d4670de29826b09999ec809ad94e1825cec39642023477742620",
+   "version": "v1.1.0",
+   "released": "2026-12-18",
+   "recorded": "2026-12-26T10:01:50Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "rustfs.com",
+     "host": "version.rustfs.com",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v1.1.0 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "RUSTFS_CHECK_UPDATE": "false"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v1.1.0",
+     "recorded": "2026-12-26T10:01:50Z",
+     "sites": [
+      "rustfs.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "searxng",
+   "ref": "searxng/searxng:latest",
+   "digest": "sha256:aea004fd5a798763c4549a0f454413a2b0e651e742365d4183d9dea1dcc3266e",
+   "version": "2027.1.2-010a6fd67",
+   "released": "2027-01-02",
+   "recorded": "2027-01-02T10:28:56Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "jsdelivr.net",
+     "host": "cdn.jsdelivr.net",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "after 2026.9.1-248e37991",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {
+    "all.api.radio-browser.info": 2
+   },
+   "releases": [
+    {
+     "version": "2025.4.4-9424bac03",
+     "recorded": "2026-12-26T11:47:54Z",
+     "sites": [
+      "wikidata.org",
+      "soundcloud.com",
+      "sndcdn.com",
+      "wolframalpha.com"
+     ]
+    },
+    {
+     "version": "2025.4.6-8c8aba8cf",
+     "recorded": "2026-12-26T11:48:24Z",
+     "sites": [
+      "sndcdn.com",
+      "wikidata.org",
+      "soundcloud.com",
+      "wolframalpha.com"
+     ]
+    },
+    {
+     "version": "2025.12.25-da45859f3",
+     "recorded": "2026-12-26T11:47:49Z",
+     "sites": [
+      "clearurls.xyz",
+      "wikidata.org"
+     ]
+    },
+    {
+     "version": "2026.9.1-248e37991",
+     "recorded": "2026-12-26T11:48:36Z",
+     "sites": [
+      "clearurls.xyz"
+     ]
+    },
+    {
+     "version": "2026.9.1-18af21159",
+     "recorded": "2026-12-26T11:48:39Z",
+     "sites": [
+      "jsdelivr.net"
+     ]
+    },
+    {
+     "version": "2026.12.25-9d6818d9a",
+     "recorded": "2026-12-26T10:23:48Z",
+     "sites": [
+      "jsdelivr.net"
+     ]
+    },
+    {
+     "version": "2027.1.2-010a6fd67",
+     "recorded": "2027-01-02T10:28:56Z",
+     "sites": [
+      "jsdelivr.net"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "seaweedfs",
+   "ref": "chrislusf/seaweedfs:latest",
+   "digest": "sha256:0a796e4ce986c7ebe3993de8b356ef5c702fe113f18ce999b82f872170e98bae",
+   "version": "4.60",
+   "released": "2026-12-31",
+   "recorded": "2026-12-31T21:27:22Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4.59",
+     "recorded": "2026-12-26T07:35:46Z",
+     "sites": []
+    },
+    {
+     "version": "4.60",
+     "recorded": "2026-12-31T21:27:22Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "seerr",
+   "ref": "ghcr.io/seerr-team/seerr:latest",
+   "digest": "sha256:aadee014b40e28cf9aa4928bc9d1183a6eb08f8c44d543cddc9efdcb16549be2",
+   "version": "v3.5.2",
+   "released": "2026-11-12",
+   "recorded": "2026-12-26T05:50:51Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "npmjs.org",
+     "host": "registry.npmjs.org",
+     "first_s": 5,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v3.0.0",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "NPM_CONFIG_UPDATE_NOTIFIER": "false"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v3.5.2",
+     "recorded": "2026-12-26T05:50:51Z",
+     "sites": [
+      "npmjs.org"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "shaarli",
+   "ref": "ghcr.io/shaarli/shaarli:latest",
+   "digest": "sha256:2d5c5c508eeb7a2ee88c059fff7f6ed718c1da351f83f2a7792877dc7b706e8f",
+   "version": "2d5c5c508eeb",
+   "released": "2026-12-31",
+   "recorded": "2026-12-31T21:27:26Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "a3cb36d7a94c",
+     "recorded": "2026-12-26T07:35:46Z",
+     "sites": []
+    },
+    {
+     "version": "73942f991f1a",
+     "recorded": "2026-12-28T11:37:19Z",
+     "sites": []
+    },
+    {
+     "version": "6571d51642ce",
+     "recorded": "2026-12-29T00:14:48Z",
+     "sites": []
+    },
+    {
+     "version": "e982a2630cbf",
+     "recorded": "2026-12-29T21:52:09Z",
+     "sites": []
+    },
+    {
+     "version": "976e6a76273c",
+     "recorded": "2026-12-31T11:02:38Z",
+     "sites": []
+    },
+    {
+     "version": "2d5c5c508eeb",
+     "recorded": "2026-12-31T21:27:26Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "siyuan",
+   "ref": "b3log/siyuan:latest",
+   "digest": "sha256:c72ce56d873b854ccc7af6c5ada08796c8a926a830b0a6dae35a5c4f8bb28f9f",
+   "version": "v3.9.1",
+   "released": "2026-12-24",
+   "recorded": "2026-12-26T09:07:52Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "b3logfile.com",
+     "host": "siyuan-sync.b3logfile.com",
+     "first_s": 43,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v3.5.1 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v3.5.1",
+     "recorded": "2026-12-26T11:48:41Z",
+     "sites": [
+      "b3logfile.com"
+     ]
+    },
+    {
+     "version": "v3.9.1",
+     "recorded": "2026-12-26T09:07:52Z",
+     "sites": [
+      "b3logfile.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "solr",
+   "ref": "solr:latest",
+   "digest": "sha256:b9d33f9975b64f1d59d553e4c4b9841d08c1a9cf48ddae17b585da559aef96ba",
+   "version": "10.1.0",
+   "released": "2026-12-16",
+   "recorded": "2026-12-26T07:35:45Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "10.1.0",
+     "recorded": "2026-12-26T07:35:45Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "sonarr",
+   "ref": "lscr.io/linuxserver/sonarr:latest",
+   "digest": "sha256:ef73b1d80bb71ca20de19b95079b714cab67b685ecf9e6b442cabdbb1da9fbd7",
+   "version": "4.0.20.3014-ls12",
+   "released": "2027-01-02",
+   "recorded": "2027-01-02T10:28:55Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "sonarr.tv",
+     "host": "services.sonarr.tv",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "4.0.16.2944-ls300 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4.0.16.2944-ls300",
+     "recorded": "2026-12-26T11:50:03Z",
+     "sites": [
+      "sonarr.tv"
+     ]
+    },
+    {
+     "version": "4.0.20.3014-ls10",
+     "recorded": "2026-12-26T09:08:05Z",
+     "sites": [
+      "sonarr.tv"
+     ]
+    },
+    {
+     "version": "4.0.20.3014-ls11",
+     "recorded": "2026-12-26T05:49:53Z",
+     "sites": [
+      "sonarr.tv"
+     ]
+    },
+    {
+     "version": "4.0.20.3014-ls12",
+     "recorded": "2027-01-02T10:28:55Z",
+     "sites": [
+      "sonarr.tv"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "stirling-pdf",
+   "ref": "stirlingtools/stirling-pdf:latest",
+   "digest": "sha256:140fb187a1a4d6b3fc2d10713c24c52eced6f0898743ce277a77d14ca57d8667",
+   "version": "3.6.3",
+   "released": "2026-12-24",
+   "recorded": "2026-12-26T07:48:51Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.1.5",
+     "recorded": "2026-12-26T11:51:37Z",
+     "sites": []
+    },
+    {
+     "version": "3.6.3",
+     "recorded": "2026-12-26T07:48:51Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "surrealdb",
+   "ref": "surrealdb/surrealdb:latest",
+   "digest": "sha256:355f4b43bcd57c5f32f4c9e9c0750569e572cd7b903cd4e6f75c0d55c895946b",
+   "version": "v4.1.6",
+   "released": "2026-12-29",
+   "recorded": "2026-12-30T21:29:11Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v4.1.5",
+     "recorded": "2026-12-26T07:35:46Z",
+     "sites": []
+    },
+    {
+     "version": "v4.1.6",
+     "recorded": "2026-12-30T21:29:11Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "tandoor",
+   "ref": "vabene1111/recipes:latest",
+   "digest": "sha256:03b17d8e70b94ea940df0e2d4ce39eacf25f89e8e1d15faeab44d69db6aea2d4",
+   "version": "2.7.12",
+   "released": "2026-12-23",
+   "recorded": "2026-12-26T09:08:05Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "raw.githubusercontent.com",
+     "host": "raw.githubusercontent.com",
+     "first_s": 12,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.7.12 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "LITELLM_LOCAL_MODEL_COST_MAP": "True"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.7.12",
+     "recorded": "2026-12-26T09:08:05Z",
+     "sites": [
+      "raw.githubusercontent.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "tautulli",
+   "ref": "ghcr.io/tautulli/tautulli:latest",
+   "digest": "sha256:71a5a49191817b7704029d1ffe3daac1195c556c989dc2c6e62373d88a80c10e",
+   "version": "71a5a4919181",
+   "released": "2026-12-08",
+   "recorded": "2026-12-26T10:23:48Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "github.com",
+     "host": "api.github.com",
+     "first_s": 14,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v2.16.0 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "TAUTULLI_CHECK_GITHUB": "0"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v2.16.0",
+     "recorded": "2026-12-26T10:11:39Z",
+     "sites": [
+      "github.com",
+      "plex.tv",
+      "google-analytics.com"
+     ]
+    },
+    {
+     "version": "v2.17.2",
+     "recorded": "2026-12-26T11:52:38Z",
+     "sites": [
+      "github.com",
+      "plex.tv",
+      "google-analytics.com"
+     ]
+    },
+    {
+     "version": "v2.18.0",
+     "recorded": "2026-12-26T11:55:07Z",
+     "sites": [
+      "github.com"
+     ]
+    },
+    {
+     "version": "71a5a4919181",
+     "recorded": "2026-12-26T10:23:48Z",
+     "sites": [
+      "github.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "thelounge",
+   "ref": "ghcr.io/thelounge/thelounge:latest",
+   "digest": "sha256:2c5ac74ceb2b200c833e0b606f3585bd34267db84e2cd5d14dbe8b1fe9c8175d",
+   "version": "4.5.2",
+   "released": "2026-12-18",
+   "recorded": "2026-12-26T10:23:48Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "github.com",
+     "host": "api.github.com",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "4.5.2 or before",
+     "explained": true,
+     "turn_off": "no setting found",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4.5.2",
+     "recorded": "2026-12-26T10:23:48Z",
+     "sites": [
+      "github.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "tika",
+   "ref": "apache/tika:latest",
+   "digest": "sha256:12c38d08541b5cfc5b2da7c1da8f561444fefed96a34ced42d3241c98f073864",
+   "version": "4.3.0",
+   "released": "2026-12-09",
+   "recorded": "2026-12-26T07:35:48Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4.3.0",
+     "recorded": "2026-12-26T07:35:48Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "traccar",
+   "ref": "traccar/traccar:latest",
+   "digest": "sha256:8fb8b477131f9f46987c53e10cc67be98e9d9757acb11402421feaeb39be8b34",
+   "version": "6.18.1",
+   "released": "2026-12-03",
+   "recorded": "2026-12-26T07:45:14Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "6.8.1",
+     "recorded": "2026-12-26T12:00:56Z",
+     "sites": []
+    },
+    {
+     "version": "6.9.1",
+     "recorded": "2026-12-26T12:01:02Z",
+     "sites": [
+      "liquibase.com"
+     ]
+    },
+    {
+     "version": "6.10.0",
+     "recorded": "2026-12-26T11:57:29Z",
+     "sites": []
+    },
+    {
+     "version": "6.18.1",
+     "recorded": "2026-12-26T07:45:14Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "traefik",
+   "ref": "traefik:latest",
+   "digest": "sha256:1b619d8d1a5b81c0669c88bb131d09e8fbf578f5105e6d4bc516121ef7db0a09",
+   "version": "v3.8.3",
+   "released": "2026-12-17",
+   "recorded": "2026-12-26T09:08:10Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "traefik.io",
+     "host": "update.traefik.io",
+     "first_s": 603,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v3.6.5 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "github.com",
+     "host": "api.github.com",
+     "first_s": 604,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "v3.6.5 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v3.6.5",
+     "recorded": "2026-12-26T12:01:54Z",
+     "sites": [
+      "traefik.io",
+      "github.com"
+     ]
+    },
+    {
+     "version": "v3.8.3",
+     "recorded": "2026-12-26T09:08:10Z",
+     "sites": [
+      "traefik.io",
+      "github.com"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "trilium",
+   "ref": "triliumnext/trilium:latest",
+   "digest": "sha256:83b16f3812faafed2989b801c7716e2c3746f6eaff51dc37cf0f6bfad5aa1ddc",
+   "version": "v0.109.1",
+   "released": "2026-12-31",
+   "recorded": "2026-12-31T21:27:27Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v0.109.0",
+     "recorded": "2026-12-26T07:53:19Z",
+     "sites": []
+    },
+    {
+     "version": "v0.109.1",
+     "recorded": "2026-12-31T21:27:27Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "umami",
+   "ref": "ghcr.io/umami-software/umami:latest",
+   "digest": "sha256:6c97d5c762d554d881027383a507fe1de3817be51d918b8247beac4ad64c6eb6",
+   "version": "6c97d5c762d5",
+   "released": "2027-01-01",
+   "recorded": "2027-01-02T10:29:04Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "prisma.io",
+     "host": "checkpoint.prisma.io",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "image of 2026-12-02 or before",
+     "explained": true,
+     "turn_off": "environment",
+     "off_env": {
+      "CHECKPOINT_DISABLE": "1"
+     }
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "3a7d6bc4a873",
+     "recorded": "2026-12-26T10:15:27Z",
+     "sites": [
+      "prisma.io"
+     ]
+    },
+    {
+     "version": "6c97d5c762d5",
+     "recorded": "2027-01-02T10:29:04Z",
+     "sites": [
+      "prisma.io"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "uptime-kuma",
+   "ref": "louislam/uptime-kuma:2",
+   "digest": "sha256:fd09f16a2ba7e7f46e41938c3bdd3c9be29838b5123f9c5699658316d6a96e8a",
+   "version": "2.5.14",
+   "released": "2026-12-30",
+   "recorded": "2026-12-30T21:29:20Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.5.13",
+     "recorded": "2026-12-26T07:53:19Z",
+     "sites": []
+    },
+    {
+     "version": "2.5.14",
+     "recorded": "2026-12-30T21:29:20Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "valkey",
+   "ref": "valkey/valkey:latest",
+   "digest": "sha256:4f4df4329a2987d49cc51196136f523cbba2f8bd331cca23a7d85ca058e2d28d",
+   "version": "9.2.2",
+   "released": "2026-12-21",
+   "recorded": "2026-12-26T07:53:19Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "9.2.2",
+     "recorded": "2026-12-26T07:53:19Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "vaultwarden",
+   "ref": "vaultwarden/server:latest",
+   "digest": "sha256:56a42f2a8c00a9cdc4ba9e4bcbbe752799d2fa602544b380aa487ca1013ff950",
+   "version": "1.38.0",
+   "released": "2026-12-20",
+   "recorded": "2026-12-26T07:53:19Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "1.38.0",
+     "recorded": "2026-12-26T07:53:19Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "verdaccio",
+   "ref": "verdaccio/verdaccio:latest",
+   "digest": "sha256:066adb1fff3cb19118d2a67165f59b12cf32b2d54fbe23b67f657dc65c9ed7d3",
+   "version": "7.2.1",
+   "released": "2026-12-28",
+   "recorded": "2026-12-28T11:37:23Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "7.2.0",
+     "recorded": "2026-12-26T07:53:19Z",
+     "sites": []
+    },
+    {
+     "version": "7.2.1",
+     "recorded": "2026-12-28T11:37:23Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "victoriametrics",
+   "ref": "victoriametrics/victoria-metrics:latest",
+   "digest": "sha256:96d3d5b7f49e031b9fab57f4972ac792486fa0efa562bcc3b3113dffb6e1ea14",
+   "version": "v1.159.0",
+   "released": "2026-12-18",
+   "recorded": "2026-12-26T07:53:19Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "v1.159.0",
+     "recorded": "2026-12-26T07:53:19Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "wakapi",
+   "ref": "ghcr.io/muety/wakapi:latest",
+   "digest": "sha256:7da3fc20b49d87fb1c56e1f71651f3d5c735204e43585e69476ac01b08e72869",
+   "version": "7da3fc20b49d",
+   "released": "2026-12-29",
+   "recorded": "2026-12-30T10:49:36Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "aae8ad1fcc0c",
+     "recorded": "2026-12-26T07:53:19Z",
+     "sites": []
+    },
+    {
+     "version": "2a49cf97538a",
+     "recorded": "2026-12-28T11:37:20Z",
+     "sites": []
+    },
+    {
+     "version": "7da3fc20b49d",
+     "recorded": "2026-12-30T10:49:36Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "wallabag",
+   "ref": "wallabag/wallabag:latest",
+   "digest": "sha256:957dd984804462367132482c37d7bd1512cabe8a9503ec22e06efddc2872942b",
+   "version": "2.6.19",
+   "released": "2026-11-24",
+   "recorded": "2026-12-26T07:53:19Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.6.19",
+     "recorded": "2026-12-26T07:53:19Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "wiki-js",
+   "ref": "ghcr.io/requarks/wiki:2",
+   "digest": "sha256:46ac4884805b0ebb2101659024890f9a280a9d65bc35767585f859698a5f01ad",
+   "version": "2-46ac4884805b",
+   "released": "2026-12-26",
+   "recorded": "2026-12-26T14:14:35Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2-e4708eed80c0",
+     "recorded": "2026-12-26T07:53:19Z",
+     "sites": []
+    },
+    {
+     "version": "2-46ac4884805b",
+     "recorded": "2026-12-26T14:14:35Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "wordpress",
+   "ref": "wordpress:latest",
+   "digest": "sha256:02ef7e6591ddaf2d34d17412c4b2119a49097a125739e59ff4cac4c7866e47e8",
+   "version": "7.2.0-apache",
+   "released": "2026-12-19",
+   "recorded": "2026-12-26T07:53:20Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "7.2.0-apache",
+     "recorded": "2026-12-26T07:53:20Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "wyoming-openwakeword",
+   "ref": "rhasspy/wyoming-openwakeword:latest",
+   "digest": "sha256:52cb1168731a1849fc28cf339c935fde58746bbabc94226668a40ef6ddf5d42b",
+   "version": "2.1.0",
+   "released": "2025-10-28",
+   "recorded": "2026-12-26T07:53:19Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.1.0",
+     "recorded": "2026-12-26T07:53:19Z",
+     "sites": []
+    }
+   ]
+  },
+  {
+   "image": "wyoming-piper",
+   "ref": "rhasspy/wyoming-piper:latest",
+   "digest": "sha256:c20e2b4db66e4deafab706bc9200243f6848e87d42e17aa9c7c22b7f8b9d7020",
+   "version": "2.5.7",
+   "released": "2026-12-15",
+   "recorded": "2026-12-26T10:23:48Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "huggingface.co",
+     "host": "huggingface.co",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.5.7 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "hf.co",
+     "host": "us.aws.cdn.hf.co",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "2.5.7 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "2.5.7",
+     "recorded": "2026-12-26T10:23:48Z",
+     "sites": [
+      "huggingface.co",
+      "hf.co"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "wyoming-whisper",
+   "ref": "rhasspy/wyoming-whisper:latest",
+   "digest": "sha256:7f7a34703ccf5ba6bb9343be6c9194caa9422ef2be0cdadb2ea577f092b3dfdd",
+   "version": "3.13.0",
+   "released": "2026-12-15",
+   "recorded": "2026-12-26T10:33:49Z",
+   "minutes": 15,
+   "end": "running",
+   "contacts": [
+    {
+     "site": "huggingface.co",
+     "host": "huggingface.co",
+     "first_s": 2,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "3.13.0 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "hf.co",
+     "host": "cas-server.xethub.hf.co",
+     "first_s": 3,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "3.13.0 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    },
+    {
+     "site": "hf.co",
+     "host": "us.aws.cdn.hf.co",
+     "first_s": 4,
+     "ports": [
+      "tcp/443"
+     ],
+     "answered": true,
+     "not_in": "",
+     "since": "3.13.0 or before",
+     "explained": true,
+     "turn_off": "by hand",
+     "off_env": {}
+    }
+   ],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "3.13.0",
+     "recorded": "2026-12-26T10:33:49Z",
+     "sites": [
+      "huggingface.co",
+      "hf.co"
+     ]
+    }
+   ]
+  },
+  {
+   "image": "zitadel",
+   "ref": "ghcr.io/zitadel/zitadel:latest",
+   "digest": "sha256:4faf6b9c782592d2292f608baa730b9f93d24bba0104d0eb77475e7f6be95323",
+   "version": "4faf6b9c7825",
+   "released": "2026-12-22",
+   "recorded": "2026-12-26T06:14:43Z",
+   "minutes": 15.0,
+   "end": "running",
+   "contacts": [],
+   "asked_only": {},
+   "releases": [
+    {
+     "version": "4faf6b9c7825",
+     "recorded": "2026-12-26T06:14:43Z",
+     "sites": []
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "image": "libretranslate",
+   "what": "gone",
+   "site": "microsoft.com",
+   "hosts": [
+    "mobile.events.data.microsoft.com"
+   ],
+   "version": "5c6668ebcb06",
+   "before": "c8c79a3cb672",
+   "date": "2026-12-26",
+   "minutes": [
+    15,
+    15.0
+   ]
+  },
+  {
+   "image": "libretranslate",
+   "what": "new",
+   "site": "microsoft.com",
+   "hosts": [
+    "mobile.events.data.microsoft.com"
+   ],
+   "version": "v1.10.0",
+   "before": "v1.9.6",
+   "date": "2026-11-24",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "home-assistant",
+   "what": "new",
+   "site": "hacs.xyz",
+   "hosts": [
+    "data-v2.hacs.xyz"
+   ],
+   "version": "2026.11.0",
+   "before": "2026.10.4",
+   "date": "2026-11-04",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "immich-machine-learning",
+   "what": "gone",
+   "site": "microsoft.com",
+   "hosts": [
+    "mobile.events.data.microsoft.com"
+   ],
+   "version": "v3.3.6",
+   "before": "v3.3.5",
+   "date": "2026-11-04",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "directus",
+   "what": "new",
+   "site": "directus.com",
+   "hosts": [
+    "telemetry.directus.com"
+   ],
+   "version": "12.6.0",
+   "before": "12.5.1",
+   "date": "2026-10-27",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "directus",
+   "what": "gone",
+   "site": "directus.io",
+   "hosts": [
+    "telemetry.directus.io"
+   ],
+   "version": "12.6.0",
+   "before": "12.5.1",
+   "date": "2026-10-27",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "immich-machine-learning",
+   "what": "new",
+   "site": "microsoft.com",
+   "hosts": [
+    "mobile.events.data.microsoft.com"
+   ],
+   "version": "v3.3.0",
+   "before": "v3.2.4",
+   "date": "2026-10-07",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "searxng",
+   "what": "new",
+   "site": "jsdelivr.net",
+   "hosts": [
+    "cdn.jsdelivr.net"
+   ],
+   "version": "2026.9.1-18af21159",
+   "before": "2026.9.1-248e37991",
+   "date": "2026-09-01",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "searxng",
+   "what": "gone",
+   "site": "clearurls.xyz",
+   "hosts": [
+    "rules1.clearurls.xyz"
+   ],
+   "version": "2026.9.1-18af21159",
+   "before": "2026.9.1-248e37991",
+   "date": "2026-09-01",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "searxng",
+   "what": "gone",
+   "site": "wikidata.org",
+   "hosts": [
+    "query.wikidata.org"
+   ],
+   "version": "2026.9.1-248e37991",
+   "before": "2025.12.25-da45859f3",
+   "date": "2026-09-01",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "tautulli",
+   "what": "gone",
+   "site": "google-analytics.com",
+   "hosts": [
+    "www.google-analytics.com"
+   ],
+   "version": "v2.18.0",
+   "before": "v2.17.2",
+   "date": "2026-08-25",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "tautulli",
+   "what": "gone",
+   "site": "plex.tv",
+   "hosts": [
+    "plex.tv"
+   ],
+   "version": "v2.18.0",
+   "before": "v2.17.2",
+   "date": "2026-08-25",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "metabase",
+   "what": "gone",
+   "site": "liquibase.com",
+   "hosts": [
+    "config-endpoint.liquibase.com",
+    "config.liquibase.com"
+   ],
+   "version": "v0.63.1.3",
+   "before": "v0.63.1.2",
+   "date": "2026-07-21",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "libretranslate",
+   "what": "new",
+   "site": "github.com",
+   "hosts": [
+    "github.com"
+   ],
+   "version": "v1.9.6",
+   "before": "v1.8.3",
+   "date": "2026-05-26",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "libretranslate",
+   "what": "new",
+   "site": "release-assets.githubusercontent.com",
+   "hosts": [
+    "release-assets.githubusercontent.com"
+   ],
+   "version": "v1.9.6",
+   "before": "v1.8.3",
+   "date": "2026-05-26",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "portainer",
+   "what": "new",
+   "site": "portainer-io-assets.sfo2.digitaloceanspaces.com",
+   "hosts": [
+    "portainer-io-assets.sfo2.digitaloceanspaces.com"
+   ],
+   "version": "2.41.0",
+   "before": "2.40.0",
+   "date": "2026-04-29",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "n8n",
+   "what": "gone",
+   "site": "posthog.com",
+   "hosts": [
+    "us.i.posthog.com"
+   ],
+   "version": "2.18.0",
+   "before": "2.17.3",
+   "date": "2026-04-21",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "home-assistant",
+   "what": "gone",
+   "site": "raw.githubusercontent.com",
+   "hosts": [
+    "raw.githubusercontent.com"
+   ],
+   "version": "2026.2.0",
+   "before": "2026.1.3",
+   "date": "2026-02-04",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "bazarr",
+   "what": "new",
+   "site": "jsdelivr.net",
+   "hosts": [
+    "cdn.jsdelivr.net"
+   ],
+   "version": "v1.5.5-ls335",
+   "before": "v1.5.4-ls334",
+   "date": "2026-02-01",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "bazarr",
+   "what": "gone",
+   "site": "statically.io",
+   "hosts": [
+    "cdn.statically.io"
+   ],
+   "version": "v1.5.5-ls335",
+   "before": "v1.5.4-ls334",
+   "date": "2026-02-01",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "bazarr",
+   "what": "new",
+   "site": "statically.io",
+   "hosts": [
+    "cdn.statically.io"
+   ],
+   "version": "v1.5.4-ls334",
+   "before": "v1.5.3-ls329",
+   "date": "2026-01-27",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "bazarr",
+   "what": "gone",
+   "site": "raw.githubusercontent.com",
+   "hosts": [
+    "raw.githubusercontent.com"
+   ],
+   "version": "v1.5.4-ls334",
+   "before": "v1.5.3-ls329",
+   "date": "2026-01-27",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "searxng",
+   "what": "new",
+   "site": "clearurls.xyz",
+   "hosts": [
+    "rules1.clearurls.xyz"
+   ],
+   "version": "2025.12.25-da45859f3",
+   "before": "2025.4.6-8c8aba8cf",
+   "date": "2025-12-25",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "searxng",
+   "what": "gone",
+   "site": "sndcdn.com",
+   "hosts": [
+    "a-v2.sndcdn.com"
+   ],
+   "version": "2025.12.25-da45859f3",
+   "before": "2025.4.6-8c8aba8cf",
+   "date": "2025-12-25",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "searxng",
+   "what": "gone",
+   "site": "soundcloud.com",
+   "hosts": [
+    "soundcloud.com"
+   ],
+   "version": "2025.12.25-da45859f3",
+   "before": "2025.4.6-8c8aba8cf",
+   "date": "2025-12-25",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "searxng",
+   "what": "gone",
+   "site": "wolframalpha.com",
+   "hosts": [
+    "www.wolframalpha.com"
+   ],
+   "version": "2025.12.25-da45859f3",
+   "before": "2025.4.6-8c8aba8cf",
+   "date": "2025-12-25",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "netdata",
+   "what": "gone",
+   "site": "us-east1-netdata-analytics-bi.cloudfunctions.net",
+   "hosts": [
+    "us-east1-netdata-analytics-bi.cloudfunctions.net"
+   ],
+   "version": "2.8.4",
+   "before": "2.3.1",
+   "date": "2025-12-17",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "keycloak",
+   "what": "new",
+   "site": "liquibase.com",
+   "hosts": [
+    "config.liquibase.com",
+    "config-endpoint.liquibase.com"
+   ],
+   "version": "26.4.0",
+   "before": "26.3.5",
+   "date": "2025-09-30",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "traccar",
+   "what": "gone",
+   "site": "liquibase.com",
+   "hosts": [
+    "config.liquibase.com",
+    "config-endpoint.liquibase.com"
+   ],
+   "version": "6.10.0",
+   "before": "6.9.1",
+   "date": "2025-09-20",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "traccar",
+   "what": "new",
+   "site": "liquibase.com",
+   "hosts": [
+    "config.liquibase.com",
+    "config-endpoint.liquibase.com"
+   ],
+   "version": "6.9.1",
+   "before": "6.8.1",
+   "date": "2025-08-22",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "metabase",
+   "what": "new",
+   "site": "liquibase.com",
+   "hosts": [
+    "config.liquibase.com",
+    "config-endpoint.liquibase.com"
+   ],
+   "version": "v0.55.10",
+   "before": "v0.55.9",
+   "date": "2025-07-29",
+   "minutes": [
+    15,
+    15
+   ]
+  },
+  {
+   "image": "netdata",
+   "what": "new",
+   "site": "netdata.cloud",
+   "hosts": [
+    "agent-events.netdata.cloud"
+   ],
+   "version": "2.3.1",
+   "before": "2.3.0",
+   "date": "2025-03-24",
+   "minutes": [
+    15,
+    15
+   ]
+  }
+ ]
+}

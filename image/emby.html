@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>emby 4.10.3.0-ls315 contacts | who-dialed</title>
+<link rel="canonical" href="emby.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>emby <span class="release">4.10.3.0-ls315</span></h1>
+<p>Recorded for 15 minutes without a user on 2027-01-01, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+emby+4.10.3.0-ls315&amp;body=Entry%3A+emby+4.10.3.0-ls315%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:7.45%"></i><i class="mark" style="--at:7.45%"></i><i class="mark" style="--at:7.45%"></i><i class="mark" style="--at:8.82%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Host" class="host">api.github.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">4.10.3.0-ls314 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Host" class="host">embydata.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">4.10.3.0-ls314 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:05</td><td role="cell" data-label="Host" class="host">www.mb3admin.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">4.10.3.0-ls314 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:07</td><td role="cell" data-label="Host" class="host">api.ipify.org</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">4.10.3.0-ls314 or before</td></tr>
+</tbody>
+</table>
+<p>It opened TCP port 8096. Also tried addresses that the recording blocks: 224.0.0.0/4 (677 packets). Started with: /config /data/tvshows /data/movies</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>api.github.com</h3>
+<dl>
+<dt>Why</dt><dd>Checks the Emby release list on GitHub for a newer server version.</dd>
+<dt>When</dt><dd>At startup. Older published source also repeats the check every 24 hours. The current schedule could not be confirmed.</dd>
+<dt>What is sent</dt><dd>A request for the public Emby release list. A 2022 log shows no parameters in the address. The headers sent by the current version are not known.</dd>
+<dt>Turn it off</dt><dd><strong>We found no setting that turns it off (checked 2026-12-26).</strong></dd>
+<dt>Documented</dt><dd>Partly. <a href="https://emby.media/support/articles/Server-Settings.html">Documentation</a> <a href="https://github.com/MediaBrowser/Emby/blob/master/Emby.Server.Implementations/ScheduledTasks/SystemUpdateTask.cs#L72">Source code</a></dd>
+<dt>Also contacted by</dt><dd><a href="bazarr.html">bazarr</a>, <a href="homarr.html">homarr</a>, <a href="homebox.html">homebox</a>, <a href="kavita.html">kavita</a>, <a href="mylar3.html">mylar3</a>, <a href="pihole.html">pihole</a>, <a href="tautulli.html">tautulli</a>, <a href="thelounge.html">thelounge</a>, <a href="traefik.html">traefik</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+emby+4.10.3.0-ls315%2C+api.github.com&amp;body=Entry%3A+emby+4.10.3.0-ls315%2C+api.github.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>www.mb3admin.com</h3>
+<dl>
+<dt>Why</dt><dd>Fetches the Emby plugin catalog to check installed plugins for updates.</dd>
+<dt>When</dt><dd>At startup. Older published source also repeats the plugin check every 24 hours. The current schedule could not be confirmed.</dd>
+<dt>What is sent</dt><dd>A request for the public plugin list. A 2022 log shows no parameters in the address. What the current version sends in full is not known.</dd>
+<dt>Turn it off</dt><dd><strong>We found no setting that turns it off (checked 2026-12-26).</strong></dd>
+<dt>Documented</dt><dd>Partly. <a href="https://emby.media/support/articles/Premiere-Key-Invalid.html">Documentation</a> <a href="https://github.com/MediaBrowser/Emby/blob/master/Emby.Server.Implementations/Updates/InstallationManager.cs#L216">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+emby+4.10.3.0-ls315%2C+www.mb3admin.com&amp;body=Entry%3A+emby+4.10.3.0-ls315%2C+www.mb3admin.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>api.ipify.org</h3>
+<dl>
+<dt>Why</dt><dd>Looks up the public IP address of the server so Emby apps can connect remotely.</dd>
+<dt>When</dt><dd>Shortly after startup, according to a forum report and this recording. Whether and how often it repeats is not known.</dd>
+<dt>What is sent</dt><dd>A web request to the ipify address service, which sees the public IP address of the server. The other contents are not known because the current code is not public.</dd>
+<dt>Turn it off</dt><dd><strong>We found no setting that turns it off (checked 2026-12-26).</strong></dd>
+<dt>Documented</dt><dd>Partly. <a href="https://emby.media/support/articles/Connectivity.html">Documentation</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+emby+4.10.3.0-ls315%2C+api.ipify.org&amp;body=Entry%3A+emby+4.10.3.0-ls315%2C+api.ipify.org%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>embydata.com</h3>
+<dl>
+<dt>Why</dt><dd>Probably downloads plugin updates. Emby&#x27;s public plugin catalog points to files on this host.</dd>
+<dt>When</dt><dd>Seen once, 8 seconds after the first start. The trigger is probably the plugin update check. Later timing is not known.</dd>
+<dt>What is sent</dt><dd>Not known, because the current code is not public. Older published source requests the file address given in the plugin catalog.</dd>
+<dt>Turn it off</dt><dd><strong>We found no setting that turns it off (checked 2026-12-26).</strong></dd>
+<dt>Documented</dt><dd>Partly. <a href="https://emby.media/support/articles/Server-Settings.html">Documentation</a> <a href="https://github.com/MediaBrowser/Emby/blob/master/Emby.Server.Implementations/Updates/InstallationManager.cs#L578">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+emby+4.10.3.0-ls315%2C+embydata.com&amp;body=Entry%3A+emby+4.10.3.0-ls315%2C+embydata.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">4.10.3.0-ls315</td><td role="cell" data-label="Released">2027-01-01</td><td role="cell" data-label="Recorded">2027-01-01</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">github.com, embydata.com, mb3admin.com, ipify.org</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">4.10.3.0-ls314</td><td role="cell" data-label="Released">2026-12-25</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">github.com, mb3admin.com, ipify.org, embydata.com</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>lscr.io/linuxserver/emby:latest</code><br>Digest <code>sha256:5d2f672af8fff8b5cae0d8671f51c17cef53b9df0960c29561aca75a413e7a1e</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record lscr.io/linuxserver/emby:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

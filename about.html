@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>How it is measured | who-dialed</title>
+<link rel="canonical" href="about.html">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="./">who-dialed</a>
+<nav aria-label="Pages"><a href="images.html">Images</a><a href="changes.html">Changes</a><a href="libraries.html">Libraries</a><a href="about.html" aria-current=page>Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="images.html">Images</a><a href="changes.html">Changes</a><a href="libraries.html">Libraries</a><a href="about.html" aria-current=page>Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band jar"><div class="in">
+<h1>How it is measured</h1>
+<p>Each image is started and left alone. We write down whom it contacts, release by release.</p>
+</div></div>
+<div class="in">
+<div class="text">
+<h2>A recording</h2>
+<ul>
+<li>The image starts with its default settings in a network of its own. A small second container records the packets.</li>
+<li>Private networks and mail ports are blocked, no port is opened, and nothing of the host is mounted.</li>
+<li>Nobody uses the application. What is recorded is what it does by itself.</li>
+<li>The usual length is 15 minutes. The length stands next to each result. We also let 52 images run longer, for 1 to 14 hours, 19 of them for at least 6. One contacted a further site after the first 15 minutes: Sonarr, thexem.info, after three hours.</li>
+<li>The name of a host comes from the TLS greeting or the HTTP request of its connection, otherwise from the DNS answer before it. The bill says which.</li>
+<li>"Answered" means that the other side accepted the connection and the image sent data. For UDP this is not known.</li>
+<li>Hosts are grouped by registrable domain. So fra1.mirror.jellyfin.org and fra2.mirror.jellyfin.org are one site.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>A recording is evidence for one release, one start and one length. It does not prove that a contact never happens.</li>
+<li>Contacts that need a set-up application, a user or more time are not seen.</li>
+<li>Several names can share one address. A connection that carries no name of its own gets the last name that was looked up for its address. Without a lookup only the address is shown.</li>
+<li>The content of encrypted connections is not known. What is sent is described from documentation and source code.</li>
+</ul>
+<h2>Changes</h2>
+<p>A change is computed: a site is in the recording of one release and not in the one before, or the reverse. "Since" is the release named in the explanation. Without one, it is what the recordings allow us to say. A site in brackets means that an older release contacted another host of the same site.</p>
+<h2>Words</h2>
+<ul>
+<li>"Contacts" says that a connection was made or tried. It does not say that this is bad. Many contacts are useful, such as a check for updates.</li>
+<li>"We found no setting that turns it off" has a date. There may be one that we missed.</li>
+<li>"We found no documentation of it" has a date too, and can be wrong in the same way.</li>
+<li>"No explanation yet" means that nobody has written one. It says nothing about the contact.</li>
+</ul>
+<h2>Settings that turn a contact off</h2>
+<p>They come from the documentation and source code linked in each entry. Some also turn off something you want, so read the entry first.</p>
+<h2 id="correct">Correct an entry</h2>
+<p>Use the link "This is wrong" next to the entry, which opens a prefilled issue, or <a href="https://github.com/emreocell/who-dialed/issues/new">open an empty one</a>. A link to documentation or source code, or a recording of your own, helps most. Explanations are in <code>reasons/&lt;image&gt;.toml</code>, recordings in <code>data/&lt;image&gt;/&lt;version&gt;.json</code>.</p>
+<h2>This page</h2>
+<p>It contacts nobody: no fonts, scripts, images or statistics from elsewhere. All results are also in <a href="api/index.json">one JSON file</a>.</p>
+</div>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="feed.xml">Atom feed</a> <a href="api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

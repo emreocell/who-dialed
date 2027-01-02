@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Contacts that come with a library | who-dialed</title>
+<link rel="canonical" href="libraries.html">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="./">who-dialed</a>
+<nav aria-label="Pages"><a href="images.html">Images</a><a href="changes.html">Changes</a><a href="libraries.html" aria-current=page>Libraries</a><a href="about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="images.html">Images</a><a href="changes.html">Changes</a><a href="libraries.html" aria-current=page>Libraries</a><a href="about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band wires"><div class="in">
+<h1>Contacts that come with a library</h1>
+<p>These contacts are not in the code of the image itself. A library inside it makes them, often since an update of that library. If you build an image with one of them, you can decide about the setting for your users.</p>
+</div></div>
+<div class="in">
+<h2>Liquibase</h2>
+<p>Liquibase contacts config.liquibase.com, config-endpoint.liquibase.com.</p>
+<table role="table" class="bill libraries">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Image</th><th role="columnheader" scope="col">From</th><th role="columnheader" scope="col">Until</th><th role="columnheader" scope="col">Turn off</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Image" class="host"><a href="image/keycloak.html">keycloak</a></td><td role="cell" data-label="From">26.4.0</td><td role="cell" data-label="Until">still in 26.8.4</td><td role="cell" data-label="Turn off"><code>JAVA_OPTS_APPEND=-Dliquibase.analytics.enabled=false</code></td></tr>
+<tr role="row"><td role="cell" data-label="Image" class="host"><a href="image/metabase.html">metabase</a></td><td role="cell" data-label="From">v0.55.10</td><td role="cell" data-label="Until">v0.63.1.3</td><td role="cell" data-label="Turn off"><code>LIQUIBASE_ANALYTICS_ENABLED=false</code></td></tr>
+<tr role="row"><td role="cell" data-label="Image" class="host"><a href="image/traccar.html">traccar</a></td><td role="cell" data-label="From">6.9.0</td><td role="cell" data-label="Until">6.10.0</td><td role="cell" data-label="Turn off">see the image</td></tr>
+</tbody>
+</table>
+<h2>LiteLLM</h2>
+<p>LiteLLM contacts raw.githubusercontent.com.</p>
+<table role="table" class="bill libraries">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Image</th><th role="columnheader" scope="col">From</th><th role="columnheader" scope="col">Until</th><th role="columnheader" scope="col">Turn off</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Image" class="host"><a href="image/home-assistant.html">home-assistant</a></td><td role="cell" data-label="From">2025.12.4 or before</td><td role="cell" data-label="Until">2026.2.0</td><td role="cell" data-label="Turn off"><code>LITELLM_LOCAL_MODEL_COST_MAP=True</code></td></tr>
+<tr role="row"><td role="cell" data-label="Image" class="host"><a href="image/tandoor.html">tandoor</a></td><td role="cell" data-label="From">2.7.12 or before</td><td role="cell" data-label="Until">still in 2.7.12</td><td role="cell" data-label="Turn off"><code>LITELLM_LOCAL_MODEL_COST_MAP=True</code></td></tr>
+</tbody>
+</table>
+<h2>ONNX Runtime</h2>
+<p>ONNX Runtime contacts mobile.events.data.microsoft.com.</p>
+<table role="table" class="bill libraries">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Image</th><th role="columnheader" scope="col">From</th><th role="columnheader" scope="col">Until</th><th role="columnheader" scope="col">Turn off</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Image" class="host"><a href="image/immich-machine-learning.html">immich-machine-learning</a></td><td role="cell" data-label="From">v3.3.0</td><td role="cell" data-label="Until">v3.3.6</td><td role="cell" data-label="Turn off"><code>ORT_DISABLE_TELEMETRY=1</code></td></tr>
+<tr role="row"><td role="cell" data-label="Image" class="host"><a href="image/libretranslate.html">libretranslate</a></td><td role="cell" data-label="From">v1.10.0</td><td role="cell" data-label="Until">5c6668ebcb06</td><td role="cell" data-label="Turn off"><code>ORT_DISABLE_TELEMETRY=1</code></td></tr>
+</tbody>
+</table>
+<h2>Ghostery adblocker</h2>
+<p>Ghostery adblocker contacts raw.githubusercontent.com.</p>
+<table role="table" class="bill libraries">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Image</th><th role="columnheader" scope="col">From</th><th role="columnheader" scope="col">Until</th><th role="columnheader" scope="col">Turn off</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Image" class="host"><a href="image/karakeep.html">karakeep</a></td><td role="cell" data-label="From">image of 2026-12-06 or before</td><td role="cell" data-label="Until">still in image of 2026-12-06</td><td role="cell" data-label="Turn off"><code>CRAWLER_ENABLE_ADBLOCKER=false</code></td></tr>
+</tbody>
+</table>
+<h2>Prisma</h2>
+<p>Prisma contacts checkpoint.prisma.io.</p>
+<table role="table" class="bill libraries">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Image</th><th role="columnheader" scope="col">From</th><th role="columnheader" scope="col">Until</th><th role="columnheader" scope="col">Turn off</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Image" class="host"><a href="image/umami.html">umami</a></td><td role="cell" data-label="From">image of 2026-12-02 or before</td><td role="cell" data-label="Until">still in image of 2027-01-01</td><td role="cell" data-label="Turn off"><code>CHECKPOINT_DISABLE=1</code></td></tr>
+</tbody>
+</table>
+
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="feed.xml">Atom feed</a> <a href="api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>

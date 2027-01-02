@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>changedetection 0.71.5 contacts | who-dialed</title>
+<link rel="canonical" href="changedetection.html">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="Changes" href="../feed.xml">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+<a class="name" href="../">who-dialed</a>
+<nav aria-label="Pages"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<a class="go" href="../stack.html">Check my stack</a>
+<button type="button" class="more" popovertarget="menu">Menu</button>
+</header>
+<nav id="menu" popover aria-label="Pages, on a small screen"><a href="../images.html">Images</a><a href="../changes.html">Changes</a><a href="../libraries.html">Libraries</a><a href="../about.html">Method</a><a href="https://github.com/emreocell/who-dialed">GitHub</a></nav>
+<main id="main">
+<div class="band phone"><div class="in">
+<h1>changedetection <span class="release">0.71.5</span></h1>
+<p>Recorded for 15 minutes without a user on 2026-12-26, amd64. Contacts that need a set-up application, a user or more time are not seen. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+changedetection+0.71.5&amp;body=Entry%3A+changedetection+0.71.5%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p>
+<div class="track" aria-hidden="true"><div><i class="mark" style="--at:5.77%"></i><i class="mark" style="--at:5.77%"></i></div><span style="--at:0.00%">0:00</span><span style="--at:18.26%">0:30</span><span style="--at:36.51%">2:00</span><span style="--at:57.74%">5:00</span><span style="--at:81.65%">10:00</span><span style="--at:100%">15:00</span></div></div></div>
+<div class="in">
+<table role="table" class="bill calls">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" class=num>Time</th><th role="columnheader" scope="col">Host</th><th role="columnheader" scope="col" class=num>Port</th><th role="columnheader" scope="col">Named by</th><th role="columnheader" scope="col">Answer</th><th role="columnheader" scope="col">Since</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Time" class="num">0:03</td><td role="cell" data-label="Host" class="host">changedetection.io</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">0.51.4 or before</td></tr>
+<tr role="row"><td role="cell" data-label="Time" class="num">0:03</td><td role="cell" data-label="Host" class="host">news.ycombinator.com</td><td role="cell" data-label="Port" class="num">tcp/443</td><td role="cell" data-label="Named by">TLS greeting</td><td role="cell" data-label="Answer">answered</td><td role="cell" data-label="Since">0.51.4 or before</td></tr>
+</tbody>
+</table>
+<p>It opened TCP port 5000. Started with its default settings.</p>
+<h2 id="why">Why, what is sent, how to turn it off</h2>
+<section class="entry"><h3>news.ycombinator.com</h3>
+<dl>
+<dt>Why</dt><dd>Checks Hacker News for changes because a default example watch monitors it.</dd>
+<dt>When</dt><dd>After two seconds on a new datastore, unless you supplied startup URLs. Then on the normal watch schedule.</dd>
+<dt>What is sent</dt><dd>A normal page request with the usual watch headers and your configured User-Agent. It includes no telemetry fields.</dd>
+<dt>Turn it off</dt><dd>Pause or delete the Hacker News watch. To prevent both default watches on a new datastore, start with -u URL, using a watch you want. Source shows this prevents them. <a href="https://changedetection.io/docs/api_v1/">Settings documentation</a></dd>
+<dt>Documented</dt><dd>We found no documentation of it (checked 2026-12-26). <a href="https://github.com/dgtlmoon/changedetection.io/blob/0.71.5/changedetectionio/store/__init__.py#L321">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+changedetection+0.71.5%2C+news.ycombinator.com&amp;body=Entry%3A+changedetection+0.71.5%2C+news.ycombinator.com%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<section class="entry"><h3>changedetection.io</h3>
+<dl>
+<dt>Why</dt><dd>Checks for new versions, sends anonymous statistics and watches the changelog by default.</dd>
+<dt>When</dt><dd>After two seconds. The version check repeats daily. A new datastore adds the changelog watch, which follows the watch schedule.</dd>
+<dt>What is sent</dt><dd>The version check sends the version, app ID (app_guid) and number of watches. The changelog watch sends a normal request for CHANGELOG.txt.</dd>
+<dt>Turn it off</dt><dd>Two steps are needed. Set DISABLE_VERSION_CHECK=true to stop the version check and statistics. Also pause or delete the changelog watch. On a new datastore, starting with -u URL prevents the example watches. We recorded 0.71.5 with DISABLE_VERSION_CHECK=true alone. It still contacted this site, because of the changelog watch. <a href="https://github.com/dgtlmoon/changedetection.io/blob/0.71.5/docker-compose.yml#L121">Settings documentation</a></dd>
+<dt>Documented</dt><dd>Partly. <a href="https://github.com/dgtlmoon/changedetection.io/blob/0.71.5/docker-compose.yml#L121">Documentation</a> <a href="https://github.com/dgtlmoon/changedetection.io/blob/0.71.5/changedetectionio/flask_app.py#L2100">Source code</a></dd>
+</dl>
+<p class="wrong">Checked 2026-12-26. <a href="https://github.com/emreocell/who-dialed/issues/new?title=Wrong+entry%3A+changedetection+0.71.5%2C+changedetection.io&amp;body=Entry%3A+changedetection+0.71.5%2C+changedetection.io%0A%0AWhat+is+wrong%3A%0A%0AHow+you+know+%28a+link+or+a+recording%29%3A%0A">This is wrong</a></p></section>
+<h2 id="releases">Releases</h2>
+<p>A change is counted against the recorded release before it. Releases in between may not have been recorded.</p>
+<table role="table" class="bill releases">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Release</th><th role="columnheader" scope="col">Released</th><th role="columnheader" scope="col">Recorded</th><th role="columnheader" scope="col" class=num>Minutes</th><th role="columnheader" scope="col">Contacts</th><th role="columnheader" scope="col">Change</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Release" class="host">0.71.5</td><td role="cell" data-label="Released">2026-12-22</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">changedetection.io, ycombinator.com</td><td role="cell" data-label="Change">none</td></tr>
+<tr role="row"><td role="cell" data-label="Release" class="host">0.51.4</td><td role="cell" data-label="Released">2025-11-28</td><td role="cell" data-label="Recorded">2026-12-26</td><td role="cell" data-label="Minutes" class="num">15</td><td role="cell" data-label="Contacts">changedetection.io, ycombinator.com</td><td role="cell" data-label="Change">first recording</td></tr>
+</tbody>
+</table>
+<p>Image <code>dgtlmoon/changedetection.io:latest</code><br>Digest <code>sha256:ec6510a6f983c9e472f88ab063c2b74b50d498b39ca57d0a1dd9c6051222b9be</code></p>
+<p>Repeat it on your own machine:</p>
+<pre data-copy>who-dialed record dgtlmoon/changedetection.io:latest</pre>
+</div>
+</main>
+<footer class="in"><p>A recording is evidence for one release, one start and one length. <a href="../about.html">How it is measured</a></p>
+<p><a href="https://emreocel.com/en/projects/who-dialed/">About the project on emreocel.com</a> <a href="../feed.xml">Atom feed</a> <a href="../api/index.json">All data as JSON</a></p></footer>
+</body>
+</html>
