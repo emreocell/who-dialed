@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "image": "netdata",
+  "ref": "netdata/netdata:latest",
+  "version": "v2.13.0-1028-nightly",
+  "digest": "sha256:9236b09915921b5fa36f7df866017dd3a6f4a4ee89f647ebca19f820fc7fb108",
+  "released": "2027-01-02",
+  "arch": "amd64",
+  "settings": {
+    "env": {},
+    "volumes": [],
+    "command": []
+  },
+  "recorded": "2027-01-02T10:29:01Z",
+  "sites": {
+    "netdata.cloud": {
+      "agent-events.netdata.cloud": {
+        "first_s": 1,
+        "ports": [
+          "tcp/443"
+        ],
+        "named_by": [
+          "tls"
+        ],
+        "answered": true,
+        "packets": 7,
+        "requests": []
+      }
+    }
+  },
+  "asked_only": {},
+  "blocked_packets": {
+    "169.254.0.0/16": 2
+  },
+  "listening": [
+    4317,
+    8125,
+    19999
+  ],
+  "end": "running",
+  "minutes": 15.0
+}
